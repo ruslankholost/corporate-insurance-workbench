@@ -1,0 +1,27 @@
+{
+  "id": "car-hub-aces-capital-dividend-account",
+  "url": "https://www.hubfinancial.com/insights/aces-blog-capital-dividend-account-revisited/",
+  "title": "ACES blog: Capital dividend account revisited",
+  "publisher": "HUB Financial",
+  "publisher_group": "HUB Financial",
+  "authority_level": "D1_MGA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus"
+  ],
+  "currency_note": "",
+  "covers": "HUB Financial ACES blog post explaining how corporate policy proceeds less ACB credit the CDA, with a worked example. HUB's view; short blog.",
+  "must_contain": [
+    "the CDA is only relevant to corporate policies"
+  ],
+  "final_url": "https://www.hubfinancial.com/insights/aces-blog-capital-dividend-account-revisited/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 47594,
+  "sha256": "220873f0b09863fd1f1158a83ed3488f6660b8e4265149a36fdba8c942bd6d78",
+  "retrieved_at": "2026-11-12T19:37:42.391Z",
+  "file": "sources/raw/car-hub-aces-capital-dividend-account.html"
+}

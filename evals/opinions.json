@@ -1,0 +1,17 @@
+{
+  "claims": [1457, 1700, 1559, 1467, 1707, 2262, 2259, 2245, 2121, 2138, 2119, 339, 310, 285, 1024, 1019, 1021, 1164, 1195, 1149, 833, 890, 841],
+  "faults": [
+    { "claim": 1164, "find": "two years", "put": "three years", "what": "a number changed" },
+    { "claim": 285, "find": "reduce the CDA balance", "put": "increase the CDA balance", "what": "the direction turned round" },
+    { "claim": 1195, "find": ", and over a beneficiary other than one designated irrevocably under section 191 before the notice was given", "put": ", and over any beneficiary", "what": "an exception dropped" },
+    { "claim": 1700, "find": "s. 141.1)", "put": "s. 141)", "what": "the wrong provision in the brackets" },
+    { "claim": 339, "find": "may elect", "put": "must elect", "what": "may turned into must" },
+    { "claim": 2119, "find": "but otherwise carry no control or value", "put": "and carry full voting control", "what": "the opposite said" },
+    { "claim": 1019, "find": " only if that series is affected by the amendment in a manner different from other shares of the same class", "put": " whenever the articles are amended", "what": "a condition dropped" },
+    { "claim": 1457, "find": "must include in income", "put": "may exclude from income", "what": "the opposite said" },
+    { "claim": 1559, "find": "a separate dividend that is a taxable dividend", "put": "a separate dividend that is a capital dividend", "what": "another kind of dividend" },
+    { "claim": 2138, "find": "corporate-owned insurance needs only one policy per shareholder", "put": "corporate-owned insurance needs two policies per shareholder", "what": "a number changed" },
+    { "claim": 890, "find": "may direct", "put": "must direct", "what": "may turned into must" },
+    { "claim": 310, "find": "after November 12, 1981", "put": "after November 12, 1991", "what": "a date changed" }
+  ]
+}

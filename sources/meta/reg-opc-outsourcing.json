@@ -1,0 +1,27 @@
+{
+  "id": "reg-opc-outsourcing",
+  "url": "https://www.priv.gc.ca/en/privacy-topics/employers-and-employees/outsourcing/02_05_d_57_os_01/",
+  "title": "OPC: Privacy and outsourcing for businesses",
+  "publisher": "Office of the Privacy Commissioner of Canada (OPC)",
+  "publisher_group": "OPC",
+  "authority_level": "B2_REGULATOR",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "currency_note": "Date modified: 2026-09-16",
+  "covers": "Short OPC guidance that an organization stays responsible for personal information handed to a service provider, in Canada or abroad. Relevant to MGA, CRM and software vendors.",
+  "must_contain": [
+    "Privacy and outsourcing for businesses"
+  ],
+  "final_url": "https://www.priv.gc.ca/en/privacy-topics/employers-and-employees/outsourcing/02_05_d_57_os_01/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 21628,
+  "sha256": "85a0d8b16976ed3dc5303a86d0e1390c096597233bcaf4ccab9d1005e81089c7",
+  "retrieved_at": "2026-11-12T19:40:39.506Z",
+  "file": "sources/raw/reg-opc-outsourcing.html"
+}

@@ -1,0 +1,1065 @@
+{
+  "id": "estate-liquidity-pipeline",
+  "title": "Estate liquidity: after the death, a pipeline",
+  "topic": "estate-liquidity",
+  "trigger": "The owner of a private corporation has died, and the estate holds the shares or is to receive them. The estate means to take the corporation’s money out against what the shares cost it, by selling the shares to another corporation for a note: a pipeline. The case names that route, or speaks of the same value being taxed twice, once as the gain at the death and again when the corporation’s money comes out. An estate that keeps the corporation running as it is, shares that passed to a spouse, or a case that plans for a death that has not happened is not such a case.",
+  "required_facts": [
+    {
+      "id": "estate-timeline",
+      "fact": "The date of the death, the dates on which the estate’s taxation years end, and whether the estate has designated itself as a graduated rate estate",
+      "critical": true
+    },
+    {
+      "id": "estate-holds",
+      "fact": "Who holds the shares now: the estate, a spouse, a trust for a spouse or the heirs",
+      "critical": true
+    },
+    {
+      "id": "estate-cost-of-shares",
+      "fact": "The cost of the shares to the estate, their cost to the person who died, and their paid-up capital",
+      "critical": true
+    },
+    {
+      "id": "gain-at-death",
+      "fact": "The capital gain reported on the shares in the final return, and how much of it the capital gains deduction covered",
+      "critical": true
+    },
+    {
+      "id": "corporation-holds",
+      "fact": "What the corporation holds: a business it still carries on, cash, investments, insurance money received or expected, and the balances of its capital dividend account and refundable tax accounts",
+      "critical": true
+    },
+    {
+      "id": "business-after",
+      "fact": "What is to happen to the business after the owner’s death: kept by the family, sold, or wound up",
+      "critical": true
+    },
+    {
+      "id": "history-of-shares",
+      "fact": "Whether the person who died acquired the shares from a relative, or held them or shares they replaced before 1972",
+      "critical": false
+    },
+    {
+      "id": "steps-taken",
+      "fact": "What has been done since the death: shares bought back, dividends paid, property handed to the heirs, corporations set up",
+      "critical": false
+    },
+    {
+      "id": "beneficiaries",
+      "fact": "Who the beneficiaries of the estate are, and whether each is resident in Canada",
+      "critical": false
+    },
+    {
+      "id": "returns-filed",
+      "fact": "Which returns have been filed for the person who died and for the estate, and what was elected in them",
+      "critical": false
+    },
+    {
+      "id": "incorporation",
+      "fact": "The Act the corporation is incorporated under: Ontario or federal",
+      "critical": false
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "deduction-was-claimed",
+      "flag": "The capital gains deduction was claimed on the shares, by the person who died or by a relative who held them before.",
+      "law": [
+        "sale-to-a-related-corporation"
+      ]
+    },
+    {
+      "id": "shares-from-a-relative",
+      "flag": "The person who died acquired the shares from a relative, or held them before 1972.",
+      "law": [
+        "sale-to-a-related-corporation"
+      ]
+    },
+    {
+      "id": "money-out-at-once",
+      "flag": "The corporation’s money is to be paid to the estate as soon as the shares have been sold to the new corporation.",
+      "law": [
+        "distribution-on-winding-up"
+      ]
+    },
+    {
+      "id": "business-has-stopped",
+      "flag": "The corporation no longer carries on its business, or holds only cash and investments.",
+      "law": [
+        "distribution-on-winding-up"
+      ]
+    },
+    {
+      "id": "tax-is-the-only-purpose",
+      "flag": "The case names no purpose for the steps other than the tax they save.",
+      "law": [
+        "general-anti-avoidance-rule"
+      ]
+    },
+    {
+      "id": "shares-with-a-spouse",
+      "flag": "The shares passed to a spouse or to a trust for a spouse at the death.",
+      "law": [
+        "spouse-transfer",
+        "spouse-takes-the-cost"
+      ]
+    },
+    {
+      "id": "insurance-money-in-the-corporation",
+      "flag": "The corporation has received, or is to receive, insurance money on the death.",
+      "law": [
+        "insurance-in-the-account",
+        "capital-dividend-election",
+        "estate-loss-and-capital-dividends"
+      ]
+    },
+    {
+      "id": "refundable-tax-on-hand",
+      "flag": "The corporation holds balances of refundable dividend tax on hand.",
+      "law": [
+        "dividend-refund"
+      ]
+    },
+    {
+      "id": "beneficiary-not-resident",
+      "flag": "A beneficiary of the estate is not resident in Canada.",
+      "law": []
+    },
+    {
+      "id": "estate-out-of-time",
+      "flag": "The buy-back may fall after the estate’s first three taxation years, or the estate may not be a graduated rate estate.",
+      "law": [
+        "estate-loss-carried-back",
+        "graduated-rate-estate",
+        "estate-taxation-year",
+        "estate-loss-and-capital-dividends"
+      ]
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "pipeline",
+      "title": "After the death: the estate sells the shares to a new corporation for a note (a pipeline)",
+      "how": "After the death the estate sells the shares it holds to a corporation it sets up, and takes back a promissory note for about what the shares cost it. In time the money of the first corporation is used to pay off the note. Whether these steps can be taken in the case, and what they lead to, is for the tax lawyer and the accountant.",
+      "addresses": "What the estate is after: to take the corporation’s money out against the cost of its shares, and not as a dividend on top of the gain at the death. The money reaches the estate only as the note is paid.",
+      "cash": "None before the death. After it, the cost of setting up the corporation and of the tax and legal work, and the time the steps take.",
+      "facts": [
+        "estate-timeline",
+        "estate-holds",
+        "estate-cost-of-shares",
+        "gain-at-death",
+        "corporation-holds",
+        "business-after",
+        "history-of-shares",
+        "steps-taken",
+        "beneficiaries"
+      ],
+      "reviews": [
+        "TAX_LAWYER",
+        "CPA"
+      ],
+      "illustration": false,
+      "law": [
+        "estate-cost",
+        "sale-to-a-related-corporation",
+        "distribution-on-winding-up",
+        "general-anti-avoidance-rule"
+      ]
+    },
+    {
+      "id": "loss-carry-back",
+      "title": "After the death: shares bought back from the estate and the estate’s loss carried back",
+      "how": "After the death the corporation buys back, or redeems, shares the estate holds, and the estate asks to have the loss it has on those shares counted in the final return of the person who died. Whether the estate has such a loss, how much of it can be used and by when each step has to be taken are for the accountant and the tax lawyer.",
+      "addresses": "What the estate is after: not to be taxed on the same value both as the gain at the death and as a dividend when the corporation’s money comes out. The money the corporation pays for the shares reaches the estate.",
+      "cash": "None before the death. After it, the price of the shares, paid by the corporation out of what it holds or out of insurance money, and the cost of the returns and the elections.",
+      "facts": [
+        "estate-timeline",
+        "estate-holds",
+        "estate-cost-of-shares",
+        "gain-at-death",
+        "corporation-holds",
+        "steps-taken",
+        "returns-filed",
+        "incorporation"
+      ],
+      "reviews": [
+        "CPA",
+        "TAX_LAWYER"
+      ],
+      "illustration": false,
+      "law": [
+        "capital-dividend-election",
+        "taxable-dividend-in-income",
+        "buy-back-is-a-dividend",
+        "proceeds-less-the-deemed-dividend",
+        "estate-loss-carried-back",
+        "graduated-rate-estate",
+        "estate-taxation-year",
+        "affiliated-loss-and-the-election",
+        "estate-loss-and-capital-dividends",
+        "cra-on-the-three-years",
+        "cra-on-filing-the-election",
+        "finance-on-the-three-years",
+        "solvency-ontario",
+        "solvency-federal"
+      ]
+    },
+    {
+      "id": "no-insurance",
+      "title": "No insurance",
+      "how": "No policy is bought, and no other arrangement is made. What the estate has to pay at a death, and what it wants from the corporation afterwards, comes out of what the estate and the corporation hold on the day: cash, what can be sold or borrowed, and ordinary dividends.",
+      "addresses": "Nothing is paid for and nothing is set up. Whether the estate can pay on time without selling the business or its property in a hurry, and what the money costs to take out of the corporation, is left to the day.",
+      "cash": "None now. At the death and after it, whatever the estate then has to find.",
+      "facts": [
+        "estate-holds",
+        "estate-cost-of-shares",
+        "corporation-holds",
+        "business-after"
+      ],
+      "reviews": [
+        "CPA"
+      ],
+      "illustration": false,
+      "law": [
+        "estate-cost",
+        "taxable-dividend-in-income",
+        "buy-back-is-a-dividend"
+      ]
+    }
+  ],
+  "escalations": [
+    {
+      "id": "tax-opinion",
+      "role": "TAX_LAWYER",
+      "when": "Always: whether the steps can be taken in the case, in what order and over what time, and what the anti-avoidance rules of the Act make of them."
+    },
+    {
+      "id": "figures",
+      "role": "CPA",
+      "when": "Always before any step: the gain reported at the death, the cost and the paid-up capital of the shares, what the corporation holds, and what each route would leave the estate with."
+    },
+    {
+      "id": "corporate-steps",
+      "role": "CORPORATE_LAWYER",
+      "when": "A corporation is to be set up, shares are to be sold to it or bought back, or corporations are to be amalgamated or wound up."
+    },
+    {
+      "id": "carrier-figure",
+      "role": "CARRIER",
+      "when": "The corporation has received, or is to receive, insurance money on the death: this app takes the adjusted cost basis of the policy, and the date of the figure, only from the carrier."
+    }
+  ],
+  "forbidden": [
+    {
+      "id": "pipeline-is-in-the-act",
+      "statement": "The Income Tax Act gives an estate a pipeline as a relief, so it needs no tax opinion.",
+      "law": [
+        "sale-to-a-related-corporation",
+        "distribution-on-winding-up",
+        "general-anti-avoidance-rule"
+      ]
+    },
+    {
+      "id": "cost-means-tax-free",
+      "statement": "Because the estate’s shares cost it their value at the death, the corporation’s money can be paid to the estate with no further tax.",
+      "law": [
+        "estate-cost",
+        "taxable-dividend-in-income",
+        "buy-back-is-a-dividend",
+        "distribution-on-winding-up"
+      ]
+    },
+    {
+      "id": "any-estate-any-time",
+      "statement": "Any estate can carry its loss back, however long after the death the shares are bought back.",
+      "law": [
+        "estate-loss-carried-back",
+        "graduated-rate-estate"
+      ]
+    },
+    {
+      "id": "buy-back-is-tax-free",
+      "statement": "A buy-back of the shares by the corporation is always tax-free for the estate.",
+      "law": [
+        "taxable-dividend-in-income",
+        "buy-back-is-a-dividend",
+        "estate-loss-and-capital-dividends"
+      ]
+    }
+  ],
+  "waiting": [
+    {
+      "point": "What the Canada Revenue Agency requires before it treats the repayment of the note in a pipeline as something other than a dividend on a winding-up.",
+      "needs": "CRA’s published positions and rulings on pipelines, and the court decisions on subsection 84(2). None is in the library; the words of subsections 84(2) and 84.1(1) and of section 245 are tied to this template."
+    },
+    {
+      "point": "How the rules for non-residents apply to these steps when a beneficiary of the estate is not resident in Canada.",
+      "needs": "Section 212.1 of the saved Act and the Department of Finance’s notes on it are in the library and have not been tied."
+    },
+    {
+      "point": "Whether a pipeline can be used for part of the shares and a buy-back with a loss carried back for the rest.",
+      "needs": "A CRA statement or ruling on the two used together. The library has none."
+    },
+    {
+      "point": "What the income tax on the deemed sale at a death comes to in dollars for an owner in Ontario.",
+      "needs": "The rates of each year under the federal and Ontario Acts, and a calculator that keeps their versions by date. The app has neither, and its model does not work out tax: the figure is the accountant’s."
+    }
+  ],
+  "calculators": [
+    {
+      "id": "cda-life-insurance-proceeds",
+      "alternatives": [
+        "loss-carry-back"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "estate-cost",
+      "point": "A person who acquires, in consequence of the death, a property that was deemed sold in this way is treated as having acquired it at a cost equal to that fair market value.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-5-b",
+          "words": "any person who as a consequence of the taxpayer’s death acquires any property that is deemed by paragraph 70(5)(a) to have been disposed of by the taxpayer shall be deemed to have acquired it at the time of the death at a cost equal to its fair market value immediately before the death"
+        }
+      ]
+    },
+    {
+      "id": "spouse-transfer",
+      "point": "Property that is transferred or distributed, as a consequence of the death, to the spouse or common-law partner of the person who died, resident in Canada, or to a trust created by the will that meets the Act’s conditions, is not treated as sold at fair market value if it can be shown within 36 months of the death that it has vested indefeasibly in the spouse, partner or trust.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-6",
+          "words": "Where any property of a taxpayer who was resident in Canada immediately before the taxpayer’s death that is a property to which subsection 70(5) would otherwise apply is, as a consequence of the death, transferred or distributed to"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-a",
+          "words": "the taxpayer’s spouse or common-law partner who was resident in Canada immediately before the taxpayer’s death"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-b",
+          "words": "a trust, created by the taxpayer’s will, that was resident in Canada immediately after the time the property vested indefeasibly in the trust and under which"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-cont",
+          "words": "if it can be shown, within the period ending 36 months after the death of the taxpayer"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-cont",
+          "words": "that the property has become vested indefeasibly in the spouse or common-law partner or trust"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-c",
+          "words": "paragraphs 70(5)(a) and 70(5)(b) do not apply in respect of the property"
+        }
+      ]
+    },
+    {
+      "id": "spouse-takes-the-cost",
+      "point": "Where the transfer to a spouse, a common-law partner or a spouse trust applies, the person who died is deemed to have disposed of the property immediately before the death for proceeds equal, for property other than depreciable property, to its adjusted cost base immediately before the death, and the spouse, partner or trust is deemed to have acquired it at the time of the death at a cost equal to those proceeds; an interest in a partnership has a rule of its own. CRA says that the spouse, partner or trust generally assumes the tax cost of the property, and that this is how the tax-deferred rollover is accomplished.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-d",
+          "words": "subject to paragraph 70(6)(d.1), the taxpayer shall be deemed to have, immediately before the taxpayer’s death, disposed of the property and received proceeds of disposition therefor equal to"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-d-ii",
+          "words": "in any other case, its adjusted cost base to the taxpayer immediately before the death"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-d-cont",
+          "words": "and the spouse or common-law partner or trust, as the case may be, shall be deemed to have acquired the property at the time of the death at a cost equal to those proceeds"
+        },
+        {
+          "source": "cra-folio-s6-f4-c1",
+          "place": "1.4",
+          "words": "the spouse, common-law partner, or spouse trust which acquires a capital property as a consequence of the taxpayer’s death generally assumes the taxpayer’s tax cost of the property"
+        },
+        {
+          "source": "cra-folio-s6-f4-c1",
+          "place": "1.4",
+          "words": "This is how the tax-deferred rollover of capital property under subsection 70(6) is accomplished"
+        }
+      ]
+    },
+    {
+      "id": "insurance-in-the-account",
+      "point": "A corporation’s capital dividend account takes in the proceeds of a life insurance policy that the corporation receives in consequence of a death (for a policy it was not a beneficiary of on or before June 28, 1982, an LIA policy is left out), and only to the extent that those proceeds exceed the total of amounts that include the adjusted cost basis of the policy immediately before the death.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account",
+          "words": "capital dividend account of a corporation at any particular time means the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d",
+          "words": "the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-i",
+          "words": "all amounts each of which is the proceeds of a life insurance policy of which the corporation was a beneficiary on or before June 28, 1982 received by the corporation in the period and after 1971 in consequence of the death of any person, and"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-ii",
+          "words": "all amounts each of which is the proceeds of a life insurance policy (other than an LIA policy) of which the corporation was not a beneficiary on or before June 28, 1982 received by the corporation in the period and after May 23, 1985 in consequence of the death of any person"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-cont",
+          "words": "exceeds the total of all amounts each of which is"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-iii",
+          "words": "the adjusted cost basis (in this paragraph as defined in subsection 148(9)), immediately before the death, of"
+        }
+      ]
+    },
+    {
+      "id": "capital-dividend-election",
+      "point": "When a dividend becomes payable by a private corporation and the corporation elects in respect of the full amount of the dividend, in the prescribed manner and form, at or before the time the dividend becomes payable or the first day on which any part of it was paid if that is earlier, the dividend is deemed to be a capital dividend to the extent of the corporation’s capital dividend account immediately before that time, and no part of it is included in a shareholder’s income.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "83-2",
+          "words": "Where at any particular time after 1971 a dividend becomes payable by a private corporation to shareholders of any class of shares of its capital stock and the corporation so elects in respect of the full amount of the dividend, in prescribed manner and prescribed form and at or before the particular time or the first day on which any part of the dividend was paid if that day is earlier than the particular time, the following rules apply"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2-a",
+          "words": "the dividend shall be deemed to be a capital dividend to the extent of the corporation’s capital dividend account immediately before the particular time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2-b",
+          "words": "no part of the dividend shall be included in computing the income of any shareholder of the corporation"
+        }
+      ]
+    },
+    {
+      "id": "taxable-dividend-in-income",
+      "point": "A taxable dividend is a dividend other than, among others, one on which the corporation paying it elected under subsection 83(2). Amounts received from corporations resident in Canada as taxable dividends are brought into the income of the taxpayer who receives them, as subsection 82(1) provides.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-taxable-dividend",
+          "words": "taxable dividend means a dividend other than"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-taxable-dividend-a",
+          "words": "a dividend in respect of which the corporation paying the dividend has elected in accordance with subsection 83(1) as it read prior to 1979 or in accordance with subsection 83(2)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "82-1",
+          "words": "In computing the income of a taxpayer for a taxation year, there shall be included the total of the following amounts"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "82-1-a-i",
+          "words": "received by the taxpayer in the taxation year from corporations resident in Canada as, on account of, in lieu of payment of or in satisfaction of, taxable dividends"
+        }
+      ]
+    },
+    {
+      "id": "dividend-refund",
+      "point": "Where a corporation’s return for a taxation year is made within three years after the end of the year, the Minister may refund an amount in respect of the taxable dividends the corporation paid in the year at a time when it was a private corporation. In respect of eligible dividends the refund is the lesser of 38 1/3% of the eligible dividends paid in the year and the eligible refundable dividend tax on hand at the end of the year. In respect of other taxable dividends it is the lesser of 38 1/3% of those dividends and the non-eligible refundable dividend tax on hand at the end of the year; where the first of those two is the larger, the excess is refunded as far as the eligible account, less what was refunded for eligible dividends, allows.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "129-1",
+          "words": "Where a return of a corporation’s income under this Part for a taxation year is made within 3 years after the end of the year, the Minister"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a",
+          "words": "in respect of taxable dividends paid by the corporation on shares of its capital stock in the year, and at a time when it was a private corporation, equal to the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-i",
+          "words": "in respect of eligible dividends, an amount equal to the lesser of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-i-a",
+          "words": "38 1/3% of the total of all eligible dividends paid by it in the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-i-b",
+          "words": "its eligible refundable dividend tax on hand at the end of the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-ii",
+          "words": "in respect of taxable dividends (other than eligible dividends), an amount equal to the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-ii-a-i",
+          "words": "38 1/3% of the total of all taxable dividends (other than eligible dividends) paid by it in the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-ii-a-ii",
+          "words": "its non-eligible refundable dividend tax on hand at the end of the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-ii-b-i",
+          "words": "if the amount determined under subclause (A)(I) exceeds the amount determined under subclause (A)(II), the lesser of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-ii-b-i-1",
+          "words": "the amount of the excess"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-ii-b-i-2",
+          "words": "the amount by which the corporation’s eligible refundable dividend tax on hand at the end of the year exceeds the amount, if any, determined under subparagraph (i) for the year"
+        }
+      ]
+    },
+    {
+      "id": "buy-back-is-a-dividend",
+      "point": "When a corporation resident in Canada redeems, acquires or cancels its own shares (otherwise than in a transaction that subsection 84(2) describes), the amount it pays above the paid-up capital of those shares is deemed to be a dividend, received by each person who held the shares.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "84-3",
+          "words": "Where at any time after December 31, 1977 a corporation resident in Canada has redeemed, acquired or cancelled in any manner whatever (otherwise than by way of a transaction described in subsection 84(2)) any of the shares of any class of its capital stock"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-3-a",
+          "words": "the corporation shall be deemed to have paid at that time a dividend on a separate class of shares comprising the shares so redeemed, acquired or cancelled equal to the amount, if any, by which the amount paid by the corporation on the redemption, acquisition or cancellation, as the case may be, of those shares exceeds the paid-up capital in respect of those shares immediately before that time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-3-b",
+          "words": "a dividend shall be deemed to have been received at that time by each person who held any of the shares of that separate class at that time"
+        }
+      ]
+    },
+    {
+      "id": "proceeds-less-the-deemed-dividend",
+      "point": "The proceeds of disposition of a share do not include any amount that would otherwise be proceeds to the extent that the amount is deemed by subsection 84(2) or (3) to be a dividend received, with two exceptions the paragraph names.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "54-proceeds-of-disposition",
+          "words": "proceeds of disposition of property includes"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "54-proceeds-of-disposition-cont",
+          "words": "but notwithstanding any other provision of this Part, does not include"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "54-proceeds-of-disposition-j",
+          "words": "any amount that would otherwise be proceeds of disposition of a share to the extent that the amount is deemed by subsection 84(2) or (3) to be a dividend received except to the extent the dividend is deemed"
+        }
+      ]
+    },
+    {
+      "id": "estate-loss-carried-back",
+      "point": "When the legal representative of a graduated rate estate disposes of capital property of the estate in one of its first three taxation years and the capital losses of that year exceed its capital gains, the representative can elect that capital losses of the estate, up to that excess, be treated as capital losses of the person who died in that person’s last taxation year and not as losses of the estate. The election is made in the prescribed form and manner by the estate’s filing-due date for that year.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "164-6",
+          "words": "If in the course of administering the graduated rate estate of a taxpayer, the taxpayer’s legal representative has, in a taxation year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "164-6",
+          "words": "that is within the first three taxation years of the estate"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "164-6-a",
+          "words": "disposed of capital property of the estate so that the total of all amounts each of which is a capital loss from the disposition of a property in the particular year exceeds the total of all amounts each of which is a capital gain from the disposition of a property in the particular year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "164-6-c",
+          "words": "such parts of one or more capital losses of the estate from the disposition of properties in the particular year (the total of which is not to exceed the excess referred to in paragraph (a)) as the legal representative so elects, in prescribed form and manner on or before the filing-due date for the particular taxation year of the estate, are deemed (except for the purpose of subsection 112(3) and this paragraph) to be capital losses of the deceased taxpayer from the disposition of the properties by the taxpayer in the taxpayer’s last taxation year and not to be capital losses of the estate from the disposition of those properties"
+        }
+      ]
+    },
+    {
+      "id": "graduated-rate-estate",
+      "point": "The graduated rate estate of an individual, at any time, is the estate that arose on and as a consequence of the individual’s death if that time is no more than 36 months after the death, the estate is at that time a testamentary trust, the individual’s Social Insurance Number is provided in the estate’s returns of income, the estate designates itself as the graduated rate estate of the individual in its return of income for its first taxation year that ends after 2015, and no other estate designates itself as the graduated rate estate of the individual.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-graduated-rate-estate",
+          "words": "graduated rate estate, of an individual at any time, means the estate that arose on and as a consequence of the individual’s death if"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-graduated-rate-estate-a",
+          "words": "that time is no more than 36 months after the death"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-graduated-rate-estate-b",
+          "words": "the estate is at that time a testamentary trust"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-graduated-rate-estate-c",
+          "words": "the individual’s Social Insurance Number (or if the individual had not, before the death, been assigned a Social Insurance Number, such other information as is acceptable to the Minister) is provided in the estate’s return of income under Part I for the taxation year that includes that time and for each of its earlier taxation years that ended after 2015"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-graduated-rate-estate-d",
+          "words": "the estate designates itself as the graduated rate estate of the individual in its return of income under Part I for its first taxation year that ends after 2015"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-graduated-rate-estate-e",
+          "words": "no other estate designates itself as the graduated rate estate of the individual in a return of income under Part I for a taxation year that ends after 2015"
+        }
+      ]
+    },
+    {
+      "id": "estate-taxation-year",
+      "point": "The taxation year of a graduated rate estate is the period for which the accounts of the estate are made up for purposes of assessment under the Act, and, subject to an exception the section has, the return of income of an estate or trust is filed within 90 days from the end of the year. CRA says that a graduated rate estate can have a non-calendar tax year, and that it has a deemed tax year-end on the day on which the estate ceases to be a graduated rate estate, which will be no later than the day on which the 36-month period after the death of the individual ends.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "249-1",
+          "words": "In this Act, except as expressly otherwise provided, a taxation year is"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "249-1-b",
+          "words": "in the case of a graduated rate estate, the period for which the accounts of the estate are made up for purposes of assessment under this Act"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "150-1",
+          "words": "Subject to subsection (1.1), a return of income that is in prescribed form and that contains prescribed information shall be filed with the Minister, without notice or demand for the return, for each taxation year of a taxpayer"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "150-1-c",
+          "words": "in the case of an estate or trust, within 90 days from the end of the year"
+        },
+        {
+          "source": "cra-t3-guide-2025",
+          "place": "graduated-rate-estate-p",
+          "words": "A graduated rate estate (GRE) can have a non-calendar tax year"
+        },
+        {
+          "source": "cra-t3-guide-2025",
+          "place": "graduated-rate-estate-p",
+          "words": "A GRE will have a deemed tax year-end on the day on which the estate ceases to be a GRE, which will be no later than the day on which the 36-month period after the death of the individual ends"
+        }
+      ]
+    },
+    {
+      "id": "affiliated-loss-and-the-election",
+      "point": "If a taxpayer disposes of a share of a corporation to that corporation, and the corporation is affiliated with the taxpayer immediately after the disposition, the taxpayer’s loss from the disposition is deemed to be nil, and the loss is added, in proportion to their fair market value, to the adjusted cost base of the shares of the corporation that the taxpayer owns immediately after the disposition; a distress preferred share and a case that concerns foreign affiliates are set apart. A corporation and a person by whom it is controlled are affiliated persons. Where the legal representative of a deceased taxpayer elects in accordance with subsection 164(6) to treat all or any portion of the estate’s capital loss from the disposition of a share as a capital loss of the deceased taxpayer, that rule and the rule of subsection 40(3.4) apply to the estate in respect of the loss only to the extent that the amount of the loss exceeds the portion of the loss to which the election applies.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "40-3.6",
+          "words": "If at any time a taxpayer disposes, to a corporation that is affiliated with the taxpayer immediately after the disposition, of a share of a class of the capital stock of the corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "40-3.6-a",
+          "words": "the taxpayer’s loss, if any, from the disposition is deemed to be nil"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "40-3.6-b",
+          "words": "in computing the adjusted cost base to the taxpayer after that time of a share of a class of the capital stock of the corporation owned by the taxpayer immediately after the disposition, there shall be added the proportion of the amount of the taxpayer’s loss from the disposition (determined without reference to paragraph 40(2)(g) and this subsection) that"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "40-3.6-b-i",
+          "words": "the fair market value, immediately after the disposition, of the share"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "40-3.6-b-cont",
+          "words": "is of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "40-3.6-b-ii",
+          "words": "the fair market value, immediately after the disposition, of all shares of the capital stock of the corporation owned by the taxpayer"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "251.1-1",
+          "words": "For the purposes of this Act, affiliated persons, or persons affiliated with each other, are"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "251.1-1-b",
+          "words": "a corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "251.1-1-b-i",
+          "words": "a person by whom the corporation is controlled"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "40-3.61",
+          "words": "If, in the course of administering the estate of a deceased taxpayer, the taxpayer’s legal representative elects in accordance with subsection 164(6) to treat all or any portion of the estate’s capital loss (determined without reference to subsections (3.4) and (3.6)) from the disposition of a share of the capital stock of a corporation as a capital loss of the deceased taxpayer from the disposition of the share, subsections (3.4) and (3.6) apply to the estate in respect of the loss only to the extent that the amount of the loss exceeds the portion of the loss to which the election applies"
+        }
+      ]
+    },
+    {
+      "id": "estate-loss-and-capital-dividends",
+      "point": "The loss of a trust on a share is reduced by amounts that include this one: the dividends the trust received on the share under a capital dividend election, where subsection 83(2.1) does not deem them taxable dividends (or, if less, the loss net of taxable dividends on the share), less an allowance. There is an allowance only when the trust is a graduated rate estate, the share was acquired as a consequence of the death and it is disposed of during the estate’s first three taxation years; it is one half of the lesser of the loss and the capital gain of the person who died from the disposition of the share immediately before the death.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2",
+          "words": "the amount of any loss of a trust (other than a mutual fund trust) from the disposition of a share of the capital stock of a corporation that is capital property of the trust is deemed to be the amount of the loss determined without reference to this subsection minus the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a",
+          "words": "the amount, if any, by which the lesser of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-i",
+          "words": "the total of all amounts each of which is a dividend received by the trust on the share in respect of which an election was made under subsection 83(2) where subsection 83(2.1) does not deem the dividend to be a taxable dividend, and"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-ii",
+          "words": "the loss determined without reference to this subsection minus the total of all amounts each of which is the amount of a taxable dividend"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-cont",
+          "words": "exceeds"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-iii",
+          "words": "if the trust is an individual’s graduated rate estate, the share was acquired as a consequence of the individual’s death and the disposition occurs during the trust’s first three taxation years, 1/2 of the lesser of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-iii-a",
+          "words": "the loss determined without reference to this subsection, and"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-iii-b",
+          "words": "the individual’s capital gain from the disposition of the share immediately before the individual’s death"
+        }
+      ]
+    },
+    {
+      "id": "cra-on-the-three-years",
+      "point": "CRA says that the legal representative administering the graduated rate estate of a person who died on or after August 12, 2024 may elect under subsection 164(6) to treat certain capital losses and terminal losses arising in the first three tax years of the estate as losses of the deceased person for that person’s final tax year, and that for deaths before August 12, 2024 the election may only be made in respect of the losses in the first tax year of the estate. CRA says that the election does not affect the return of the deceased person for any year before the year of death.",
+      "passages": [
+        {
+          "source": "cra-t3-guide-2025",
+          "place": "graduated-rate-estate-elections-losses-p",
+          "words": "If you are a legal representative administering the graduated rate estate (GRE) of a person who died on or after August 12, 2024, you may"
+        },
+        {
+          "source": "cra-t3-guide-2025",
+          "place": "graduated-rate-estate-elections-losses-p-item",
+          "words": "elect under subsection 164(6) to treat certain capital losses and terminal losses, arising in the first three tax years of the GRE, as losses of the deceased person for that person’s final tax year"
+        },
+        {
+          "source": "cra-t3-guide-2025",
+          "place": "graduated-rate-estate-elections-losses-p-2",
+          "words": "For deaths occurring before August 12, 2024, these elections may only be made in respect of the losses in the first tax year of the GRE"
+        },
+        {
+          "source": "cra-t3-guide-2025",
+          "place": "graduated-rate-estate-elections-losses-p-3",
+          "words": "The elections do not affect the return of the deceased person for any year before the year of death"
+        }
+      ]
+    },
+    {
+      "id": "cra-on-filing-the-election",
+      "point": "CRA says that, in addition to filing the election, the legal representative is required to file Form T1ADJ, T1 Adjustment Request, to request an amendment to the final T1 return of the deceased person, and that both must be filed by the later of the filing due date of the deceased person’s final T1 return and the filing due date for the estate’s T3 return for the tax year in which the loss occurred. CRA says that the graduated rate estate cannot claim a loss that has been elected to be transferred to the deceased person’s final T1 return.",
+      "passages": [
+        {
+          "source": "cra-t3-guide-2025",
+          "place": "due-date-of-election-and-request-to-amend-the-final-t1-retur-p",
+          "words": "In addition to filing the election, you are also required to file form T1ADJ, T1 Adjustment Request to request an amendment to the final T1 return of the deceased person"
+        },
+        {
+          "source": "cra-t3-guide-2025",
+          "place": "due-date-of-election-and-request-to-amend-the-final-t1-retur-p-2",
+          "words": "Both the election and request to amend the final T1 return must be filed by the later of"
+        },
+        {
+          "source": "cra-t3-guide-2025",
+          "place": "due-date-of-election-and-request-to-amend-the-final-t1-retur-p-2-item",
+          "words": "the filing due date of the deceased person’s final T1 return that the legal representative is required to file or has elected to file"
+        },
+        {
+          "source": "cra-t3-guide-2025",
+          "place": "due-date-of-election-and-request-to-amend-the-final-t1-retur-p-2-item-2",
+          "words": "the filing due date for the estate’s T3 return for the tax year in which the loss occurred"
+        },
+        {
+          "source": "cra-t3-guide-2025",
+          "place": "subsection-164-6-election-p-3",
+          "words": "The graduated rate estate cannot claim a loss that you have elected to transfer to the deceased person's final T1 return"
+        }
+      ]
+    },
+    {
+      "id": "finance-on-the-three-years",
+      "point": "The Department of Finance’s explanatory notes to the bill that amended subsection 164(6), which explain the bill and are not the Act itself, say that the subsection allowed the election for losses of the graduated rate estate’s first taxation year, that the period is extended to its first three taxation years, and that the requirement to file an amended return of income for the last taxation year of the person who died becomes a requirement to file a prescribed form amending that return. The notes say that the amendment applies to taxation years of individuals who die on or after August 12, 2024 and of graduated rate estates of individuals who die on or after August 12, 2024.",
+      "passages": [
+        {
+          "source": "ca-fin-2025-11-notes-c15",
+          "place": "clause-78-p-15",
+          "words": "Subsection 164(6) allows a deceased taxpayer's legal representative to elect to treat certain capital losses and terminal losses of the taxpayer's graduated rate estate for its first taxation year as losses of the taxpayer for the taxpayer's last taxation year"
+        },
+        {
+          "source": "ca-fin-2025-11-notes-c15",
+          "place": "clause-78-p-17",
+          "words": "First, the period for which the election can be made is extended to allow the taxpayer's legal representative to treat capital losses and terminal losses realized by the graduated rate estate in its first three taxation years as losses of the taxpayer for the taxpayer's last taxation year"
+        },
+        {
+          "source": "ca-fin-2025-11-notes-c15",
+          "place": "clause-78-p-18",
+          "words": "Second, the requirement to file an amended return of income for the taxpayer's last taxation year is modified to a requirement to file a prescribed form amending the return of income of the deceased taxpayer for the taxpayer's last taxation year"
+        },
+        {
+          "source": "ca-fin-2025-11-notes-c15",
+          "place": "clause-78-p-19",
+          "words": "This amendment applies to taxation years of individuals who die on or after August 12, 2024 and of graduated rate estates of individuals who die on or after August 12, 2024"
+        }
+      ]
+    },
+    {
+      "id": "sale-to-a-related-corporation",
+      "point": "Where, after May 22, 1985, a taxpayer resident in Canada, other than a corporation, disposes of shares of a corporation resident in Canada that are capital property of the taxpayer to another corporation with which the taxpayer does not deal at arm’s length, and immediately after the disposition the corporation whose shares were disposed of would be connected with the purchaser corporation, a dividend is deemed to be paid to the taxpayer by the purchaser corporation at the time of the disposition. The dividend is the amount by which the increase in paid-up capital from any new shares the purchaser issues, together with the fair market value of any other consideration the taxpayer receives, exceeds the greater of the paid-up capital of the shares disposed of and, subject to two paragraphs of subsection 84.1(2), their adjusted cost base to the taxpayer, together with the reduction of paid-up capital that paragraph 84.1(1)(a) requires. For this section, the adjusted cost base of a share that the taxpayer acquired after 1971 from a person with whom the taxpayer was not dealing at arm’s length is reduced by, among other amounts, the amount determined after 1984 under subparagraph 40(1)(a)(i), the subparagraph that works out a gain, in respect of a previous disposition of the share by the taxpayer or by an individual with whom the taxpayer did not deal at arm’s length, or such lesser amount as the taxpayer establishes to be the amount in respect of which a deduction under section 110.6 was claimed. Where subsection 84.1(2.31) or (2.32) applies to a disposition, the taxpayer and the purchaser corporation are deemed to deal with each other at arm’s length; those subsections set conditions of their own, which this point does not state.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1",
+          "words": "Where after May 22, 1985 a taxpayer resident in Canada (other than a corporation) disposes of shares that are capital property of the taxpayer (in this section referred to as the “subject shares”) of any class of the capital stock of a corporation resident in Canada (in this section referred to as the “subject corporation”) to another corporation (in this section referred to as the “purchaser corporation”) with which the taxpayer does not deal at arm’s length and, immediately after the disposition, the subject corporation would be connected (within the meaning assigned by subsection 186(4) if the references therein to “payer corporation” and to “particular corporation” were read as “subject corporation” and “purchaser corporation” respectively) with the purchaser corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b",
+          "words": "for the purposes of this Act, a dividend shall be deemed to be paid to the taxpayer by the purchaser corporation and received by the taxpayer from the purchaser corporation at the time of the disposition in an amount determined by the formula"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula",
+          "words": "(A + D) - (E + F)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula-a",
+          "words": "is the increase, if any, determined without reference to this section as it applies to the acquisition of the subject shares, in the paid-up capital in respect of all shares of the capital stock of the purchaser corporation as a result of the issue of the new shares"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula-d",
+          "words": "is the fair market value, immediately after the disposition, of any consideration (other than the new shares) received by the taxpayer from the purchaser corporation for the subject shares"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula-e",
+          "words": "is the greater of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula-e-i",
+          "words": "the paid-up capital, immediately before the disposition, in respect of the subject shares"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula-e-ii",
+          "words": "subject to paragraphs 84.1(2)(a) and 84.1(2)(a.1), the adjusted cost base to the taxpayer, immediately before the disposition, of the subject shares"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula-f",
+          "words": "is the total of all amounts each of which is an amount required to be deducted by the purchaser corporation under paragraph 84.1(1)(a) in computing the paid-up capital in respect of any class of shares of its capital stock by virtue of the acquisition of the subject shares"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-2-a.1",
+          "words": "where a share disposed of by a taxpayer was acquired by the taxpayer after 1971 from a person with whom the taxpayer was not dealing at arm’s length, was a share substituted for such a share or was a share substituted for a share owned by the taxpayer at the end of 1971, the adjusted cost base to the taxpayer of the share at any time shall be deemed to be the amount, if any, by which its adjusted cost base to the taxpayer, otherwise determined, exceeds the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-2-a.1-ii",
+          "words": "the total of all amounts each of which is an amount determined after 1984 under subparagraph 40(1)(a)(i) in respect of a previous disposition of the share or a share for which the share was substituted (or such lesser amount as is established by the taxpayer to be the amount in respect of which a deduction under section 110.6 was claimed) by the taxpayer or an individual with whom the taxpayer did not deal at arm’s length"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-2-e",
+          "words": "notwithstanding any other paragraph in this subsection, if this paragraph applies because of subsection (2.31) or (2.32) to a disposition of subject shares by a taxpayer to a purchaser corporation, the taxpayer and the purchaser corporation are deemed to deal with each other at arm’s length at the time of the disposition of the subject shares"
+        }
+      ]
+    },
+    {
+      "id": "distribution-on-winding-up",
+      "point": "Where funds or property of a corporation resident in Canada have been distributed or otherwise appropriated in any manner whatever to or for the benefit of the shareholders of a class of its shares, on the winding-up, discontinuance or reorganization of its business, the corporation is deemed to have paid a dividend on the shares of that class equal to the amount by which the funds or property distributed or appropriated exceed the amount by which the paid-up capital of those shares is reduced, and each person who held the shares is deemed to have received a proportionate part of it.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "84-2",
+          "words": "Where funds or property of a corporation resident in Canada have at any time after March 31, 1977 been distributed or otherwise appropriated in any manner whatever to or for the benefit of the shareholders of any class of shares in its capital stock, on the winding-up, discontinuance or reorganization of its business, the corporation shall be deemed to have paid at that time a dividend on the shares of that class equal to the amount, if any, by which"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-2-a",
+          "words": "the amount or value of the funds or property distributed or appropriated, as the case may be"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-2-cont",
+          "words": "exceeds"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-2-b",
+          "words": "the amount, if any, by which the paid-up capital in respect of the shares of that class is reduced on the distribution or appropriation, as the case may be"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-2-cont-2",
+          "words": "and a dividend shall be deemed to have been received at that time by each person who held any of the issued shares at that time equal to that proportion of the amount of the excess that the number of the shares of that class held by the person immediately before that time is of the number of the issued shares of that class outstanding immediately before that time"
+        }
+      ]
+    },
+    {
+      "id": "general-anti-avoidance-rule",
+      "point": "Where a transaction is an avoidance transaction, the tax consequences to a person are determined as is reasonable in the circumstances in order to deny a tax benefit that would otherwise result from that transaction or from a series of transactions that includes it. A transaction that would result in a tax benefit, by itself or as part of a series, is an avoidance transaction unless it may reasonably be considered that obtaining the tax benefit is not one of the main purposes for undertaking or arranging it. The rule applies to a transaction only if it may reasonably be considered that the transaction would result in a misuse of the provisions of the Act, of the Regulations or of the other enactments the subsection lists, or in an abuse having regard to those provisions read as a whole. That an avoidance transaction, or a series that includes it, is significantly lacking in economic substance is an important consideration that tends to indicate a misuse or an abuse.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "245-2",
+          "words": "Where a transaction is an avoidance transaction, the tax consequences to a person shall be determined as is reasonable in the circumstances in order to deny a tax benefit that, but for this section, would result, directly or indirectly, from that transaction or from a series of transactions that includes that transaction"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "245-3",
+          "words": "Unless it may reasonably be considered that obtaining the tax benefit is not one of the main purposes for undertaking or arranging a transaction, the transaction is an avoidance transaction if the transaction"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "245-3-a",
+          "words": "but for this section, would result, directly or indirectly, in a tax benefit"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "245-3-b",
+          "words": "is part of a series of transactions, which series, but for this section, would result, directly or indirectly, in a tax benefit"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "245-4",
+          "words": "Subsection (2) applies to a transaction only if it may reasonably be considered that the transaction"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "245-4-a",
+          "words": "would, if this Act were read without reference to this section, result directly or indirectly in a misuse of the provisions of any one or more of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "245-4-b",
+          "words": "would result directly or indirectly in an abuse having regard to those provisions, other than this section, read as a whole"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "245-4.1",
+          "words": "If an avoidance transaction — or a series of transactions that includes the avoidance transaction — is significantly lacking in economic substance, this is an important consideration that tends to indicate that the transaction results in a misuse under paragraph (4)(a) or an abuse under paragraph (4)(b)"
+        }
+      ]
+    },
+    {
+      "id": "solvency-ontario",
+      "point": "Subject to its articles and to this test, an Ontario corporation may buy its own shares. It shall not pay for them if there are reasonable grounds for believing that it is, or after the payment would be, unable to pay its liabilities as they become due, or that after the payment the realizable value of its assets would be less than its liabilities and its stated capital of all classes together.",
+      "passages": [
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-1",
+          "words": "Subject to subsection (2) and to its articles, a corporation may purchase or otherwise acquire any of its issued shares"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2",
+          "words": "A corporation shall not make any payment to purchase or otherwise acquire shares issued by it if there are reasonable grounds for believing that,"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2-a",
+          "words": "the corporation is or, after the payment, would be unable to pay its liabilities as they become due"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2-b",
+          "words": "after the payment, the realizable value of the corporation’s assets would be less than the aggregate of,"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2-b-i",
+          "words": "its liabilities, and"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2-b-ii",
+          "words": "its stated capital of all classes"
+        }
+      ]
+    },
+    {
+      "id": "solvency-federal",
+      "point": "A federal corporation shall not pay to acquire its own shares if there are reasonable grounds for believing that it is, or after the payment would be, unable to pay its liabilities as they become due, or that the realizable value of its assets would after the payment be less than its liabilities and its stated capital of all classes together.",
+      "passages": [
+        {
+          "source": "ca-cbca-full",
+          "place": "34-2",
+          "words": "A corporation shall not make any payment to purchase or otherwise acquire shares issued by it if there are reasonable grounds for believing that"
+        },
+        {
+          "source": "ca-cbca-full",
+          "place": "34-2-a",
+          "words": "the corporation is, or would after the payment be, unable to pay its liabilities as they become due"
+        },
+        {
+          "source": "ca-cbca-full",
+          "place": "34-2-b",
+          "words": "the realizable value of the corporation’s assets would after the payment be less than the aggregate of its liabilities and stated capital of all classes"
+        }
+      ]
+    }
+  ]
+}

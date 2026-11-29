@@ -1,0 +1,32 @@
+{
+  "id": "on-page-estate-administration-tax",
+  "url": "https://www.ontario.ca/page/estate-administration-tax",
+  "title": "Estate Administration Tax",
+  "publisher": "Government of Ontario, Ministry of Finance (ontario.ca)",
+  "publisher_group": "Ontario Ministry of Finance",
+  "authority_level": "B2_REGULATOR",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "estate-liquidity"
+  ],
+  "currency_note": "Updated: June 24, 2026",
+  "covers": "Official explanation of Estate Administration Tax: nil up to $50,000, then $15 per $1,000, what counts in the estate value (insurance with a named beneficiary excluded; insurance payable to the estate included), filing and refunds.",
+  "key_passages": [
+    "Calculating the tax: $15 per $1,000 over $50,000",
+    "Assets not to include: insurance paid to a named beneficiary"
+  ],
+  "must_contain": [
+    "$15 for every $1,000",
+    "insurance that will be paid to a named beneficiary"
+  ],
+  "final_url": "https://www.ontario.ca/page/estate-administration-tax",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 110656,
+  "sha256": "84bc22a853f74d509e493b8a296468fa235cd0236507153e5d312c89401eded7",
+  "retrieved_at": "2026-11-12T19:37:06.084Z",
+  "file": "sources/raw/on-page-estate-administration-tax.html"
+}

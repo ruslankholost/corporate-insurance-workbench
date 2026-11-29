@@ -1,0 +1,62 @@
+{
+  "id": "ontario-small-business-deduction-rate",
+  "versions": [
+    {
+      "id": "from-2018",
+      "status": "ENACTED",
+      "effective_from": "2018-01-01",
+      "effective_to": "2020-01-01",
+      "figures": { "rate": "8" },
+      "claim": {
+        "statement": "The Ontario small business deduction rate is 8 per cent for the days of a taxation year that are after December 31, 2017 and before January 1, 2020; a taxation year takes each rate by the number of its days the rate covers (Taxation Act, 2007, s. 31(4)(d)). For those days the lower rate of Ontario corporate income tax is 3.5 per cent.",
+        "type": "TAX",
+        "topics": ["general-tax", "corporate-surplus"],
+        "as_of": "2026-11-14",
+        "passages": [
+          { "source": "on-taxation-act-2007", "place": "31-4", "words": "A corporation’s small business deduction rate for a taxation year is the sum of" },
+          { "source": "on-taxation-act-2007", "place": "31-4-d", "words": "8 per cent multiplied by the ratio of the number of days in the taxation year that are after December 31, 2017 and before January 1, 2020 to the total number of days in the taxation year" },
+          { "source": "on-page-corporate-income-tax-rates", "place": "small-business-deduction-table", "words": "January 1, 2018 to December 31, 2019 3.5%" }
+        ]
+      }
+    },
+    {
+      "id": "from-2020",
+      "status": "ENACTED",
+      "effective_from": "2020-01-01",
+      "effective_to": "2026-07-01",
+      "figures": { "rate": "8.3" },
+      "claim": {
+        "statement": "The Ontario small business deduction rate is 8.3 per cent for the days of a taxation year that are after December 31, 2019 and before July 1, 2026; a taxation year takes each rate by the number of its days the rate covers (Taxation Act, 2007, s. 31(4)(e)). For those days the lower rate of Ontario corporate income tax is 3.2 per cent.",
+        "type": "TAX",
+        "topics": ["general-tax", "corporate-surplus"],
+        "as_of": "2026-11-14",
+        "passages": [
+          { "source": "on-taxation-act-2007", "place": "31-4", "words": "A corporation’s small business deduction rate for a taxation year is the sum of" },
+          { "source": "on-taxation-act-2007", "place": "31-4-e", "words": "8.3 per cent multiplied by the ratio of the number of days in the taxation year that are after December 31, 2019 and before July 1, 2026 to the total number of days in the taxation year" },
+          { "source": "cra-ontario-sbd", "place": "ontario-small-business-deduction-p-2", "words": "These rates were previously 8.3% and 3.2%." },
+          { "source": "on-page-corporate-income-tax-rates", "place": "small-business-deduction-table", "words": "January 1, 2020 to June 30, 2026 3.2%" }
+        ]
+      }
+    },
+    {
+      "id": "from-2026-07",
+      "status": "ENACTED",
+      "effective_from": "2026-07-01",
+      "effective_to": null,
+      "figures": { "rate": "9.3" },
+      "claim": {
+        "statement": "The Ontario small business deduction rate is 9.3 per cent for the days of a taxation year that are after June 30, 2026; a taxation year takes each rate by the number of its days the rate covers (Taxation Act, 2007, s. 31(4)(f)). For those days the lower rate of Ontario corporate income tax is 2.2 per cent.",
+        "type": "TAX",
+        "topics": ["general-tax", "corporate-surplus"],
+        "as_of": "2026-11-14",
+        "passages": [
+          { "source": "on-taxation-act-2007", "place": "31-4", "words": "A corporation’s small business deduction rate for a taxation year is the sum of" },
+          { "source": "on-taxation-act-2007", "place": "31-4-f", "words": "9.3 per cent multiplied by the ratio of the number of days in the taxation year that are after June 30, 2026 to the total number of days in the taxation year" },
+          { "source": "cra-ontario-sbd", "place": "ontario-small-business-deduction-p-2", "words": "the small business deduction rate (9.3% effective July 1, 2026) for the year, resulting in a lower tax rate of 2.2%" },
+          { "source": "cra-ontario-sbd", "place": "ontario-small-business-deduction-p-3", "words": "If the rate changes during the tax year, you have to base your calculation on the number of days in the year that each rate is in effect." },
+          { "source": "on-page-corporate-income-tax-rates", "place": "small-business-deduction-p", "words": "Effective July 1, 2026, the lower rate of Ontario corporate income tax is reduced from 3.2 per cent to 2.2 per cent." }
+        ]
+      }
+    }
+  ]
+}

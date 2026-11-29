@@ -1,0 +1,28 @@
+{
+  "id": "cra-sbd-passive-income-rules-2018",
+  "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2018-equality-growth-strong-middle-class/passive-investment-income/small-business-deduction-rules.html",
+  "title": "Small business deduction rules (Budget 2018 passive investment income Q&A)",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus"
+  ],
+  "currency_note": "Page details 2021-06-26; the page refers to \"the proposed changes\" of Budget 2018",
+  "covers": "CRA question-and-answer page on the passive income business limit reduction (adjusted aggregate investment income, $50,000 to $150,000 phase-out) written when the rules were proposed in Budget 2018; background only, current rules are in T4012 chapter 4.",
+  "key_passages": [],
+  "must_contain": [
+    "Small business deduction rules"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2018-equality-growth-strong-middle-class/passive-investment-income/small-business-deduction-rules.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 16:36:23 GMT",
+  "bytes": 35499,
+  "sha256": "0233e9266b5817ae94d93f131dad0362748b19ab130cb9a061ed043f65c34788",
+  "retrieved_at": "2026-11-12T19:38:02.162Z",
+  "file": "sources/raw/cra-sbd-passive-income-rules-2018.html"
+}

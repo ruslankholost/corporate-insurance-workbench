@@ -1,0 +1,28 @@
+{
+  "id": "cra-folio-s6-f4-c1",
+  "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-6-trusts/folio-4-testamentary-trusts/income-tax-folio-s6-f4-c1-testamentary-spouse-common-law-partner-trusts.html",
+  "title": "Income Tax Folio S6-F4-C1, Testamentary Spouse or Common-law Partner Trusts",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "estate-liquidity"
+  ],
+  "currency_note": "Page details 2023-03-17",
+  "covers": "CRA commentary on spousal testamentary trusts and rollover on death, relevant to estate planning.",
+  "key_passages": [],
+  "must_contain": [
+    "Testamentary Spouse or Common-law Partner Trusts"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-6-trusts/folio-4-testamentary-trusts/income-tax-folio-s6-f4-c1-testamentary-spouse-common-law-partner-trusts.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 17:56:47 GMT",
+  "bytes": 94782,
+  "sha256": "f242117f779ce08bc183fc5c5a55d1515224fa27dbdc1a5f37e795e4f0ffb304",
+  "retrieved_at": "2026-11-12T19:35:12.413Z",
+  "file": "sources/raw/cra-folio-s6-f4-c1.html"
+}

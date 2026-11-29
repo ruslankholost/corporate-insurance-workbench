@@ -1,0 +1,24 @@
+{
+  "id": "reg-clhia-agent-licensing-2026",
+  "url": "https://edge.sitecorecloud.io/canadianlif6db0-clhiae7ca-prodc652-d83e/media/Project/CLHIA/CLHIA/Documents/Public/Reference-Documents/2026/Agent-Licensing-Requirements-2026-EN.pdf",
+  "title": "CLHIA: Agent Licensing Requirements 2026, A National Survey",
+  "publisher": "Canadian Life and Health Insurance Association (CLHIA)",
+  "publisher_group": "CLHIA",
+  "authority_level": "C1_INDUSTRY",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "currency_note": "The Survey was completed in the Summer of 2026 and reflects requirements in effect at that time.",
+  "covers": "Province-by-province summary of life agent licensing: E&O insurance, continuing education hours, sponsorship, police checks. Industry summary, not the regulator text; check against FSRA/O. Reg. 347/04 for Ontario.",
+  "final_url": "https://edge.sitecorecloud.io/canadianlif6db0-clhiae7ca-prodc652-d83e/media/Project/CLHIA/CLHIA/Documents/Public/Reference-Documents/2026/Agent-Licensing-Requirements-2026-EN.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Fri, 23 Oct 2026 20:11:22 GMT",
+  "bytes": 3353981,
+  "sha256": "8793c0bf85c79f39035d13737c7d1ca967b5edbb2f8afafd6f61751bf47649a5",
+  "retrieved_at": "2026-11-12T19:41:38.491Z",
+  "file": "sources/raw/reg-clhia-agent-licensing-2026.pdf"
+}

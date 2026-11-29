@@ -1,0 +1,24 @@
+{
+  "id": "car-canadalife-paying-taxes-corporate-insurance",
+  "url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/articles/corporate-owned/paying-taxes-with-corporate-owned-life-insurance-cl-en.pdf",
+  "title": "Paying taxes with corporate-owned life insurance",
+  "publisher": "Canada Life (Tax and Estate Planning Group)",
+  "publisher_group": "Canada Life",
+  "authority_level": "C2_CARRIER",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "estate-liquidity"
+  ],
+  "currency_note": "current as of October 2021",
+  "covers": "Canada Life article on funding the terminal tax liability on private company shares with a corporate-owned policy.",
+  "final_url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/articles/corporate-owned/paying-taxes-with-corporate-owned-life-insurance-cl-en.pdf",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 176762,
+  "sha256": "2e85b3576615792228bf130bea60dfe77e9984c907905d32c3d18c2f4158c26a",
+  "retrieved_at": "2026-11-12T19:36:25.819Z",
+  "file": "sources/raw/car-canadalife-paying-taxes-corporate-insurance.pdf"
+}

@@ -1,0 +1,28 @@
+{
+  "publisher": "Financial Services Regulatory Authority of Ontario (FSRA)",
+  "publisher_group": "FSRA",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "id": "reg-fsra-working-with-life-agent",
+  "url": "https://www.fsrao.ca/consumers/life-and-health-insurance/working-life-health-insurance-agent-or-company",
+  "title": "Working with a life & health insurance agent or company",
+  "status": "UNKNOWN",
+  "currency_note": "",
+  "covers": "FSRA's consumer page on what to expect from a life agent, including a needs analysis and written information on recommended products.",
+  "must_contain": [
+    "Financial needs analysis"
+  ],
+  "final_url": "https://www.fsrao.ca/consumers/life-and-health-insurance/working-life-health-insurance-agent-or-company",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 94314,
+  "sha256": "e32d9df00ffaf100caebc310ea68efb3effb91f1910c762d9b56593926662bf4",
+  "retrieved_at": "2026-11-12T20:44:14.768Z",
+  "file": "sources/raw/reg-fsra-working-with-life-agent.html"
+}

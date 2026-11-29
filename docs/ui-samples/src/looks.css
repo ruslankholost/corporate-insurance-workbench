@@ -1,0 +1,200 @@
+/* ===== Look 1: Right Way. The site's own look: green on a cool paper ground, mono labels, the picture on a
+   dark band. Its tokens are the defaults of base.css. ===== */
+.L1 .eyebrow { font-family: var(--font-mono); font-size: 13px; font-weight: 500; }
+.L1 .story-head h1, .L1 .home-head h1 { letter-spacing: -.025em; }
+.L1 .step { font-family: var(--font-mono); font-size: 12.5px; text-transform: uppercase; letter-spacing: .05em; }
+.L1 .sheetbox, .L1 .odetail { background-image: radial-gradient(rgba(238, 242, 239, .1) 1px, transparent 1.3px); background-size: 22px 22px; }
+.L1 .v-s1q .stage, .L1 .v-s1t .stage, .L1 .v-s1d .stage { position: sticky; top: 72px; }
+.L1 .v-s2 .story, .L1 .v-s3 .story { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 40px; }
+.L1 .v-s2 .story-body, .L1 .v-s3 .story-body { margin-top: 0; }
+.L1 .pnum { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); }
+.L1 .counters b { font-family: var(--font-mono); font-weight: 500; letter-spacing: -.04em; }
+.L1 .newcase { background: #0a0f0d; color: #eef2ef; }
+.L1 .nic { background: var(--accent); }
+.L1 .opt.is-on .oic, .L1 .answer.is-on .aic { background: var(--accent); color: var(--on-accent); }
+.L1 .logo { position: relative; }
+.L1 .logo::after { content: ""; position: absolute; inset: 7px 7px auto auto; width: 7px; height: 7px; border-radius: 50%; background: var(--bg); }
+
+/* ===== Look 2: the drawing. The company as a plan on blueprint paper: white linework, square corners, a sheet
+   frame with a title block, and amber for what is still to be confirmed. ===== */
+.L2 {
+  color-scheme: dark;
+  --bg: #0f2b4c; --surface: #12345a; --ink: #eaf2fb; --ink2: #a9c1dc; --line: rgba(234, 242, 251, .3);
+  --accent: #eaf2fb; --on-accent: #0f2b4c; --sel-bg: rgba(234, 242, 251, .12); --track: rgba(234, 242, 251, .14); --bar-bg: #0f2b4c;
+  --gapc: #ffc857; --gap-ink: #ffc857; --gap-bg: rgba(255, 200, 87, .1);
+  --stage-bg: transparent; --stage-solid: #0f2b4c; --stage-ink: #eaf2fb; --node-bg: #0f2b4c; --node-line: #eaf2fb; --node-ink: #eaf2fb;
+  --node-sub: #a9c1dc; --faint: rgba(234, 242, 251, .32); --flow: #7fd4ff; --coin: #fff; --avatar: transparent; --me: #7fd4ff;
+  --quote-bg: rgba(234, 242, 251, .07); --scrim: rgba(4, 14, 28, .72);
+  --font: "IBM Plex Sans", "Onest", system-ui, sans-serif; --font-display: "IBM Plex Sans Condensed", "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --r: 0px; --sw: 1.4; --icw: 1.5;
+  background-image: linear-gradient(rgba(234, 242, 251, .09) 1px, transparent 1px), linear-gradient(90deg, rgba(234, 242, 251, .09) 1px, transparent 1px), linear-gradient(rgba(234, 242, 251, .04) 1px, transparent 1px), linear-gradient(90deg, rgba(234, 242, 251, .04) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+}
+.L2 .view { position: relative; grid-template-columns: minmax(300px, 390px) minmax(0, 1fr); padding: 40px max(30px, env(safe-area-inset-right, 0px)) 44px max(30px, env(safe-area-inset-left, 0px)); }
+.L2 .v-home { grid-template-columns: minmax(0, 1fr); }
+.L2 .v-s2, .L2 .v-s3, .L2 .v-s4 { grid-template-columns: minmax(250px, 310px) minmax(0, 1fr); }
+.L2 .pcards { grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
+.L2 .cols { grid-template-columns: repeat(auto-fit, minmax(205px, 1fr)); }
+.L2 .view::before { content: ""; position: absolute; inset: 14px 12px; border: 1px solid rgba(234, 242, 251, .5); pointer-events: none; }
+.L2 .story { position: sticky; top: 72px; padding: 22px; border: 1px solid rgba(234, 242, 251, .55); background: rgba(18, 52, 90, .82); }
+.L2 .eyebrow { font-family: var(--font-mono); font-size: 13px; font-weight: 500; color: var(--flow); }
+.L2 .story-head h1, .L2 .home-head h1 { font-size: clamp(32px, 3.6vw, 50px); line-height: 1.04; font-weight: 600; }
+.L2 .pcard h3, .L2 .colhead h3, .L2 .gridwrap h3, .L2 .pages h3, .L2 .drawer h2 { font-weight: 600; letter-spacing: .005em; }
+.L2 .sheetbox { padding: 4px; }
+.L2 .tiles { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.L2 .tile { grid-template-columns: 56px minmax(0, 1fr); column-gap: 14px; min-height: 0; padding: 14px; }
+.L2 .tile .tlic { grid-row: 1 / span 3; margin: 0; }
+.L2 .tile, .L2 .answer, .L2 .pcard, .L2 .opt, .L2 .col, .L2 .page, .L2 .case button, .L2 .tool, .L2 .counters li, .L2 .odetail, .L2 .gridscroll { border: 1px solid rgba(234, 242, 251, .55); background: rgba(18, 52, 90, .6); }
+.L2 .aic, .L2 .tlic, .L2 .oic, .L2 .cic, .L2 .tic, .L2 .colic, .L2 .pgic { background: transparent; border: 1px solid rgba(234, 242, 251, .55); border-radius: 0; color: var(--flow); }
+.L2 .answer.is-on { background: #eaf2fb; color: #0f2b4c; }
+.L2 .answer.is-on .aic { color: #0f2b4c; border-color: #0f2b4c; }
+.L2 .answer.is-on .akey { color: #0f2b4c; border-color: #0f2b4c; }
+.L2 .akey { border-radius: 0; border-color: rgba(234, 242, 251, .55); }
+.L2 .opt.is-on { background: rgba(234, 242, 251, .16); box-shadow: inset 0 0 0 2px #eaf2fb; }
+.L2 .lb { font-family: var(--font-display); }
+.L2 .lb b { font-size: 17.5px; font-weight: 600; letter-spacing: .01em; }
+.L2 .ps .lb b { font-size: 21px; } .L2 .co .lb b { font-size: 22px; } .L2 .fl .lb b { font-size: 16.5px; }
+.L2 .lb span { font-family: var(--font-mono); font-size: 12px; }
+.L2 .pct text, .L2 .fl .amt, .L2 .fl .cap { font-family: var(--font-mono); }
+.L2 .dg .me .gi { stroke: #0f2b4c; }
+.L2 .fl .band { filter: drop-shadow(0 0 5px rgba(127, 212, 255, .55)); }
+.L2 .fl .gap .band { filter: none; }
+.L2 .step { border: 1px solid rgba(234, 242, 251, .45); border-radius: 0; margin-left: -1px; font: 500 12.5px var(--font-mono); text-transform: uppercase; letter-spacing: .04em; }
+.L2 .step i { display: inline-flex; width: auto; height: auto; border: 0; border-radius: 0; font-weight: 500; }
+.L2 .step i::before { content: "A"; }
+.L2 .step i .ic { display: none; }
+.L2 .step.is-done .sn { display: inline; }
+.L2 .step.is-now { background: #eaf2fb; color: #0f2b4c; }
+.L2 .step.is-now i { background: none; color: inherit; }
+.L2 .step.is-done i { color: var(--flow); }
+.L2 .logo { border-radius: 0; background: none; border: 1.5px solid #eaf2fb; position: relative; box-sizing: border-box; }
+.L2 .logo::after { content: ""; position: absolute; inset: 7px; background: var(--flow); }
+.L2 .primary { font-family: var(--font-display); font-size: 19px; letter-spacing: .02em; }
+.L2 .pnum { width: 46px; height: 40px; border-radius: 0; clip-path: polygon(50% 0, 100% 100%, 0 100%); background: var(--gapc); color: #0f2b4c; align-items: end; padding-bottom: 3px; box-sizing: border-box; }
+.L2 .bt { border-radius: 0; border-inline: 1.5px solid #eaf2fb; }
+.L2 .bt i { border-radius: 0; }
+.L2 .brow:not(.unknown) .bt i { background: var(--flow); }
+.L2 .unknown .bt { border-inline-color: var(--gapc); }
+.L2 .seg.a, .L2 .seg.b { border-radius: 0; }
+.L2 .seg.a { background: var(--flow); }
+.L2 .nic { background: rgba(15, 43, 76, .14); }
+.L2 .counters b { font-family: var(--font-mono); font-weight: 500; }
+.L2 .status, .L2 .chip, .L2 .mark, .L2 .role, .L2 .plan, .L2 .sampletag, .L2 .replay, .L2 .readbtn, .L2 .x, .L2 .colic, .L2 .coln { border-radius: 0; }
+.L2 .titleblock { display: flex; justify-content: flex-end; align-items: stretch; margin: -6px 12px 14px auto; font-family: var(--font-mono); }
+.L2 .titleblock > div { padding: 6px 14px; border: 1px solid rgba(234, 242, 251, .5); border-left-width: 0; background: #0f2b4c; }
+.L2 .titleblock > div:first-child { border-left-width: 1px; }
+.L2 .titleblock small { display: block; font-size: 10.5px; letter-spacing: .08em; color: var(--ink2); }
+.L2 .titleblock b { font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: .03em; }
+.L2 .titleblock .stamp { display: grid; place-items: center; border-color: var(--gapc); border-left-width: 1px; color: var(--gapc); font-size: 12px; letter-spacing: .1em; margin-left: 10px; }
+
+/* ===== Look 3: signs. The language of public signs: every step has a colour, thick outlines, big pictograms,
+   a few heavy words. The steps run along a line like stations. ===== */
+.L3 {
+  --step: #14161a;
+  --bg: #fff; --surface: #fff; --ink: #14161a; --ink2: #4a4f57; --line: #d5d9df;
+  --accent: var(--step); --on-accent: #fff; --sel-bg: color-mix(in srgb, var(--step) 11%, #fff); --track: #e7eaee; --bar-bg: #fff;
+  --gapc: #14161a; --gap-ink: #a14a00; --gap-bg: #ffe14d;
+  --stage-bg: #f2f4f7; --stage-solid: #f2f4f7; --stage-ink: #14161a; --node-bg: #fff; --node-line: #14161a; --node-ink: #14161a;
+  --node-sub: #4a4f57; --faint: #c0c6cf; --flow: var(--step); --coin: #14161a; --avatar: #14161a; --me: var(--step);
+  --quote-bg: #f2f4f7; --scrim: rgba(20, 22, 26, .6);
+  --font: "Overpass", "Onest", system-ui, sans-serif; --font-display: var(--font); --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --r: 18px; --sw: 3; --icw: 2.2;
+}
+.L3[data-step="1"] { --step: #0a5bd3; } .L3[data-step="2"] { --step: #c2410c; } .L3[data-step="3"] { --step: #0b7a4b; } .L3[data-step="4"] { --step: #6b2fa0; }
+.L3 :focus-visible { outline-color: #14161a; }
+.L3 .bar { border-bottom: 2.5px solid #14161a; }
+.L3 .foot { border-top: 2.5px solid #14161a; }
+.L3 .logo { border-radius: 50%; background: #14161a; }
+.L3 .brand { font-weight: 800; }
+.L3 .view { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.L3 .v-s2, .L3 .v-s3, .L3 .v-s4, .L3 .v-home { grid-template-columns: minmax(0, 1fr); }
+.L3 .story-head { padding: 26px 30px 30px; border-radius: 28px; background: var(--step); color: #fff; }
+.L3 .story-head h1, .L3 .home-head h1 { font-weight: 900; font-size: clamp(34px, 4.3vw, 60px); line-height: 1.02; letter-spacing: -.01em; }
+.L3 .v-s2 .story, .L3 .v-s3 .story { display: flex; flex-wrap: wrap; gap: 14px; align-items: stretch; }
+.L3 .v-s2 .story-head, .L3 .v-s3 .story-head { flex: 1 1 420px; }
+.L3 .v-s2 .story-body, .L3 .v-s3 .story-body { margin-top: 0; align-content: center; }
+.L3 .v-s2 .counters { height: 100%; }
+.L3 .eyebrow, .L3 .lead, .L3 .backlink { color: #fff; }
+.L3 .eyebrow { font-weight: 800; font-size: 15px; }
+.L3 .backlink:focus-visible { outline-color: #fff; }
+.L3 .steps { gap: 0; }
+.L3 .step { flex-direction: column; gap: 6px; min-width: 116px; min-height: 64px; padding: 0 14px; border-radius: 0; font-size: 14px; color: #14161a; }
+.L3 .step::before { content: ""; position: absolute; left: 0; right: 0; top: 14px; height: 6px; background: #c0c6cf; }
+.L3 .step:first-child::before { left: 50%; } .L3 .step:last-child::before { right: 50%; }
+.L3 .step.is-done::before, .L3 .step.is-now::before { background: #14161a; }
+.L3 .step i { position: relative; width: 34px; height: 34px; border: 4px solid #14161a; background: #fff; color: #14161a; font-size: 15px; font-weight: 800; box-sizing: border-box; }
+.L3 .step.is-now i { background: var(--step); border-color: #14161a; color: #fff; }
+.L3 .step.is-done i { background: #14161a; color: #fff; }
+.L3 .step b { font-weight: 800; }
+.L3 .step:disabled { opacity: 1; color: #6a707a; }
+.L3 .step:disabled i { border-color: #c0c6cf; color: #6a707a; }
+.L3 .tool-btn { border: 2.5px solid #14161a; border-radius: 999px; font-weight: 700; }
+.L3 .tool-btn.present.is-on { background: #14161a; border-color: #14161a; }
+.L3 .tile, .L3 .answer, .L3 .pcard, .L3 .opt, .L3 .col, .L3 .page, .L3 .case button, .L3 .tool, .L3 .counters li, .L3 .gridscroll, .L3 .odetail, .L3 .sheetbox { border: 2.5px solid #14161a; }
+.L3 .pcard, .L3 .col, .L3 .odetail, .L3 .sheetbox { border-radius: 24px; }
+.L3 .answer { min-height: 76px; border-radius: 20px; font-size: 22px; font-weight: 700; }
+.L3 .answer.unsure { border-style: dashed; }
+.L3 .aic, .L3 .tlic, .L3 .oic, .L3 .cic, .L3 .tic, .L3 .colic, .L3 .pgic { background: var(--step); color: #fff; }
+.L3 .aic { width: 52px; height: 52px; border-radius: 14px; }
+.L3 .akey { display: none; }
+.L3 .answer:hover, .L3 .tile:not(.off):hover, .L3 .opt:hover, .L3 .page:hover, .L3 .case button:hover { border-color: #14161a; background: var(--sel-bg); }
+.L3 .answer.is-on, .L3 .opt.is-on { background: var(--step); color: #fff; border-color: #14161a; box-shadow: none; }
+.L3 .answer.is-on .aic, .L3 .opt.is-on .oic { background: #fff; color: var(--step); }
+.L3 .opt.is-on .oready small { color: #fff; }
+.L3 .tile b, .L3 .opt > b, .L3 .page b, .L3 .cbody b, .L3 .tool b { font-weight: 800; }
+.L3 .oready strong { font-weight: 900; font-size: clamp(22px, 2.2vw, 30px); }
+.L3 .v-s1q .story-head h1 { font-size: clamp(28px, 3.1vw, 44px); line-height: 1.06; }
+.L2 .v-s1q .story-head h1 { font-size: clamp(28px, 3vw, 42px); }
+.L3 .pnum { width: auto; height: auto; border-radius: 0; background: none; color: var(--step); font: 900 64px/.85 var(--font); place-items: start; }
+.L3 .pcard h3, .L3 .colhead h3, .L3 .gridwrap h3, .L3 .pages h3, .L3 .drawer h2, .L3 .home-list h2 { font-weight: 900; }
+.L3 .pcard h3 { font-size: 27px; }
+.L3 .counters li { border-radius: 20px; }
+.L3 .counters b { font-weight: 900; font-size: 54px; }
+.L3 .bt { height: 28px; border-radius: 999px; }
+.L3 .chip, .L3 .replay, .L3 .readbtn { border: 2px solid #14161a; font-weight: 700; }
+.L3 .chip.calc { border-width: 1px; font-weight: 500; }
+.L3 .norec { border: 2.5px dashed #14161a; background: var(--gap-bg); font-weight: 700; }
+.L3 .norec .ic { color: #14161a; }
+.L3 .primary { min-height: 60px; padding: 0 28px; border-radius: 999px; background: #14161a; font-size: 20px; font-weight: 800; }
+.L3 .ghost { min-height: 60px; border: 2.5px solid #14161a; border-radius: 999px; font-weight: 700; }
+.L3 .lb b { font-weight: 800; }
+.L3 .dg .ps .gi { stroke: #fff; }
+.L3 .dg .co .bx { fill: #14161a; }
+.L3 .dg .co .lb { color: #fff; } .L3 .dg .co .lb span { color: #c9ced6; } .L3 .dg .co .gi { stroke: #fff; }
+.L3 .dg .ln { stroke-width: 3; } .L3 .dg .ln.own { stroke-width: 5; }
+.L3 .dg .st-empty .gi { stroke: var(--faint); }
+.L3 .dg .st-stale .bx { fill: #fff3b0; }
+.L3 .legend .lg-stale i { background: #fff3b0; }
+.L3 .pct rect { fill: #14161a; stroke: #14161a; } .L3 .pct text { fill: #fff; font-weight: 800; }
+.L3 .pct.st-gap rect { fill: #ffe14d; stroke: #14161a; } .L3 .pct.st-gap text { fill: #14161a; }
+.L3 .fl .band { stroke-width: 18; }
+.L3 .fl .gap .band, .L3 .fl .gap .head { stroke: #a14a00; fill: #a14a00; }
+.L3 .fl .gap .band { fill: none; }
+.L3 .fl .amt { font-weight: 900; }
+.L3 .newcase { min-height: 124px; border-radius: 28px; background: #14161a; }
+.L3 .newcase b { font-weight: 900; font-size: 32px; }
+.L3 .nic { background: #ffe14d; color: #14161a; }
+.L3 .status { border-width: 2px; border-color: #14161a; font-weight: 800; }
+.L3 .status.closed { border-style: dashed; }
+.L3 .mark, .L3 .role, .L3 .coln { border-width: 2px; border-color: #14161a; }
+.L3 .rsrc span { color: var(--step); font-weight: 600; }
+.L3 .x { border: 2.5px solid #14161a; }
+.L3 .unknowns li, .L3 .bigmissing { border-width: 2.5px; border-color: #14161a; background: var(--gap-bg); }
+.L3 .unknowns .ic, .L3 .bigmissing { color: #14161a; }
+.L3 .unknown .bt { outline: 2.5px dashed #14161a; outline-offset: -2.5px; background: var(--gap-bg); }
+.L3 .unknown .bt i { background: none; }
+.L3 .unknown .bv, .L3 .segnote b { color: #14161a; }
+.L3 .seg.b { background: var(--gap-bg); outline: 2.5px solid #14161a; outline-offset: -2.5px; }
+.L3 .counters .c-gap b { color: #14161a; background: linear-gradient(transparent 62%, var(--gap-bg) 62%); display: block; width: fit-content; padding-right: 6px; }
+
+@media (max-width: 1340px) { .L2 .opts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .L2 .opt { min-height: 0; } }
+@media (max-width: 1100px) { .L2 .view { grid-template-columns: minmax(0, 1fr); } .L2 .story { position: static; } }
+@media (max-width: 980px) {
+  .L1 .v-s1q .stage, .L1 .v-s1t .stage, .L1 .v-s1d .stage, .L2 .story { position: static; }
+  .L2 .view, .L3 .view { grid-template-columns: minmax(0, 1fr); }
+  .L2 .view { padding: 30px max(22px, env(safe-area-inset-right, 0px)) 34px max(22px, env(safe-area-inset-left, 0px)); }
+  .L2 .view::before { inset: 10px 8px; }
+  .L2 .titleblock { display: none; }
+  .L3 .step { min-width: 0; padding: 0 10px; flex: 1; }
+}

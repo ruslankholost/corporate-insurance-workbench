@@ -1,0 +1,35 @@
+{
+  "id": "ca-fin-2025-01-cg-deferral",
+  "url": "https://www.canada.ca/en/department-finance/news/2025/01/government-of-canada-announces-deferral-in-implementation-of-change-to-capital-gains-inclusion-rate.html",
+  "title": "Government of Canada announces deferral in implementation of change to capital gains inclusion rate (January 31, 2025)",
+  "publisher": "Department of Finance Canada",
+  "publisher_group": "Finance Canada",
+  "authority_level": "B2_REGULATOR",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "corporate-surplus",
+    "estate-liquidity",
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "Finance announcement deferring the capital gains inclusion rate increase (one-half to two-thirds) from June 25, 2024 to January 1, 2026, and keeping the LCGE increase and the Canadian Entrepreneurs' Incentive on their dates. The page carries no status label; the March 2025 cancellation and Budget 2025 overtake it.",
+  "key_passages": [
+    "deferral to January 1, 2026",
+    "LCGE increase and Canadian Entrepreneurs' Incentive dates unchanged"
+  ],
+  "must_contain": [
+    "capital gains inclusion rate",
+    "Canadian Entrepreneurs"
+  ],
+  "final_url": "https://www.canada.ca/en/department-finance/news/2025/01/government-of-canada-announces-deferral-in-implementation-of-change-to-capital-gains-inclusion-rate.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 19:33:35 GMT",
+  "bytes": 34784,
+  "sha256": "28ab605685be13fdb3d12336e2a015a12f65ef5049759589654d80fd2dccf9a8",
+  "retrieved_at": "2026-11-12T19:37:04.492Z",
+  "file": "sources/raw/ca-fin-2025-01-cg-deferral.html"
+}

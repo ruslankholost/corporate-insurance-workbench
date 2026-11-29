@@ -1,0 +1,24 @@
+{
+  "id": "car-empire-tax-efficient-buy-sell",
+  "url": "https://www.empire.ca/sites/default/files/2025-03/INS-1856767-TaxefficientBusinessBuySellAgreements-EN-web_0.pdf",
+  "title": "Tax-efficient business buy-sell agreements",
+  "publisher": "Empire Life",
+  "publisher_group": "Empire Life",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "Empire Life four-page comparison of buy-sell funding structures (personally owned, corporate owned, criss-cross) using life insurance.",
+  "final_url": "https://www.empire.ca/sites/default/files/2025-03/INS-1856767-TaxefficientBusinessBuySellAgreements-EN-web_0.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Thu, 06 Mar 2025 21:05:21 GMT",
+  "bytes": 401831,
+  "sha256": "353d0e76fbef892d67f7c519fdad60b24ab248021d4c8a8ebf18350620abb599",
+  "retrieved_at": "2026-11-12T19:37:40.991Z",
+  "file": "sources/raw/car-empire-tax-efficient-buy-sell.pdf"
+}

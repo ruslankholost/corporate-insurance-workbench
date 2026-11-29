@@ -1,0 +1,28 @@
+{
+  "publisher": "Financial Services Regulatory Authority of Ontario (FSRA)",
+  "publisher_group": "FSRA",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "id": "reg-fsra-mga-rule-page",
+  "url": "https://www.fsrao.ca/regulation/rules/life-and-health-insurance-managing-general-agents-rule",
+  "title": "Life and Health Insurance – Managing General Agents Rule (FSRA rule page)",
+  "status": "UNKNOWN",
+  "currency_note": "Current Rule: FSRA is pausing work to finalize the proposed Rule and implement a licensing regime for Life and Health Managing General Agents (L&H MGAs), which had been targeted for June 1, 2026.",
+  "covers": "FSRA's status page for the proposed MGA licensing rule. It records that the work is paused.",
+  "must_contain": [
+    "FSRA is pausing work to finalize the proposed Rule"
+  ],
+  "final_url": "https://www.fsrao.ca/regulation/rules/life-and-health-insurance-managing-general-agents-rule",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 71225,
+  "sha256": "62f2e715e16580ce2a4633af9dff38c0f305acbcf61c8366eacba5fea34f4123",
+  "retrieved_at": "2026-11-12T20:44:14.742Z",
+  "file": "sources/raw/reg-fsra-mga-rule-page.html"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "car-hub-aces-change-ownership",
+  "url": "https://www.hubfinancial.com/insights/aces-blog---change-ownership/",
+  "title": "ACES blog: Change of ownership of a policy",
+  "publisher": "HUB Financial",
+  "publisher_group": "HUB Financial",
+  "authority_level": "D1_MGA",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus"
+  ],
+  "currency_note": "November 4, 2019",
+  "covers": "HUB Financial ACES blog post on transferring a policy between an operating corporation and its holding company.",
+  "must_contain": [
+    "when both parties to the change are corporations"
+  ],
+  "final_url": "https://www.hubfinancial.com/insights/aces-blog---change-ownership/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 49825,
+  "sha256": "23cb7b95321eb02616de400e09ba616486762030b83bd0eb9704419d3b3ee0cb",
+  "retrieved_at": "2026-11-12T19:37:43.685Z",
+  "file": "sources/raw/car-hub-aces-change-ownership.html"
+}

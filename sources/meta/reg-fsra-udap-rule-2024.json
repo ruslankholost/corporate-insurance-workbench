@@ -1,0 +1,25 @@
+{
+  "publisher": "Financial Services Regulatory Authority of Ontario (FSRA)",
+  "publisher_group": "FSRA",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "id": "reg-fsra-udap-rule-2024",
+  "url": "https://www.fsrao.ca/media/24721/download",
+  "title": "Unfair or Deceptive Acts or Practices (UDAP) Rule, amended version effective February 14, 2024",
+  "status": "CURRENT",
+  "currency_note": "FSRA rule page: \"Current UDAP Rule: Amended UDAP Rule – effective February 14, 2024\"",
+  "covers": "The FSRA rule that defines unfair or deceptive acts or practices in insurance. It replaced O. Reg. 7/00 and binds agents in what they may say and do in a sale.",
+  "final_url": "https://www.fsrao.ca/media/24721/download",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 230354,
+  "sha256": "92f460dbb0bd1a1bf41e11a6cbee9a60227c282c9eadef70b3093fb820e52f85",
+  "retrieved_at": "2026-11-12T20:44:14.504Z",
+  "file": "sources/raw/reg-fsra-udap-rule-2024.pdf"
+}

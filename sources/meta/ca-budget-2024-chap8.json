@@ -1,0 +1,29 @@
+{
+  "id": "ca-budget-2024-chap8",
+  "url": "https://budget.canada.ca/2024/report-rapport/chap8-en.html",
+  "title": "Chapter 8: Tax Fairness for Every Generation, Budget 2024 (archived page)",
+  "publisher": "Department of Finance Canada (budget.canada.ca)",
+  "publisher_group": "Finance Canada",
+  "authority_level": "B2_REGULATOR",
+  "status": "ARCHIVED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "corporate-surplus",
+    "estate-liquidity"
+  ],
+  "currency_note": "Page title: Archived - Chapter 8: Tax Fairness for Every Generation",
+  "covers": "Budget 2024 policy chapter explaining the capital gains inclusion rate increase, LCGE increase and Canadian Entrepreneurs' Incentive.",
+  "must_contain": [
+    "Tax Fairness for Every Generation"
+  ],
+  "final_url": "https://budget.canada.ca/2024/report-rapport/chap8-en.html",
+  "content_type": "text/html",
+  "last_modified": "Fri, 12 Dec 2025 19:23:03 GMT",
+  "bytes": 120041,
+  "sha256": "c503d2aac6a8ddc0e8df7b5409d6fcfe3d5d82fc45b10a770b9c601ca018dcd9",
+  "retrieved_at": "2026-11-12T19:37:31.487Z",
+  "file": "sources/raw/ca-budget-2024-chap8.html"
+}

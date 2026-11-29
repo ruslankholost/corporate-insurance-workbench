@@ -1,0 +1,28 @@
+{
+  "id": "car-hub-insurance-estate-planning-support",
+  "url": "https://cd.hubfinancial.com/products/insurance-product/insurance-and-estate-planning-support/",
+  "title": "Insurance & Estate Planning Support",
+  "publisher": "HUB Financial",
+  "publisher_group": "HUB Financial",
+  "authority_level": "D1_MGA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax"
+  ],
+  "currency_note": "",
+  "covers": "HUB Financial's page describing its Advanced Case & Estate Solutions Team (ACES), estate planning professional services, education resources and Insurance Planning Specialists for advisors. Service description, not a technical article.",
+  "must_contain": [
+    "Advanced Case & Estate Solutions Team (ACES)",
+    "Respond to case related technical inquiries"
+  ],
+  "final_url": "https://cd.hubfinancial.com/products/insurance-product/insurance-and-estate-planning-support/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 49297,
+  "sha256": "c16dff2b65bd19bf4ca6353c6e2059049d9ef2849c4c435f193d0fb26ca0d57a",
+  "retrieved_at": "2026-11-12T19:36:55.127Z",
+  "file": "sources/raw/car-hub-insurance-estate-planning-support.html"
+}

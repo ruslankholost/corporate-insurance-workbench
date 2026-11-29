@@ -1,0 +1,27 @@
+{
+  "id": "car-equitable-2017-tax-changes",
+  "url": "https://cdn.equitable.ca/forms/unsecured/insurance/1608.pdf",
+  "title": "2017 tax changes for life insurance",
+  "publisher": "The Equitable Life Insurance Company of Canada",
+  "publisher_group": "Equitable",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax"
+  ],
+  "currency_note": "",
+  "covers": "Equitable summary of the exempt test, NCPI mortality table and other life insurance tax changes effective January 1, 2017.",
+  "key_passages": [
+    "p.2 exempt test; p.3 NCPI; p.4 grandfathering"
+  ],
+  "final_url": "https://cdn.equitable.ca/forms/unsecured/insurance/1608.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Fri, 03 Jun 2016 18:29:39 GMT",
+  "bytes": 1395762,
+  "sha256": "83a02a46b90a345b17ad5d19f0199c0a8b1f5e5e13ccd4e94d4840ab72bb204d",
+  "retrieved_at": "2026-11-12T19:36:33.024Z",
+  "file": "sources/raw/car-equitable-2017-tax-changes.pdf"
+}

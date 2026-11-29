@@ -1,0 +1,30 @@
+{
+  "id": "on-rro-674-replacement-of-life-insurance",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/900674",
+  "title": "R.R.O. 1990, Reg. 674 REPLACEMENT OF LIFE INSURANCE CONTRACTS",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "insurance-law",
+    "licensing-conduct"
+  ],
+  "currency_note": "Consolidation Period: From June 8, 2019\nto the e-Laws currency date.",
+  "covers": "R.R.O. 1990, Reg. 674 Replacement of Life Insurance Contracts: disclosure duties when one life policy replaces another.",
+  "key_passages": [],
+  "must_contain": [
+    "policy loan values",
+    "released, or"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/900674",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 11062,
+  "sha256": "7a40231e100a9a678d57b75e4057090adf62d3e2a68248d6460324c2146ac62e",
+  "retrieved_at": "2026-11-12T19:35:51.688Z",
+  "file": "sources/raw/on-rro-674-replacement-of-life-insurance.json"
+}

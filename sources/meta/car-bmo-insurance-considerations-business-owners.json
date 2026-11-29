@@ -1,0 +1,25 @@
+{
+  "id": "car-bmo-insurance-considerations-business-owners",
+  "url": "https://www.bmo.com/advisor/PDFs/insurance-considerations-for-business-owners-990e.pdf",
+  "title": "Insurance Considerations for Business Owners",
+  "publisher": "BMO Insurance",
+  "publisher_group": "BMO Insurance",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "BMO Insurance advisor material on corporate-owned insurance planning. Product-concept document.",
+  "final_url": "https://www.bmo.com/advisor/PDFs/insurance-considerations-for-business-owners-990e.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Tue, 12 Dec 2023 19:39:21 GMT",
+  "bytes": 608146,
+  "sha256": "fd44c3e37fbbebd9c349fc4939ac302e25ce9dfbb3e27b2fe27d08a53a38cfdf",
+  "retrieved_at": "2026-11-12T19:36:39.998Z",
+  "file": "sources/raw/car-bmo-insurance-considerations-business-owners.pdf"
+}

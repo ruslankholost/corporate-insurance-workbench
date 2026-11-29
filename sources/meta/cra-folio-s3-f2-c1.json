@@ -1,0 +1,34 @@
+{
+  "id": "cra-folio-s3-f2-c1",
+  "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html",
+  "title": "Income Tax Folio S3-F2-C1, Capital Dividends",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "buy-sell",
+    "corporate-surplus",
+    "estate-liquidity"
+  ],
+  "currency_note": "Page details 2025-01-14",
+  "covers": "Current-looking CRA commentary on the capital dividend account and election, including life insurance proceeds credit and excess elections. The page states that when first published on December 16, 2016 it replaced and cancelled IT-66R6.",
+  "key_passages": [
+    "life insurance proceeds, around paras 1.64 to 1.68",
+    "replaces IT-66R6 (para 25 of the page)"
+  ],
+  "must_contain": [
+    "this Chapter replaced and cancelled",
+    "Capital Dividends"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 16:36:13 GMT",
+  "bytes": 112400,
+  "sha256": "8b28f2137a7b45ca1e5a5a6ad471520734518371fb8664af6d2f9f7405d9914a",
+  "retrieved_at": "2026-11-12T19:35:20.719Z",
+  "file": "sources/raw/cra-folio-s3-f2-c1.html"
+}

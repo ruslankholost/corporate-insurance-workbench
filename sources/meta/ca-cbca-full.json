@@ -1,0 +1,34 @@
+{
+  "id": "ca-cbca-full",
+  "url": "https://laws-lois.justice.gc.ca/eng/XML/C-44.xml",
+  "title": "Canada Business Corporations Act, whole document",
+  "publisher": "Department of Justice Canada, Justice Laws Website",
+  "publisher_group": "Justice Laws (Canada)",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "buy-sell",
+    "estate-liquidity",
+    "insurance-law"
+  ],
+  "currency_note": "lims:current-date=\"2026-03-31\" lims:lastAmendedDate=\"2026-03-26\"",
+  "covers": "Federal corporate statute. Solvency tests for share redemption and purchase (ss. 34, 35) and dividends (s. 42) limit how a corporation can fund a buyout with insurance proceeds, for federally incorporated companies.",
+  "key_passages": [
+    "s. 34 purchase of own shares",
+    "s. 35 alternative acquisition",
+    "s. 42 dividends solvency test"
+  ],
+  "must_contain": [
+    "Canada Business Corporations Act"
+  ],
+  "final_url": "https://laws-lois.justice.gc.ca/eng/XML/C-44.xml",
+  "content_type": "text/xml",
+  "last_modified": "Fri, 22 May 2026 18:04:16 GMT",
+  "bytes": 978825,
+  "sha256": "bd7200fc3bf720ca4d09516ca7de46d777d4d30b5017c1e94c13963e788c3f94",
+  "retrieved_at": "2026-11-12T19:33:00.592Z",
+  "file": "sources/raw/ca-cbca-full.xml"
+}

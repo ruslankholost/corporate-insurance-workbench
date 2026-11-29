@@ -1,0 +1,28 @@
+{
+  "publisher": "Financial Services Regulatory Authority of Ontario (FSRA)",
+  "publisher_group": "FSRA",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "id": "reg-fsra-title-protection-supervisory-framework",
+  "url": "https://www.fsrao.ca/industry/financial-planners-and-financial-advisors/proposed-financial-professionals-title-protection-supervisory-framework",
+  "title": "Proposed Financial Professionals Title Protection – Supervisory Framework (Approach No. FPFA002APP)",
+  "status": "PROPOSED",
+  "currency_note": "Page title begins with \"Proposed\". Text: \"This guidance became effective on (insert date here) and will be reviewed no later than (insert future date here).\"",
+  "covers": "How FSRA says it will supervise use of the protected titles. This copy is the proposed draft with placeholder dates.",
+  "must_contain": [
+    "Purpose and scope"
+  ],
+  "final_url": "https://www.fsrao.ca/industry/financial-planners-and-financial-advisors/proposed-financial-professionals-title-protection-supervisory-framework",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 86201,
+  "sha256": "d8c2985eb81edcb1e3ed9e6d26f8552899d3eb228a636388e631e165e35113b0",
+  "retrieved_at": "2026-11-12T20:44:14.610Z",
+  "file": "sources/raw/reg-fsra-title-protection-supervisory-framework.html"
+}

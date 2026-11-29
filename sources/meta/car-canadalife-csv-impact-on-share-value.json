@@ -1,0 +1,25 @@
+{
+  "id": "car-canadalife-csv-impact-on-share-value",
+  "url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/articles/corporate-owned/csv-impact-on-share-value-at-death-cl-en.pdf",
+  "title": "Cash surrender value impact on share value at death",
+  "publisher": "Canada Life (Tax and Estate Planning Group)",
+  "publisher_group": "Canada Life",
+  "authority_level": "C2_CARRIER",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "estate-liquidity",
+    "corporate-surplus"
+  ],
+  "currency_note": "current as of October 2021",
+  "covers": "Canada Life article on how a corporate-owned policy's cash value affects share value at death, with estate freeze and loss carryback examples.",
+  "final_url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/articles/corporate-owned/csv-impact-on-share-value-at-death-cl-en.pdf",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 209742,
+  "sha256": "bd1dd52fd73ddca57cd01eda56b5c32af36d5e9e831cc57e7247174a0a653478",
+  "retrieved_at": "2026-11-12T19:36:25.252Z",
+  "file": "sources/raw/car-canadalife-csv-impact-on-share-value.pdf"
+}

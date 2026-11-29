@@ -1,0 +1,32 @@
+{
+  "id": "ca-pipeda-full",
+  "url": "https://laws-lois.justice.gc.ca/eng/XML/P-8.6.xml",
+  "title": "Personal Information Protection and Electronic Documents Act, whole document",
+  "publisher": "Department of Justice Canada, Justice Laws Website",
+  "publisher_group": "Justice Laws (Canada)",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing",
+    "licensing-conduct"
+  ],
+  "currency_note": "lims:current-date=\"2026-03-31\" lims:lastAmendedDate=\"2025-03-04\"",
+  "covers": "Federal private-sector privacy law. Governs how an advisor collects, uses and discloses client personal and health information.",
+  "key_passages": [
+    "Schedule 1 principles",
+    "s. 6.1 valid consent"
+  ],
+  "must_contain": [
+    "Personal Information Protection and Electronic Documents Act"
+  ],
+  "final_url": "https://laws-lois.justice.gc.ca/eng/XML/P-8.6.xml",
+  "content_type": "text/xml",
+  "last_modified": "Fri, 22 May 2026 18:04:20 GMT",
+  "bytes": 243198,
+  "sha256": "f19a69c256d4454b49516a9f78f10642361204534c1da37d0f64c7afbd24d6a1",
+  "retrieved_at": "2026-11-12T19:33:00.885Z",
+  "file": "sources/raw/ca-pipeda-full.xml"
+}

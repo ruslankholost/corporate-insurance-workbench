@@ -1,0 +1,216 @@
+[
+  {
+    "ask": "getting insurance money out of a company tax-free",
+    "expect": [
+      {
+        "source": "ca-ita-full",
+        "anchor": "89-1-capital-dividend-account-d"
+      },
+      {
+        "source": "ca-ita-full",
+        "anchor": "83-2"
+      },
+      {
+        "source": "cra-folio-s3-f2-c1",
+        "anchor": "1.59"
+      }
+    ]
+  },
+  {
+    "ask": "does the lower Ontario rate disappear when passive income passes the federal threshold",
+    "expect": [
+      {
+        "source": "cra-ontario-sbd",
+        "anchor": "ontario-small-business-deduction-p-5"
+      },
+      {
+        "source": "on-taxation-act-2007",
+        "anchor": "31-1"
+      },
+      {
+        "source": "ca-ita-full",
+        "anchor": "125-5.1"
+      }
+    ]
+  },
+  {
+    "ask": "how much investment income can a small company earn before it starts losing the small business limit",
+    "expect": [
+      {
+        "source": "ca-ita-full",
+        "anchor": "125-5.1"
+      }
+    ]
+  },
+  {
+    "ask": "can creditors take the death benefit",
+    "expect": [
+      {
+        "source": "on-insurance-act",
+        "anchor": "196-1"
+      },
+      {
+        "source": "on-insurance-act",
+        "anchor": "196-2"
+      }
+    ]
+  },
+  {
+    "ask": "can someone named irrevocably as beneficiary be removed without agreeing to it",
+    "expect": [
+      {
+        "source": "on-insurance-act",
+        "anchor": "191-1"
+      }
+    ]
+  },
+  {
+    "ask": "who gets the share of a beneficiary who died before the insured",
+    "expect": [
+      {
+        "source": "on-insurance-act",
+        "anchor": "194-1"
+      }
+    ]
+  },
+  {
+    "ask": "what happens for tax when a shareholder dies owning shares of a private company",
+    "expect": [
+      {
+        "source": "ca-ita-full",
+        "anchor": "70-5"
+      }
+    ]
+  },
+  {
+    "ask": "can a company deduct life insurance premiums when the bank requires the policy as collateral for a loan",
+    "expect": [
+      {
+        "source": "ca-ita-full",
+        "anchor": "20-1-e.2"
+      }
+    ]
+  },
+  {
+    "ask": "tax when a life insurance policy is cashed in",
+    "expect": [
+      {
+        "source": "ca-ita-full",
+        "anchor": "148-1"
+      }
+    ]
+  },
+  {
+    "ask": "moving a personally owned policy into my corporation",
+    "expect": [
+      {
+        "source": "ca-ita-full",
+        "anchor": "148-7"
+      }
+    ]
+  },
+  {
+    "ask": "when does a life insurance policy grow without yearly tax on the gain",
+    "expect": [
+      {
+        "source": "ca-itr-full",
+        "anchor": "306-1"
+      },
+      {
+        "source": "ca-ita-full",
+        "anchor": "12.2-1"
+      }
+    ]
+  },
+  {
+    "ask": "what must an advisor tell a client about conflicts of interest",
+    "expect": [
+      {
+        "source": "on-reg-347-04-agents",
+        "anchor": "16"
+      },
+      {
+        "source": "reg-clhia-mga-compliance",
+        "anchor": "page-12-p-3"
+      },
+      {
+        "source": "reg-clhia-advisor-disclosure",
+        "anchor": "page-2-p-6"
+      },
+      {
+        "source": "reg-clhia-g8-advisor-suitability",
+        "anchor": "page-8-p-13"
+      }
+    ]
+  },
+  {
+    "ask": "can the insurer refuse to pay because of a mistake on the application after the policy has been in force for years",
+    "expect": [
+      {
+        "source": "on-insurance-act",
+        "anchor": "184-2"
+      }
+    ]
+  },
+  {
+    "ask": "does a life policy pay if the insured takes his own life",
+    "expect": [
+      {
+        "source": "on-insurance-act",
+        "anchor": "188-1"
+      },
+      {
+        "source": "on-insurance-act",
+        "anchor": "188-2"
+      }
+    ]
+  },
+  {
+    "ask": "a shareholder borrows money from his own company",
+    "expect": [
+      {
+        "source": "ca-ita-full",
+        "anchor": "15-2"
+      }
+    ]
+  },
+  {
+    "ask": "do associated companies have to share the small business limit",
+    "expect": [
+      {
+        "source": "ca-ita-full",
+        "anchor": "125-3"
+      }
+    ]
+  },
+  {
+    "ask": "is borrowing against a life insurance policy from the insurer taxed",
+    "expect": [
+      {
+        "source": "ca-ita-full",
+        "anchor": "148-9-disposition"
+      },
+      {
+        "source": "ca-ita-full",
+        "anchor": "148-9-proceeds-of-the-disposition"
+      },
+      {
+        "source": "ca-ita-full",
+        "anchor": "148-9-policy-loan"
+      }
+    ]
+  },
+  {
+    "ask": "what counts as an unfair or deceptive practice",
+    "expect": [
+      {
+        "source": "reg-fsra-udap-rule-2024",
+        "anchor": "2"
+      },
+      {
+        "source": "reg-fsra-udap-rule-2024",
+        "anchor": "page-4"
+      }
+    ]
+  }
+]

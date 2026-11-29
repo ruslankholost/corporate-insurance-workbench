@@ -1,0 +1,2847 @@
+{
+  "id": "corporate-surplus-operating-company",
+  "title": "Corporate surplus: cash an operating company does not need",
+  "topic": "corporate-surplus",
+  "trigger": "A private corporation that carries on a business holds more cash than the business needs, and has done so for more than one year. The question is what to do with that money: leave it where it is, invest it, pay down debt, pay it out, move it up to a holding company, or pay for a policy the corporation owns. The corporation that holds the money is the one that carries on the business. A corporation whose cash the business needs, or one good year with nothing on what is left over in other years, is not such a case.",
+  "required_facts": [
+    {
+      "id": "surplus",
+      "fact": "How much cash the corporation holds beyond what the business needs, and for how many years it has held that much",
+      "critical": true
+    },
+    {
+      "id": "business-needs",
+      "fact": "What the business will need cash for in the next few years: working capital, equipment, a purchase, debts coming due",
+      "critical": true
+    },
+    {
+      "id": "horizon",
+      "fact": "How long the money can stay put: when it may be wanted back, and for what",
+      "critical": true
+    },
+    {
+      "id": "purpose",
+      "fact": "What the owner wants the money to do in the end: income in retirement, an estate for the family, a sale of the business, or a cushion for the business",
+      "critical": true
+    },
+    {
+      "id": "ownership",
+      "fact": "Who holds what percentage of each class of shares, in person or through a holding company",
+      "critical": true
+    },
+    {
+      "id": "debt",
+      "fact": "What the corporation owes and to whom, at what rates, and what its loan agreements require of it",
+      "critical": true
+    },
+    {
+      "id": "investment-income",
+      "fact": "The adjusted aggregate investment income of the corporation for its last taxation year, as its accountant works it out",
+      "critical": false
+    },
+    {
+      "id": "associated",
+      "fact": "Which corporations are associated with it, and the adjusted aggregate investment income of each for its last taxation year",
+      "critical": false
+    },
+    {
+      "id": "year-end",
+      "fact": "The last day of the corporation’s taxation year",
+      "critical": false
+    },
+    {
+      "id": "business-income",
+      "fact": "The corporation’s income from its active business for the year, and whether it claims the small business deduction",
+      "critical": false
+    },
+    {
+      "id": "insurance",
+      "fact": "The policies already on the shareholders’ lives: owner, payor, life insured, beneficiary, type and face amount",
+      "critical": false
+    },
+    {
+      "id": "need-at-death",
+      "fact": "What money would be needed at a shareholder’s death, by whom and for what: tax on the shares, heirs to be treated evenly, debts",
+      "critical": false
+    },
+    {
+      "id": "underwriting",
+      "fact": "Each shareholder’s age and smoking status, and whether a carrier has rated or declined them before",
+      "critical": false
+    },
+    {
+      "id": "heirs",
+      "fact": "Who inherits each shareholder’s shares under the will: a spouse, a spouse trust or others",
+      "critical": false
+    },
+    {
+      "id": "sale",
+      "fact": "Whether a sale of the business or of its shares is expected, and when",
+      "critical": false
+    },
+    {
+      "id": "personal-income",
+      "fact": "What the shareholders take out of the corporation each year, as salary or as dividends, and what more they need",
+      "critical": false
+    },
+    {
+      "id": "claims",
+      "fact": "What claims the business is exposed to: lenders, guarantees, lawsuits, the risks of its trade",
+      "critical": false
+    },
+    {
+      "id": "incorporation",
+      "fact": "The Act the corporation is incorporated under: Ontario or federal",
+      "critical": false
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "business-needs-the-cash",
+      "flag": "The business has a use for the money within a few years: equipment, a purchase, a loan coming due or a slow season to get through.",
+      "law": []
+    },
+    {
+      "id": "short-horizon",
+      "flag": "The owner may want the money back within a few years.",
+      "law": []
+    },
+    {
+      "id": "one-good-year",
+      "flag": "The surplus comes from one unusual year.",
+      "law": []
+    },
+    {
+      "id": "lender-limits",
+      "flag": "A loan agreement requires the corporation to keep a level of cash or a ratio, or limits the dividends it may pay.",
+      "law": []
+    },
+    {
+      "id": "no-need-at-death",
+      "flag": "The policy is looked at only as a place to put the surplus: no need for money at a death is named.",
+      "law": []
+    },
+    {
+      "id": "premiums-outlast-the-surplus",
+      "flag": "The premiums would run for more years than the surplus is sure to last.",
+      "law": []
+    },
+    {
+      "id": "counts-on-taking-money-back",
+      "flag": "The owner counts on taking money back out of the policy later: by a withdrawal, a policy loan or a surrender.",
+      "law": [
+        "adjusted-aggregate-investment-income",
+        "policy-disposition"
+      ]
+    },
+    {
+      "id": "compared-on-illustrated-values",
+      "flag": "The policy is set against investing on illustrated values that are not guaranteed.",
+      "law": []
+    },
+    {
+      "id": "earns-investment-income",
+      "flag": "The corporation claims the small business deduction, and it or a corporation associated with it earns investment income.",
+      "law": [
+        "passive-income-and-the-business-limit",
+        "adjusted-aggregate-investment-income",
+        "cra-on-the-reduction",
+        "ontario-small-business-deduction"
+      ]
+    },
+    {
+      "id": "exposed-to-claims",
+      "flag": "The case names claims the business is exposed to: a lawsuit, a guarantee, pressing creditors or the risks of its trade.",
+      "law": []
+    },
+    {
+      "id": "sale-expected",
+      "flag": "A sale of the shares is expected within a few years.",
+      "law": [
+        "small-business-corporation",
+        "policy-and-the-small-business-test",
+        "capital-gains-deduction"
+      ]
+    },
+    {
+      "id": "policy-to-change-hands",
+      "flag": "A policy a shareholder owns personally is to be moved into a corporation, or a policy of a corporation is to be moved out to a shareholder or to another corporation.",
+      "law": [
+        "shareholder-benefit",
+        "policy-transfer"
+      ]
+    },
+    {
+      "id": "loan-to-shareholder",
+      "flag": "A shareholder takes, or means to take, money out of the corporation as a loan.",
+      "law": [
+        "shareholder-loan"
+      ]
+    },
+    {
+      "id": "family-shareholders",
+      "flag": "Dividends are paid, or are to be paid, to members of the family who hold shares.",
+      "law": [
+        "split-income",
+        "split-income-exclusions"
+      ]
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "corporate-investing",
+      "title": "The surplus invested in the corporation’s own name",
+      "how": "The corporation keeps the surplus and invests it in its own name through its investment dealer. Which investments are bought is the dealer’s work and is no part of this comparison: it looks only at the tax side, which is the tax on what the money earns, the refundable tax accounts and the business limit.",
+      "addresses": "The money stays the corporation’s and can be sold and used when the business or the owner wants it. It is worth what the market makes of it on the day it is wanted.",
+      "cash": "The surplus itself, at once or year by year. Nothing is owed afterwards.",
+      "facts": [
+        "surplus",
+        "business-needs",
+        "horizon",
+        "purpose",
+        "investment-income",
+        "associated",
+        "year-end",
+        "business-income"
+      ],
+      "reviews": [
+        "CPA"
+      ],
+      "illustration": false,
+      "law": [
+        "small-business-deduction",
+        "active-business-and-investment-business",
+        "passive-income-and-the-business-limit",
+        "adjusted-aggregate-investment-income",
+        "cra-on-the-reduction",
+        "ontario-small-business-deduction",
+        "aggregate-investment-income",
+        "refundable-tax-on-investment-income",
+        "non-eligible-account",
+        "eligible-account",
+        "part-iv-tax",
+        "dividend-refund",
+        "half-of-a-capital-gain",
+        "capital-losses-and-the-account"
+      ]
+    },
+    {
+      "id": "segregated-funds",
+      "title": "The surplus invested through a segregated fund contract",
+      "how": "The corporation buys a segregated fund contract from an insurer: an insurance contract whose value follows a fund the insurer keeps apart from its own assets. The contract names a life insured and a beneficiary, and carries whatever guarantee it gives for a death or for its maturity. Which funds are chosen is no part of this comparison.",
+      "addresses": "The money is invested and can be taken out, on the terms of the contract. What it adds to investing in the corporation’s own name is what an insurance contract brings: a named beneficiary and a guarantee, at a fee.",
+      "cash": "The surplus itself, at once or year by year, and the fees of the contract, which are taken inside it.",
+      "facts": [
+        "surplus",
+        "horizon",
+        "purpose",
+        "investment-income",
+        "associated",
+        "claims"
+      ],
+      "reviews": [
+        "CPA",
+        "CARRIER"
+      ],
+      "illustration": false,
+      "law": [
+        "passive-income-and-the-business-limit",
+        "adjusted-aggregate-investment-income",
+        "aggregate-investment-income",
+        "refundable-tax-on-investment-income",
+        "segregated-fund-contract",
+        "segregated-fund-trust",
+        "no-promise-of-value",
+        "insurance-money-and-creditors"
+      ]
+    },
+    {
+      "id": "corporate-owned-policy",
+      "title": "A permanent policy owned by the corporation, paid for out of the surplus",
+      "how": "The corporation buys a permanent policy on the life of a shareholder, owns it, pays the premiums out of the surplus and is the beneficiary. On the death it receives the insurance money. The premiums, what the policy would be worth along the way and what it would pay are taken only from the carrier’s illustration.",
+      "addresses": "Money arrives in the corporation at the death, whenever that comes. Until then what was paid in is tied up: what can be taken back out, and on what terms, depends on the policy.",
+      "cash": "Premiums out of the surplus, for as many years as the illustration shows.",
+      "facts": [
+        "surplus",
+        "horizon",
+        "purpose",
+        "ownership",
+        "insurance",
+        "need-at-death",
+        "underwriting",
+        "heirs",
+        "sale"
+      ],
+      "reviews": [
+        "CPA",
+        "MGA_SPECIALIST"
+      ],
+      "illustration": true,
+      "law": [
+        "adjusted-aggregate-investment-income",
+        "insurable-interest",
+        "insurable-interest-of-a-corporation",
+        "accrual-on-a-policy",
+        "policy-disposition",
+        "death-benefit",
+        "insurance-in-the-account",
+        "capital-dividend-election",
+        "policy-valued-at-cash-value",
+        "policy-and-the-small-business-test"
+      ]
+    },
+    {
+      "id": "debt-repayment",
+      "title": "The corporation’s debt paid down",
+      "how": "The corporation uses the surplus to pay down what it owes: a line of credit, a term loan or a mortgage, as far as its loan agreements allow early payment.",
+      "addresses": "Less is owed from then on, and less interest is paid. The money is gone into the debt: having it again means borrowing it again.",
+      "cash": "The surplus itself, as far as there is debt to pay.",
+      "facts": [
+        "surplus",
+        "business-needs",
+        "debt"
+      ],
+      "reviews": [
+        "CPA"
+      ],
+      "illustration": false,
+      "law": []
+    },
+    {
+      "id": "pay-out",
+      "title": "The surplus paid out to the shareholders",
+      "how": "The corporation pays the surplus, or part of it, to its shareholders as dividends, and they keep or invest it in their own names. Which dividends, in which year and to whom is worked out with the accountant.",
+      "addresses": "The money leaves the corporation and becomes the shareholders’ own, to spend or to invest as each chooses. The business no longer has it to draw on.",
+      "cash": "The dividends themselves, out of the surplus.",
+      "facts": [
+        "surplus",
+        "ownership",
+        "debt",
+        "personal-income",
+        "incorporation"
+      ],
+      "reviews": [
+        "CPA"
+      ],
+      "illustration": false,
+      "law": [
+        "dividend-refund",
+        "cra-on-the-two-accounts",
+        "eligible-dividend-designation",
+        "taxable-dividend-in-income",
+        "dividend-solvency-ontario",
+        "dividend-solvency-federal",
+        "capital-dividend-election"
+      ]
+    },
+    {
+      "id": "holding-company",
+      "title": "The surplus moved up to a holding company",
+      "how": "The operating company pays the surplus up to a holding company that owns its shares, as a dividend from one corporation to the other. The holding company keeps or invests the money, and the operating company keeps what the business needs.",
+      "addresses": "The money is out of the operating company and still inside a corporation the owner controls. What to do with it then is the same choice again, one level up.",
+      "cash": "The dividend itself, and the yearly cost of keeping a second corporation.",
+      "facts": [
+        "surplus",
+        "ownership",
+        "investment-income",
+        "associated",
+        "sale",
+        "claims"
+      ],
+      "reviews": [
+        "CPA",
+        "CORPORATE_LAWYER"
+      ],
+      "illustration": false,
+      "law": [
+        "passive-income-and-the-business-limit",
+        "associated-corporations",
+        "part-iv-tax",
+        "connected-corporations",
+        "dividend-solvency-ontario",
+        "dividend-solvency-federal",
+        "dividend-between-corporations",
+        "dividend-treated-as-a-gain"
+      ]
+    },
+    {
+      "id": "no-insurance",
+      "title": "No insurance",
+      "how": "No policy is bought, and nothing else is changed: the surplus stays in the corporation as it is held now.",
+      "addresses": "Nothing is paid and nothing is tied up: the money stays within reach of the business and of the owner. It goes on earning what it earns now, and nothing is set aside for what a death would cost.",
+      "cash": "Nothing.",
+      "facts": [
+        "surplus",
+        "business-needs",
+        "horizon",
+        "purpose",
+        "need-at-death"
+      ],
+      "reviews": [
+        "CPA"
+      ],
+      "illustration": false,
+      "law": [
+        "passive-income-and-the-business-limit",
+        "refundable-tax-on-investment-income"
+      ]
+    }
+  ],
+  "escalations": [
+    {
+      "id": "tax",
+      "role": "CPA",
+      "when": "Always before a recommendation: what the corporation’s investment income is and what it does to the business limit, what stands in its refundable tax accounts and its capital dividend account, and how the money is to leave the corporation in the end."
+    },
+    {
+      "id": "lender",
+      "role": "CORPORATE_LAWYER",
+      "when": "A loan agreement requires the corporation to keep a level of cash or a ratio, limits its dividends, or charges for early repayment."
+    },
+    {
+      "id": "holding-company",
+      "role": "CORPORATE_LAWYER",
+      "when": "A holding company is to be set up or put between the owner and the operating company, or the surplus is to be kept apart from the claims the business is exposed to."
+    },
+    {
+      "id": "sale",
+      "role": "CPA",
+      "when": "A sale of the shares is expected and the owner counts on the capital gains deduction."
+    },
+    {
+      "id": "family",
+      "role": "CPA",
+      "when": "Dividends are to go to members of the family, or a shareholder takes money out of the corporation as a loan."
+    },
+    {
+      "id": "policy-ownership",
+      "role": "CPA",
+      "when": "A policy is to change owner, or it is owned by one corporation and pays another corporation or a person."
+    },
+    {
+      "id": "underwriting",
+      "role": "MGA_SPECIALIST",
+      "when": "A new policy is proposed: before any application, the amount and what it is for, the financial statements a carrier will ask for, and a life insured who is older, smokes or was rated or declined before."
+    },
+    {
+      "id": "illustration",
+      "role": "CARRIER",
+      "when": "A new policy is proposed: this app takes its premium and any values only from the carrier’s illustration."
+    },
+    {
+      "id": "contract-terms",
+      "role": "CARRIER",
+      "when": "A segregated fund contract is proposed or in place: this app takes its guarantees and its fees only from the insurer’s information folder for that contract."
+    }
+  ],
+  "forbidden": [
+    {
+      "id": "investment-income-at-the-small-business-rate",
+      "statement": "Investment income earned in a corporation is taxed at the small business rate.",
+      "law": [
+        "small-business-deduction",
+        "active-business-and-investment-business",
+        "refundable-tax-on-investment-income"
+      ]
+    },
+    {
+      "id": "ontario-rate-lost-too",
+      "statement": "Once investment income cuts the federal business limit, the lower Ontario rate is lost as well.",
+      "law": [
+        "ontario-small-business-deduction"
+      ]
+    },
+    {
+      "id": "only-interest-counts",
+      "statement": "Only interest counts toward the investment income that cuts the business limit; capital gains and dividends on portfolio shares do not.",
+      "law": [
+        "adjusted-aggregate-investment-income",
+        "aggregate-investment-income"
+      ]
+    },
+    {
+      "id": "holding-company-keeps-the-limit",
+      "statement": "Investment income earned in a holding company does not touch the operating company’s business limit.",
+      "law": [
+        "passive-income-and-the-business-limit",
+        "associated-corporations"
+      ]
+    },
+    {
+      "id": "dividend-up-is-always-free",
+      "statement": "A dividend from the operating company to its holding company is always free of tax.",
+      "law": [
+        "part-iv-tax",
+        "dividend-between-corporations",
+        "dividend-treated-as-a-gain"
+      ]
+    },
+    {
+      "id": "refundable-tax-always-comes-back",
+      "statement": "The refundable tax comes back in full as soon as any dividend is paid.",
+      "law": [
+        "dividend-refund",
+        "cra-on-the-two-accounts"
+      ]
+    },
+    {
+      "id": "policy-money-comes-out-free",
+      "statement": "Money put into a policy the corporation owns can be taken back out at any time without tax.",
+      "law": [
+        "policy-disposition"
+      ]
+    },
+    {
+      "id": "any-death-payment-is-tax-free",
+      "statement": "Any payment from a life insurance policy on a death is free of tax, whatever the policy.",
+      "law": [
+        "death-benefit"
+      ]
+    },
+    {
+      "id": "whole-benefit-is-tax-free-dividend",
+      "statement": "The insurance proceeds are added to the capital dividend account in full, whatever the adjusted cost basis of the policy.",
+      "law": [
+        "insurance-in-the-account"
+      ]
+    },
+    {
+      "id": "pay-it-out-as-a-dividend",
+      "statement": "The corporation can simply pay the insurance money out as a tax-free dividend.",
+      "law": [
+        "capital-dividend-election",
+        "election-above-the-account"
+      ]
+    },
+    {
+      "id": "segregated-fund-value-guaranteed",
+      "statement": "A segregated fund contract guarantees what the investment will be worth.",
+      "law": [
+        "no-promise-of-value"
+      ]
+    },
+    {
+      "id": "segregated-fund-beyond-creditors",
+      "statement": "A segregated fund contract owned by a corporation is always out of reach of the corporation’s creditors.",
+      "law": [
+        "insurance-money-and-creditors"
+      ]
+    },
+    {
+      "id": "segregated-fund-income-waits",
+      "statement": "What a segregated fund earns is not the corporation’s income until money is taken out of the contract.",
+      "law": [
+        "segregated-fund-trust"
+      ]
+    }
+  ],
+  "waiting": [
+    {
+      "point": "What the total of corporate and personal tax comes to when investment income is earned in a corporation and then paid out as dividends, set against earning it personally.",
+      "needs": "The rates of each year under the federal and Ontario Acts, and a calculator that keeps their versions by date. The app has neither, and its model does not work out tax: the figure is the accountant’s."
+    },
+    {
+      "point": "How CRA reads the rules on the income of a segregated fund together with the definition of aggregate investment income, where a corporation owns the contract.",
+      "needs": "A CRA statement on segregated fund income allocated to a corporation. The words of the Act are tied to this template (section 138.1, subsection 104(13), paragraph 108(5)(a), subsection 129(4)); a CRA reading of them together is not in the library."
+    },
+    {
+      "point": "Whether a segregated fund contract that a corporation owns can be reached by the corporation’s creditors.",
+      "needs": "Case law, or a regulator’s reading, on a contract a corporation owns. Subsection 196(2) of the Insurance Act, tied to this template, speaks of a designation in favour of a spouse, child, grandchild or parent of the person whose life is insured. How a court applies it to a corporation is not in the library."
+    },
+    {
+      "point": "What a payment under the death benefit guarantee of a segregated fund contract adds to a corporation’s capital dividend account.",
+      "needs": "A CRA statement on guarantee payments under segregated fund contracts. The library has none."
+    },
+    {
+      "point": "Whether premiums for a policy that a corporation buys with its surplus can be deducted by the corporation.",
+      "needs": "A CRA statement on life insurance premiums outside the collateral case. The saved bulletin IT-309R2 covers only a policy assigned to a lender."
+    },
+    {
+      "point": "Whether insurance money payable to the corporation can be reached by the corporation’s creditors.",
+      "needs": "Case law, or a regulator’s reading, on a corporation that owns a policy and is paid by it. The words of the Insurance Act are tied to this template: section 196 speaks of a designated beneficiary, and section 171 has a beneficiary as a person other than the insured. How a court applies them to such a corporation is not in the library."
+    },
+    {
+      "point": "How the income earned or realized that a dividend between corporations may be paid out of is worked out.",
+      "needs": "A CRA statement on safe income. The words of subsections 55(2) and 55(2.1) are tied to this template; how the amount is worked out is not in the library."
+    },
+    {
+      "point": "Whether money paid up to a holding company as a dividend can still be reached by the creditors of the operating company.",
+      "needs": "Ontario’s law on transfers that defeat creditors and the federal law of bankruptcy. Neither is in the library."
+    },
+    {
+      "point": "How CRA applies the exclusions from the tax on split income to dividends paid to members of a family.",
+      "needs": "CRA’s guidance on the tax on split income. The rule and its main exclusions are tied to this template; the terms they lean on (a related business, an excluded business, excluded shares, a reasonable return) are defined in subsection 120.4(1) of the saved Act and are not tied."
+    }
+  ],
+  "calculators": [
+    {
+      "id": "federal-business-limit",
+      "alternatives": [
+        "corporate-investing",
+        "segregated-funds",
+        "holding-company",
+        "no-insurance"
+      ]
+    },
+    {
+      "id": "cda-life-insurance-proceeds",
+      "alternatives": [
+        "corporate-owned-policy"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "small-business-deduction",
+      "point": "A corporation that was a Canadian-controlled private corporation throughout a taxation year may deduct from its tax an amount equal to its small business deduction rate multiplied by the least of three amounts: one built on its income for the year from an active business carried on in Canada, one built on its taxable income for the year, and its business limit for the year.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "125-1",
+          "words": "There may be deducted from the tax otherwise payable under this Part for a taxation year by a corporation that was, throughout the taxation year, a Canadian-controlled private corporation, an amount equal to the corporation’s small business deduction rate for the taxation year multiplied by the least of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-1-a-i",
+          "words": "the total of all amounts each of which is the amount of income of the corporation for the year from an active business carried on in Canada"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-1-b",
+          "words": "the amount, if any, by which the corporation’s taxable income for the year exceeds the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-1-c",
+          "words": "the corporation’s business limit for the year"
+        }
+      ]
+    },
+    {
+      "id": "active-business-and-investment-business",
+      "point": "An active business carried on by a corporation is any business it carries on other than a specified investment business or a personal services business. A specified investment business is a business the principal purpose of which is to derive income from property, including interest, dividends, rents and royalties. A business in which the corporation employs more than five full-time employees throughout the year is not one, and the definition has other exceptions.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "125-7-active-business-carried-on-by-a-corporation",
+          "words": "active business carried on by a corporation means any business carried on by the corporation other than a specified investment business or a personal services business"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-7-specified-investment-business",
+          "words": "the principal purpose of which is to derive income (including interest, dividends, rents and royalties) from property"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-7-specified-investment-business-a",
+          "words": "the corporation employs in the business throughout the year more than 5 full-time employees"
+        }
+      ]
+    },
+    {
+      "id": "passive-income-and-the-business-limit",
+      "point": "A Canadian-controlled private corporation’s business limit for a taxation year is its business limit otherwise determined less the greater of two amounts. One of the two turns on investment income: it is the limit the corporation would otherwise have, divided by $500,000 and multiplied by five times the amount by which the adjusted aggregate investment income of the corporation, and of any corporation associated with it in the year, for their taxation years that ended in the preceding calendar year exceeds $50,000.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1",
+          "words": "a Canadian-controlled private corporation’s business limit for a particular taxation year ending in a calendar year is the amount, if any, by which its business limit otherwise determined for the particular taxation year exceeds the greater of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1-b-formula",
+          "words": "D/$500,000 × 5(E − $50,000)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1-b-formula-d",
+          "words": "is the amount determined for A in paragraph (a)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1-a-formula-a",
+          "words": "is the amount that would, but for this subsection, be the corporation’s business limit for the particular taxation year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1-b-formula-e",
+          "words": "is the total of all amounts each of which is the adjusted aggregate investment income of the corporation, or of any corporation with which it is associated at any time in the particular taxation year, for each taxation year of the corporation, or associated corporation, as the case may be, that ended in the preceding calendar year"
+        }
+      ]
+    },
+    {
+      "id": "adjusted-aggregate-investment-income",
+      "point": "Adjusted aggregate investment income is what the corporation’s aggregate investment income, as subsection 129(4) defines it, would be with some changes. Taxable capital gains and allowable capital losses from the disposition of a property that is an active asset of the corporation at that time are left out. Of dividends, the one left out is a dividend from a corporation connected with it. Amounts in respect of a life insurance policy that are included in computing the corporation’s income are counted, to the extent they would not otherwise be in its aggregate investment income.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "125-7-adjusted-aggregate-investment-income",
+          "words": "means the amount that would be the aggregate investment income (as defined in subsection 129(4)) of the corporation for the year, if"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-7-adjusted-aggregate-investment-income-a-a-i",
+          "words": "the eligible portion of the corporation’s taxable capital gains (other than taxable capital gains from the disposition of property that is, at the time of disposition, an active asset of the corporation) for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-7-adjusted-aggregate-investment-income-a-a-ii",
+          "words": "the eligible portion of its allowable capital losses (other than allowable capital losses from the disposition of property that is, at the time of disposition, an active asset of the corporation) for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-7-adjusted-aggregate-investment-income-b",
+          "words": "subparagraph (b)(iii) of that definition read as follows"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-7-adjusted-aggregate-investment-income-b-iii",
+          "words": "a dividend from a corporation connected with it"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-7-adjusted-aggregate-investment-income-c-a-ii",
+          "words": "amounts in respect of a life insurance policy that are included in computing the corporation’s income for the year, to the extent that the amounts would not otherwise be included in the computation of the corporation’s aggregate investment income"
+        }
+      ]
+    },
+    {
+      "id": "cra-on-the-reduction",
+      "point": "CRA says that the business limit of a Canadian-controlled private corporation is reduced if it and any corporation it is associated with earn combined income from passive investments from $50,000 to $150,000, and that the limit is nil once that income is more than $150,000. CRA also says that the reduction of the limit is the greater of the reduction for taxable capital and the reduction for passive income.",
+      "passages": [
+        {
+          "source": "cra-t4012-ch4",
+          "place": "passive-income-business-limit-reduction-p",
+          "words": "The business limit of a CCPC is also reduced if the CCPC, and any other corporation it is associated with, earn combined income from $50,000 to $150,000 from passive investments. The business limit is nil once the combined income from passive investments is more than $150,000"
+        },
+        {
+          "source": "cra-t4012-ch4",
+          "place": "line-426-reduced-business-limit-p",
+          "words": "The reduction in a CCPC's business limit is the greater of its taxable capital business limit reduction and its passive income business limit reduction for the year"
+        }
+      ]
+    },
+    {
+      "id": "ontario-small-business-deduction",
+      "point": "A corporation may deduct the Ontario small business deduction for a taxation year if it made a deduction under section 125 of the federal Act for the year, or would have been entitled to one had its federal business limit been determined without reference to subsection 125(5.1). CRA says that the Ontario small business limit is not subject to the federal passive income business limit reduction, and Ontario’s Ministry of Finance says that Ontario does not parallel the federal measure.",
+      "passages": [
+        {
+          "source": "on-taxation-act-2007",
+          "place": "31-1",
+          "words": "A corporation may, in computing the amount of its tax payable under this Division for a taxation year, deduct an Ontario small business deduction if"
+        },
+        {
+          "source": "on-taxation-act-2007",
+          "place": "31-1-a",
+          "words": "the corporation has made a deduction under section 125 of the Federal Act for the year"
+        },
+        {
+          "source": "on-taxation-act-2007",
+          "place": "31-1-b",
+          "words": "the corporation would have been entitled to a deduction under section 125 of the Federal Act if its business limit for the year under paragraph 125 (1) (c) of that Act had been determined without reference to subsection 125 (5.1) of that Act"
+        },
+        {
+          "source": "cra-ontario-sbd",
+          "place": "ontario-small-business-deduction-p-5",
+          "words": "The Ontario small business limit is not subject to the federal passive income business limit reduction"
+        },
+        {
+          "source": "on-page-corporate-income-tax-rates",
+          "place": "small-business-deduction-p-4",
+          "words": "Ontario does not parallel the federal government measure that phases out the $500,000 small business limit for corporations earning between $50,000 and $150,000 of passive investment income in a taxation year"
+        }
+      ]
+    },
+    {
+      "id": "associated-corporations",
+      "point": "One corporation is associated with another in a taxation year if, at any time in the year, one of them controlled the other, directly or indirectly in any manner whatever, or both were controlled by the same person or group of persons. They are associated as well if each was controlled by a person, the two persons were related, and either of them owned not less than 25% of the issued shares of any class, other than a specified class, of each corporation. The subsection has two further cases.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "256-1",
+          "words": "one corporation is associated with another in a taxation year if, at any time in the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "256-1-a",
+          "words": "one of the corporations controlled, directly or indirectly in any manner whatever, the other"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "256-1-b",
+          "words": "both of the corporations were controlled, directly or indirectly in any manner whatever, by the same person or group of persons"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "256-1-c",
+          "words": "each of the corporations was controlled, directly or indirectly in any manner whatever, by a person and the person who so controlled one of the corporations was related to the person who so controlled the other, and either of those persons owned, in respect of each corporation, not less than 25% of the issued shares of any class, other than a specified class, of the capital stock thereof"
+        }
+      ]
+    },
+    {
+      "id": "aggregate-investment-income",
+      "point": "A corporation’s aggregate investment income for a taxation year is the total of two amounts, less its losses for the year from a source that is a property. The first is the eligible portion of its taxable capital gains for the year, less the eligible portion of its allowable capital losses for the year and the amount deducted under paragraph 111(1)(b) in computing its taxable income. The second is its income for the year from a source that is a property; exempt income and the portion of a dividend that was deductible in computing its taxable income are among what is left out of it. Income from a property takes in the income from a specified investment business the corporation carries on in Canada. It does not take in the income from property that is incident to or pertains to an active business the corporation carries on, or that is used or held principally for the purpose of gaining or producing income from such a business.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-aggregate-investment-income",
+          "words": "aggregate investment income of a corporation for a taxation year means the amount, if any, by which the total of all amounts, each of which is"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-aggregate-investment-income-a-i",
+          "words": "the eligible portion of the corporation’s taxable capital gains for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-aggregate-investment-income-a-ii",
+          "words": "the eligible portion of its allowable capital losses for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-aggregate-investment-income-a-iii",
+          "words": "the amount, if any, deducted under paragraph 111(1)(b) in computing its taxable income for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-aggregate-investment-income-b",
+          "words": "the corporation’s income for the year from a source that is a property, other than"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-aggregate-investment-income-b-i",
+          "words": "exempt income"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-aggregate-investment-income-b-iii",
+          "words": "the portion of any dividend that was deductible in computing the corporation’s taxable income for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-aggregate-investment-income-cont",
+          "words": "exceeds the total of all amounts, each of which is the corporation’s loss for the year from a source that is a property"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-income-a",
+          "words": "includes the income or loss from a specified investment business carried on by it in Canada other than income or loss from a source outside Canada"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-income-b-i",
+          "words": "the income or loss from any property that is incident to or pertains to an active business carried on by it"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-income-b-ii",
+          "words": "the income or loss from any property that is used or held principally for the purpose of gaining or producing income from an active business carried on by it"
+        }
+      ]
+    },
+    {
+      "id": "refundable-tax-on-investment-income",
+      "point": "A corporation that is a Canadian-controlled private corporation throughout a taxation year, or a substantive CCPC at any time in it, has added to its tax for the year 10 2/3% of the lesser of two amounts: its aggregate investment income for the year, and the amount by which its taxable income for the year exceeds the least of the three amounts of the small business deduction.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "123.3",
+          "words": "There shall be added to the tax otherwise payable under this Part for each taxation year by a corporation that is a Canadian-controlled private corporation throughout the year — or a substantive CCPC at any time in the year — an amount equal to 10 2/3% of the lesser of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "123.3-a",
+          "words": "the corporation’s aggregate investment income for the year (within the meaning assigned by subsection 129(4))"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "123.3-b",
+          "words": "the amount, if any, by which its taxable income for the year exceeds the least of the amounts determined in respect of it for the year under paragraphs 125(1)(a) to (c)"
+        }
+      ]
+    },
+    {
+      "id": "non-eligible-account",
+      "point": "A corporation’s non-eligible refundable dividend tax on hand at the end of a taxation year takes in three amounts and comes down by one. For a corporation that was a Canadian-controlled private corporation throughout the year, or a substantive CCPC at any time in it, it takes in the least of three figures: one that starts from 30 2/3% of its aggregate investment income for the year, 30 2/3% of the amount by which its taxable income exceeds a total that includes the least of the three amounts of the small business deduction, and its tax for the year under Part I. It takes in its Part IV tax for the year, less the part that goes to the eligible account, and, if it was a private corporation at the end of the preceding year, the balance at the end of that year. It comes down by the dividend refund the corporation had from this account for the preceding year.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-non-eligible-refundable-dividend-tax-on-hand",
+          "words": "non-eligible refundable dividend tax on hand, of a corporation at the end of a taxation year, means the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-non-eligible-refundable-dividend-tax-on-hand-a",
+          "words": "if the corporation was a Canadian-controlled private corporation throughout the year or a substantive CCPC at any time in the year, the least of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-non-eligible-refundable-dividend-tax-on-hand-a-i-formula-a",
+          "words": "is 30 2/3% of the corporation’s aggregate investment income for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-non-eligible-refundable-dividend-tax-on-hand-a-ii",
+          "words": "30 2/3% of the amount, if any, by which the corporation’s taxable income for the year exceeds the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-non-eligible-refundable-dividend-tax-on-hand-a-ii-a",
+          "words": "the least of the amounts determined under paragraphs 125(1)(a) to (c) in respect of the corporation for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-non-eligible-refundable-dividend-tax-on-hand-a-iii",
+          "words": "the corporation’s tax for the year payable under this Part"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-non-eligible-refundable-dividend-tax-on-hand-b",
+          "words": "the total of the taxes payable under Part IV by the corporation for the year less the amount determined under paragraph (a) of the definition eligible refundable dividend tax on hand in respect of the corporation for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-non-eligible-refundable-dividend-tax-on-hand-c",
+          "words": "if the corporation was a private corporation at the end of its preceding taxation year, the corporation’s non-eligible refundable dividend tax on hand at the end of that preceding year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-non-eligible-refundable-dividend-tax-on-hand-d",
+          "words": "the portion, if any, of the corporation’s dividend refund from its non-eligible refundable dividend tax on hand determined, for its preceding taxation year, under clause (1)(a)(ii)(A)"
+        }
+      ]
+    },
+    {
+      "id": "eligible-account",
+      "point": "A corporation’s eligible refundable dividend tax on hand at the end of a taxation year takes in its Part IV tax for the year on eligible dividends received from corporations it is not connected with, and on taxable dividends received from corporations it is connected with to the extent those dividends caused the payer a dividend refund from the payer’s own eligible account. Where it was a private corporation at the end of the preceding year, it takes in the balance at the end of that year. It comes down by the dividend refunds the corporation had from this account for the preceding year. The definition has one more amount, for dividends received in a year that began after 2018.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-eligible-refundable-dividend-tax-on-hand",
+          "words": "eligible refundable dividend tax on hand, of a particular corporation at the end of a taxation year, means the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-eligible-refundable-dividend-tax-on-hand-a",
+          "words": "the total of the taxes payable under Part IV by the particular corporation for the year in respect of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-eligible-refundable-dividend-tax-on-hand-a-i",
+          "words": "eligible dividends received by the particular corporation in the year from corporations other than corporations with which the particular corporation is connected"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-eligible-refundable-dividend-tax-on-hand-a-ii",
+          "words": "taxable dividends received by the particular corporation in the year from corporations that are connected with the particular corporation to the extent that such dividends caused a dividend refund to those corporations from their eligible refundable dividend tax on hand"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-eligible-refundable-dividend-tax-on-hand-a-iii",
+          "words": "eligible dividends received by the particular corporation in a taxation year that began after 2018"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-eligible-refundable-dividend-tax-on-hand-b",
+          "words": "where the particular corporation was a private corporation at the end of its preceding taxation year, the particular corporation’s eligible refundable dividend tax on hand at the end of that preceding year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-4-eligible-refundable-dividend-tax-on-hand-c",
+          "words": "the portion, if any, of the particular corporation’s dividend refund from its eligible refundable dividend tax on hand determined, for its preceding taxation year"
+        }
+      ]
+    },
+    {
+      "id": "part-iv-tax",
+      "point": "A corporation that is at any time in a taxation year a private corporation or a subject corporation pays a tax under Part IV of 38 1/3% of the assessable dividends it receives in the year from corporations other than payer corporations connected with it. On an assessable dividend from a private corporation or a subject corporation that was a payer corporation connected with it, it pays a share of that corporation’s dividend refund for the year in which the dividend was paid: the proportion that the dividend it received is of all the taxable dividends the payer paid in that year at a time when it was a private corporation or a subject corporation. From the total the section takes off 38 1/3% of such part of the corporation’s non-capital losses and farm losses, of the year and of other years, as it claims, within a limit the paragraph sets.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "186-1",
+          "words": "that is at any time in a taxation year a private corporation or a subject corporation shall, on or before its balance-due day for the year, pay a tax under this Part"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-1-a",
+          "words": "38 1/3% of all assessable dividends received by the particular corporation in the year from corporations other than payer corporations connected with it"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-1-b",
+          "words": "all amounts, each of which is an amount in respect of an assessable dividend received by the particular corporation in the year from a private corporation or a subject corporation that was a payer corporation connected with the particular corporation, equal to that proportion of the payer corporation’s dividend refund (within the meaning assigned by paragraph 129(1)(a)) for its taxation year in which it paid the dividend that"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-1-b-i",
+          "words": "the amount of the dividend received by the particular corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-1-b-ii",
+          "words": "the total of all taxable dividends paid by the payer corporation in its taxation year in which it paid the dividend and at a time when it was a private corporation or a subject corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-1-cont",
+          "words": "exceeds 38 1/3% of the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-1-c",
+          "words": "such part of the particular corporation’s non-capital loss and farm loss for the year as it claims"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-1-d",
+          "words": "such part of the particular corporation’s"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-1-d-i",
+          "words": "non-capital loss for any of its 20 taxation years immediately preceding or 3 taxation years immediately following the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-1-d-ii",
+          "words": "farm loss for any of its 20 taxation years immediately preceding or 3 taxation years immediately following the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-1-d-cont",
+          "words": "as it claims"
+        }
+      ]
+    },
+    {
+      "id": "connected-corporations",
+      "point": "For Part IV, a payer corporation is connected with a corporation if it is controlled by that corporation, or if that corporation owns more than 10% of the payer’s issued share capital with full voting rights and shares worth more than 10% of the fair market value of all the payer’s issued shares. For this purpose one corporation is controlled by another if more than 50% of its issued share capital with full voting rights belongs to the other, to persons with whom the other does not deal at arm’s length, or to the other and such persons together.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "186-4",
+          "words": "a payer corporation is connected with a particular corporation at any time in a taxation year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-4-a",
+          "words": "the payer corporation is controlled (otherwise than by virtue of a right referred to in paragraph 251(5)(b)) by the particular corporation at that time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-4-b-i",
+          "words": "more than 10% of the issued share capital (having full voting rights under all circumstances) of the payer corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-4-b-ii",
+          "words": "shares of the capital stock of the payer corporation having a fair market value of more than 10% of the fair market value of all of the issued shares of the capital stock of the payer corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "186-2",
+          "words": "one corporation is controlled by another corporation if more than 50% of its issued share capital (having full voting rights under all circumstances) belongs to the other corporation, to persons with whom the other corporation does not deal at arm’s length, or to the other corporation and persons with whom the other corporation does not deal at arm’s length"
+        }
+      ]
+    },
+    {
+      "id": "dividend-refund",
+      "point": "Where a corporation’s return for a taxation year is made within three years after the end of the year, the Minister may refund an amount in respect of the taxable dividends the corporation paid in the year at a time when it was a private corporation. In respect of eligible dividends the refund is the lesser of 38 1/3% of the eligible dividends paid in the year and the eligible refundable dividend tax on hand at the end of the year. In respect of other taxable dividends it is the lesser of 38 1/3% of those dividends and the non-eligible refundable dividend tax on hand at the end of the year; where the first of those two is the larger, the excess is refunded as far as the eligible account, less what was refunded for eligible dividends, allows.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "129-1",
+          "words": "Where a return of a corporation’s income under this Part for a taxation year is made within 3 years after the end of the year, the Minister"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a",
+          "words": "in respect of taxable dividends paid by the corporation on shares of its capital stock in the year, and at a time when it was a private corporation, equal to the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-i",
+          "words": "in respect of eligible dividends, an amount equal to the lesser of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-i-a",
+          "words": "38 1/3% of the total of all eligible dividends paid by it in the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-i-b",
+          "words": "its eligible refundable dividend tax on hand at the end of the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-ii",
+          "words": "in respect of taxable dividends (other than eligible dividends), an amount equal to the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-ii-a-i",
+          "words": "38 1/3% of the total of all taxable dividends (other than eligible dividends) paid by it in the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-ii-a-ii",
+          "words": "its non-eligible refundable dividend tax on hand at the end of the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-ii-b-i",
+          "words": "if the amount determined under subclause (A)(I) exceeds the amount determined under subclause (A)(II), the lesser of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-ii-b-i-1",
+          "words": "the amount of the excess"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "129-1-a-ii-b-i-2",
+          "words": "the amount by which the corporation’s eligible refundable dividend tax on hand at the end of the year exceeds the amount, if any, determined under subparagraph (i) for the year"
+        }
+      ]
+    },
+    {
+      "id": "cra-on-the-two-accounts",
+      "point": "CRA says that a private corporation’s eligible dividends generate dividend refunds from its eligible account, and that its other dividends generate refunds from the non-eligible account first and then possibly from the eligible account. CRA says that CCPCs and substantive CCPCs generate non-eligible refundable dividend tax on hand on the refundable portion of the Part I tax they pay on investment income, and both accounts on the Part IV tax they pay on dividends they receive. CRA also says that a dividend refund is not issued where the return is not filed within three years of the end of the tax year.",
+      "passages": [
+        {
+          "source": "cra-t4012-ch6",
+          "place": "dividend-refund-p",
+          "words": "eligible dividends generate dividend refunds from the ERDTOH"
+        },
+        {
+          "source": "cra-t4012-ch6",
+          "place": "dividend-refund-p",
+          "words": "generate dividend refunds from the NERDTOH first, and then possibly from the ERDTOH"
+        },
+        {
+          "source": "cra-t4012-ch6",
+          "place": "lines-530-and-545-p-2",
+          "words": "CCPCs and substantive CCPCs generate NERDTOH on the refundable portion of Part I tax they pay on investment income. They also generate both ERDTOH and NERDTOH on the Part IV tax they pay on dividends they receive"
+        },
+        {
+          "source": "cra-t4012-ch6",
+          "place": "note-3-p",
+          "words": "If your income tax return is not filed within three years of the end of the tax year, the dividend refund becomes statute barred, and will not be issued"
+        }
+      ]
+    },
+    {
+      "id": "eligible-dividend-designation",
+      "point": "An eligible dividend is the portion of a taxable dividend, paid by a corporation resident in Canada to a person resident in Canada, that the corporation designates as eligible; it designates it by notifying in writing, at the time the dividend is paid, each person to whom the dividend is paid. A corporation that has made an excessive eligible dividend designation pays a tax under Part III.1 of 20% of the excess, and a further 10% of it where the excess arises because of paragraph (c) of the definition of an excessive eligible dividend designation. CRA says that a Canadian-controlled private corporation may pay eligible dividends to the extent of its general rate income pool without that tax, and that the pool generally reflects taxable income that has not benefited from the small business deduction or any other special tax rate.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-eligible-dividend-a",
+          "words": "an amount that is equal to the portion of a taxable dividend that is received by a person resident in Canada, paid by a corporation resident in Canada and designated under subsection (14) to be an eligible dividend"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-14",
+          "words": "A corporation designates a portion of a dividend it pays at any time to be an eligible dividend by notifying in writing at that time each person or partnership to whom the dividend is paid that the portion of the dividend is an eligible dividend"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "185.1-1",
+          "words": "A corporation that has made an excessive eligible dividend designation in respect of an eligible dividend paid by it at any time in a taxation year shall, on or before the corporation’s balance-due day for the taxation year, pay a tax under this Part"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "185.1-1-a",
+          "words": "20% of the excessive eligible dividend designation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "185.1-1-b",
+          "words": "if the excessive eligible dividend designation arises because of the application of paragraph (c) of the definition excessive eligible dividend designation in subsection 89(1), 10% of the excessive eligible dividend designation"
+        },
+        {
+          "source": "cra-grip",
+          "place": "general-rate-income-pool-grip-p",
+          "words": "may pay eligible dividends to the extent of its general rate income pool (GRIP) without incurring Part III.1 tax"
+        },
+        {
+          "source": "cra-grip",
+          "place": "note-p",
+          "words": "The GRIP is a balance that generally reflects taxable income that has not benefited from the small business deduction or any other special tax rate"
+        }
+      ]
+    },
+    {
+      "id": "taxable-dividend-in-income",
+      "point": "A taxable dividend is a dividend other than, among others, one on which the corporation paying it elected under subsection 83(2). Amounts received from corporations resident in Canada as taxable dividends are brought into the income of the taxpayer who receives them, as subsection 82(1) provides.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-taxable-dividend",
+          "words": "taxable dividend means a dividend other than"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-taxable-dividend-a",
+          "words": "a dividend in respect of which the corporation paying the dividend has elected in accordance with subsection 83(1) as it read prior to 1979 or in accordance with subsection 83(2)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "82-1",
+          "words": "In computing the income of a taxpayer for a taxation year, there shall be included the total of the following amounts"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "82-1-a-i",
+          "words": "received by the taxpayer in the taxation year from corporations resident in Canada as, on account of, in lieu of payment of or in satisfaction of, taxable dividends"
+        }
+      ]
+    },
+    {
+      "id": "split-income",
+      "point": "There is added to the tax of a specified individual for a taxation year the highest individual percentage for the year multiplied by the individual’s split income for the year. Split income takes in, among other amounts and excluded amounts aside, what the individual has to include in income in respect of taxable dividends received on shares of a corporation, other than shares of a class listed on a designated stock exchange or shares of a mutual fund corporation.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "120.4-2",
+          "words": "There shall be added to a specified individual’s tax payable under this Part for a taxation year the highest individual percentage for the year multiplied by the individual’s split income for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "120.4-1-split-income",
+          "words": "means the total of all amounts (other than excluded amounts) each of which is"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "120.4-1-split-income-a",
+          "words": "an amount required to be included in computing the individual’s income for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "120.4-1-split-income-a-i",
+          "words": "in respect of taxable dividends received by the individual in respect of shares of the capital stock of a corporation (other than shares of a class listed on a designated stock exchange or shares of the capital stock of a mutual fund corporation)"
+        }
+      ]
+    },
+    {
+      "id": "split-income-exclusions",
+      "point": "Excluded amounts are left out of split income. An excluded amount is an individual’s income for the year from a property, or taxable capital gain or profit for the year from the disposition of one, to the extent that the amount comes within one of the cases the definition lists. For an individual who has attained the age of 17 years before the year, one case is an amount not derived, directly or indirectly, from a related business in respect of the individual for the year, and another is an amount derived from an excluded business of the individual. For an individual who has attained the age of 24 years before the year, there are as well income from, or a taxable capital gain from the disposition of, excluded shares of the individual, and a reasonable return in respect of the individual. The definition has other cases, and the terms it leans on are defined in the same subsection.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "120.4-1-excluded-amount",
+          "words": "excluded amount, in respect of an individual for a taxation year, means an amount that is the individual’s income for the year from, or the individual’s taxable capital gain or profit for the year from the disposition of, a property to the extent that the amount"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "120.4-1-excluded-amount-e",
+          "words": "if the individual has attained the age of 17 years before the year, is"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "120.4-1-excluded-amount-e-i",
+          "words": "not derived directly or indirectly from a related business in respect of the individual for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "120.4-1-excluded-amount-e-ii",
+          "words": "derived directly or indirectly from an excluded business of the individual for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "120.4-1-excluded-amount-g",
+          "words": "if the individual has attained the age of 24 years before the year, is"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "120.4-1-excluded-amount-g-i",
+          "words": "income from, or a taxable capital gain from the disposition of, excluded shares of the individual"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "120.4-1-excluded-amount-g-ii",
+          "words": "a reasonable return in respect of the individual"
+        }
+      ]
+    },
+    {
+      "id": "shareholder-loan",
+      "point": "Where a person who is a shareholder of a corporation, or is connected with a shareholder, and is not a corporation resident in Canada receives a loan from the corporation, or from a corporation related to it, or becomes indebted to one of them, the amount of the loan or indebtedness is included in computing that person’s income for the year. The rule does not apply to a loan or indebtedness repaid within one year after the end of the lender’s taxation year in which it was made, where the repayment was not part of a series of loans or other transactions and repayments. The section has other exceptions.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "15-2",
+          "words": "Where a person (other than a corporation resident in Canada)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "15-2-a",
+          "words": "a shareholder of a particular corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "15-2-b",
+          "words": "connected with a shareholder of a particular corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "15-2-cont",
+          "words": "and the person or partnership has in a taxation year received a loan from or become indebted to (otherwise than by way of a pertinent loan or indebtedness) the particular corporation, any other corporation related to the particular corporation or a partnership of which the particular corporation or a corporation related to the particular corporation is a member, the amount of the loan or indebtedness is included in computing the income for the year of the person or partnership"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "15-2.6",
+          "words": "Subsection 15(2) does not apply to a loan or an indebtedness repaid within one year after the end of the taxation year of the lender or creditor in which the loan was made or the indebtedness arose, where it is established, by subsequent events or otherwise, that the repayment was not part of a series of loans or other transactions and repayments"
+        }
+      ]
+    },
+    {
+      "id": "dividend-solvency-ontario",
+      "point": "The directors of an Ontario corporation shall not declare, and the corporation shall not pay, a dividend if there are reasonable grounds for believing that the corporation is, or after the payment would be, unable to pay its liabilities as they become due, or that the realizable value of its assets would thereby be less than the aggregate of its liabilities and its stated capital of all classes.",
+      "passages": [
+        {
+          "source": "on-business-corporations-act",
+          "place": "38-3",
+          "words": "The directors shall not declare and the corporation shall not pay a dividend if there are reasonable grounds for believing that"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "38-3-a",
+          "words": "the corporation is or, after the payment, would be unable to pay its liabilities as they become due"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "38-3-b",
+          "words": "the realizable value of the corporation’s assets would thereby be less than the aggregate of"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "38-3-b-i",
+          "words": "its liabilities"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "38-3-b-ii",
+          "words": "its stated capital of all classes"
+        }
+      ]
+    },
+    {
+      "id": "dividend-solvency-federal",
+      "point": "A federal corporation shall not declare or pay a dividend if there are reasonable grounds for believing that the corporation is, or would after the payment be, unable to pay its liabilities as they become due, or that the realizable value of its assets would thereby be less than the aggregate of its liabilities and stated capital of all classes.",
+      "passages": [
+        {
+          "source": "ca-cbca-full",
+          "place": "42",
+          "words": "A corporation shall not declare or pay a dividend if there are reasonable grounds for believing that"
+        },
+        {
+          "source": "ca-cbca-full",
+          "place": "42-a",
+          "words": "the corporation is, or would after the payment be, unable to pay its liabilities as they become due"
+        },
+        {
+          "source": "ca-cbca-full",
+          "place": "42-b",
+          "words": "the realizable value of the corporation’s assets would thereby be less than the aggregate of its liabilities and stated capital of all classes"
+        }
+      ]
+    },
+    {
+      "id": "half-of-a-capital-gain",
+      "point": "Subject to three paragraphs the section names, a taxpayer’s taxable capital gain from the disposition of a property is one half of the capital gain, and the allowable capital loss is one half of the capital loss.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "38-a",
+          "words": "subject to paragraphs (a.1) to (a.3), a taxpayer’s taxable capital gain for a taxation year from the disposition of any property is ½ of the taxpayer’s capital gain for the year from the disposition of the property"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "38-b",
+          "words": "a taxpayer’s allowable capital loss for a taxation year from the disposition of any property is 1/2 of the taxpayer’s capital loss for the year from the disposition of that property"
+        }
+      ]
+    },
+    {
+      "id": "capital-losses-and-the-account",
+      "point": "CRA says that the first component of the account is the excess of the non-taxable portion of capital gains over the non-deductible portion of capital losses, that a capital loss reduces that component, and that a negative balance in it is not carried over to the balance of the account and does not reduce the other components.",
+      "passages": [
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.45",
+          "words": "the first component of the CDA is the excess of the non-taxable portion of capital gains over the non-deductible portion of capital losses realized by the corporation over the relevant period"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.45",
+          "words": "When a capital loss is realized, the amount of the first component added to the corporation’s CDA is reduced"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.45",
+          "words": "a negative balance in that component is not carried over to the computation of the CDA balance itself"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.45",
+          "words": "it does not reduce the aggregate amount of the other components included in the corporation’s CDA"
+        }
+      ]
+    },
+    {
+      "id": "dividend-between-corporations",
+      "point": "A corporation that receives a taxable dividend from a taxable Canadian corporation, or from a corporation resident in Canada that it controls, may deduct an amount equal to the dividend from its income for the year in computing its taxable income. Other provisions of the Act deny or cut back the deduction in cases they name; this point does not state them.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "112-1",
+          "words": "Where a corporation in a taxation year has received a taxable dividend from"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-1-a",
+          "words": "a taxable Canadian corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-1-b",
+          "words": "a corporation resident in Canada (other than a non-resident-owned investment corporation or a corporation exempt from tax under this Part) and controlled by it"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-1-cont",
+          "words": "an amount equal to the dividend may be deducted from the income of the receiving corporation for the year for the purpose of computing its taxable income"
+        }
+      ]
+    },
+    {
+      "id": "dividend-treated-as-a-gain",
+      "point": "Where subsection 55(2) applies to a taxable dividend a corporation receives, the dividend is deemed not to be a dividend. It is deemed to be proceeds of disposition of the share where it is received on a redemption, acquisition or cancellation of the share to which subsection 84(2) or (3) applies, and otherwise a gain from the disposition of a capital property. The part of a dividend subject to Part IV tax that is not refunded as a consequence of a dividend paid as part of the series is left out. The subsection applies to a taxable dividend received as part of a transaction or event or a series of them where three things hold. The recipient is entitled to deduct the dividend under subsection 112(1) or (2) or 138(6). One of the purposes of the dividend (for a dividend under subsection 84(3), one of its results) is a significant reduction of the capital gain that a disposition of a share at fair market value would have realized; or, for a dividend other than one received on such a redemption, one of its purposes is a significant reduction in the fair market value of a share or a significant increase in the cost of the recipient’s property. And the dividend exceeds the income earned or realized by any corporation, after 1971 and before the safe-income determination time, that could reasonably be considered to contribute to the capital gain on the share. Subsection 55(3) takes two kinds of dividend out of the rule: one received on such a redemption where the series held none of the dispositions to an unrelated person, and none of the significant increases in an unrelated person’s interest, that the paragraph lists; and one received in the course of a reorganization the subsection describes.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "55-2",
+          "words": "If this subsection applies to a taxable dividend received by a dividend recipient, notwithstanding any other provision of this Act, the amount of the dividend (other than the portion of it, if any, subject to tax under Part IV that is not refunded as a consequence of the payment of a dividend by a corporation where the payment is part of the series referred to in subsection (2.1)) is deemed"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-2-a",
+          "words": "not to be a dividend received by the dividend recipient"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-2-b",
+          "words": "if the dividend is received on a redemption, acquisition or cancellation of a share, by the corporation that issued the share, to which subsection 84(2) or (3) applies, to be proceeds of disposition of the share that is redeemed, acquired or cancelled"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-2-c",
+          "words": "if paragraph (b) does not apply to the dividend, to be a gain of the dividend recipient, for the year in which the dividend was received, from the disposition of a capital property"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-2.1",
+          "words": "Subsection (2) applies to a taxable dividend received by a corporation resident in Canada (in subsections (2) to (2.2) and (2.4) referred to as the dividend recipient) as part of a transaction or event or a series of transactions or events if"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-2.1-a",
+          "words": "the dividend recipient is entitled to a deduction in respect of the dividend under subsection 112(1) or (2) or 138(6)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-2.1-b-i",
+          "words": "one of the purposes of the payment or receipt of the dividend (or, in the case of a dividend under subsection 84(3), one of the results of which) is to effect a significant reduction in the portion of the capital gain that, but for the dividend, would have been realized on a disposition at fair market value of any share of capital stock immediately before the dividend"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-2.1-b-ii",
+          "words": "the dividend (other than a dividend that is received on a redemption, acquisition or cancellation of a share, by the corporation that issued the share, to which subsection 84(2) or (3) applies) is received on a share that is held as capital property by the dividend recipient and one of the purposes of the payment or receipt of the dividend is to effect"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-2.1-b-ii-a",
+          "words": "a significant reduction in the fair market value of any share"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-2.1-b-ii-b",
+          "words": "a significant increase in the cost of property"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-2.1-c",
+          "words": "the amount of the dividend exceeds the amount of the income earned or realized by any corporation — after 1971 and before the safe-income determination time for the transaction, event or series — that could reasonably be considered to contribute to the capital gain that could be realized on a disposition at fair market value, immediately before the dividend, of the share on which the dividend is received"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-3",
+          "words": "Subsection 55(2) does not apply to any dividend received by a corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-3-a",
+          "words": "in the case of a dividend that is received on a redemption, acquisition or cancellation of a share, by the corporation that issued the share, to which subsection 84(2) or (3) applies, if, as part of a transaction or event or a series of transactions or events as a part of which the dividend is received, there was not at any particular time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-3-a-i",
+          "words": "a disposition of property, other than"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-3-a-i-cont",
+          "words": "to a person or partnership that was an unrelated person immediately before the particular time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-3-a-ii",
+          "words": "a significant increase"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-3-a-ii",
+          "words": "in the total direct interest in any corporation of one or more persons or partnerships that were unrelated persons immediately before the particular time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-3-b",
+          "words": "if the dividend was received"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "55-3-b-i",
+          "words": "in the course of a reorganization in which"
+        }
+      ]
+    },
+    {
+      "id": "segregated-fund-contract",
+      "point": "In Ontario a variable insurance contract is an annuity or life insurance contract for which the reserves, or a part of them, vary in amount with the market value of a specified group of assets held in a separate and distinct fund. For the life insurance Part of the Insurance Act, an undertaking entered into by an insurer to provide an annuity is deemed to be life insurance.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "110-1-variable-insurance-contract",
+          "words": "means an annuity or life insurance contract for which the reserves or a part thereof vary in amount with the market value of a specified group of assets held in a separate and distinct fund"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "171-2",
+          "words": "an undertaking entered into by an insurer to provide an annuity, or what would be an annuity except that the periodic payments may be unequal in amount, shall be deemed to be and always to have been life insurance"
+        }
+      ]
+    },
+    {
+      "id": "segregated-fund-trust",
+      "point": "For income tax, a segregated fund behind life insurance policies whose reserves vary with the value of its property is treated as a trust. The property of the fund and the income that has accrued on it are deemed to be the property and income of the trust and not of the insurer, and the policyholder is deemed to have an interest in the trust. The taxable income of the trust is deemed to be an amount that has become payable in the year to the beneficiaries under it, in the amounts the terms of the policy determine. A capital gain or a capital loss of the trust is deemed to be a capital gain or a capital loss of the policyholder, to the extent that the policyholder’s benefits under the policy are affected by it. An amount the policyholder receives in respect of a benefit that varies with the value of the fund is deemed to be proceeds from the disposition of an interest in the trust. Under the rules for trusts, an amount that became payable in the trust’s year to a beneficiary is included in the beneficiary’s income, and an amount so included is deemed to be income from a property that is an interest in the trust.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "138.1-1",
+          "words": "In respect of life insurance policies for which all or any part of an insurer’s reserves vary in amount depending on the fair market value of a specified group of properties that is reported to a relevant authority (as defined in subsection 138(12)) as a segregated fund (in this section referred to as a “segregated fund”), for the purposes of this Part, the following rules apply"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "138.1-1-a",
+          "words": "is deemed to be created at the time that is the later of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "138.1-1-b",
+          "words": "property that has been allocated to and that remains a part of the segregated fund, and any income that has accrued on that property is deemed to be the property and income of the related segregated fund trust and not to be the property and income of the insurer"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "138.1-1-e-i",
+          "words": "the respective segregated fund policyholder is deemed to have an interest in the related segregated fund trust"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "138.1-1-f",
+          "words": "the taxable income of the related segregated fund trust is deemed for the purposes of subsections 104(6), (13) and (24) to be an amount that has become payable in the year to the beneficiaries under the segregated fund trust and the amount therefor in respect of any particular beneficiary is equal to the amount determined by reference to the terms and conditions of the segregated fund policy"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "138.1-1-j",
+          "words": "the obligations of an insurer in respect of a benefit that is payable under a segregated fund policy, the amount of which benefit varies with the fair market value of the segregated fund at the time the benefit becomes payable, are deemed to be obligations of the trustee under the related segregated fund trust and not of the insurer and any amount received by the policyholder or that the policyholder became entitled to receive at any particular time in a year in respect of those obligations is deemed to be proceeds from the disposition of an interest in the related segregated fund trust"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "138.1-3",
+          "words": "A capital gain or capital loss of a related segregated fund trust from the disposition of any property shall, to the extent that a policyholder’s benefits under a policy or the interest in the trust of any other beneficiary is affected by that gain or loss, be deemed to be a capital gain or capital loss, as the case may be, of the policyholder or other beneficiary and not that of the trust"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "104-13",
+          "words": "There shall be included in computing the income for a particular taxation year of a beneficiary under a trust such of the following amounts as are applicable"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "104-13-a",
+          "words": "as became payable in the trust’s year to the beneficiary"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "108-5-a",
+          "words": "an amount included in computing the income for a taxation year of a beneficiary of a trust under subsection 104(13) or (14) or section 105 shall be deemed to be income of the beneficiary for the year from a property that is an interest in the trust and not from any other source"
+        }
+      ]
+    },
+    {
+      "id": "no-promise-of-value",
+      "point": "In Ontario it is an unfair or deceptive act or practice for an insurer, in connection with the sale or marketing of variable insurance contracts, to give an undertaking or make a promise as to the future value of a fund, as to an interest in a fund, or as to a benefit supported by a fund other than a guarantee, in the contract, that all or a portion of the premiums will be returned on the death of the insured or at the maturity of the contract. It is one as well to make a comparison between a variable insurance contract and another type of investment that misrepresents the other type of investment, or its advantages or disadvantages.",
+      "passages": [
+        {
+          "source": "on-reg-132-97-variable-insurance-contracts",
+          "place": "5",
+          "words": "It is an unfair or deceptive act or practice for an insurer, in connection with the sale or marketing of variable insurance contracts"
+        },
+        {
+          "source": "on-reg-132-97-variable-insurance-contracts",
+          "place": "5-a",
+          "words": "to give an undertaking or make a promise as to"
+        },
+        {
+          "source": "on-reg-132-97-variable-insurance-contracts",
+          "place": "5-a-i",
+          "words": "the future value of a fund"
+        },
+        {
+          "source": "on-reg-132-97-variable-insurance-contracts",
+          "place": "5-a-ii",
+          "words": "an interest in a fund"
+        },
+        {
+          "source": "on-reg-132-97-variable-insurance-contracts",
+          "place": "5-a-iii",
+          "words": "a benefit supported by a fund other than a guarantee, in the variable insurance contract, that all or a portion of the premiums will be returned on the death of the insured or at the maturity of the contract"
+        },
+        {
+          "source": "on-reg-132-97-variable-insurance-contracts",
+          "place": "5-b",
+          "words": "to make a comparison between a variable insurance contract and another type of investment that misrepresents the other type of investment or that misrepresents its advantages or disadvantages"
+        }
+      ]
+    },
+    {
+      "id": "insurance-money-and-creditors",
+      "point": "In Ontario’s rules for life insurance, the insured is the person who makes the contract with the insurer (group insurance aside), and a beneficiary is a person, other than the insured or the insured’s personal representative, to whom or for whose benefit the insurance money is made payable. Where a beneficiary is designated, the insurance money is, from the event on which it becomes payable, not part of the estate of the insured and not subject to the claims of the creditors of the insured. While a designation in favour of a spouse, child, grandchild or parent of a person whose life is insured is in effect, the rights and interests of the insured in the insurance money and in the contract are exempt from execution or seizure.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "171-1-insured-b",
+          "words": "in all other cases, means the person who makes a contract with an insurer"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "171-1-beneficiary",
+          "words": "means a person, other than the insured or the insured’s personal representative, to whom or for whose benefit insurance money is made payable in a contract or by a declaration"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "196-1",
+          "words": "Where a beneficiary is designated, the insurance money, from the time of the happening of the event upon which the insurance money becomes payable, is not part of the estate of the insured and is not subject to the claims of the creditors of the insured"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "196-2",
+          "words": "While a designation in favour of a spouse, child, grandchild or parent of a person whose life is insured, or any of them, is in effect, the rights and interests of the insured in the insurance money and in the contract are exempt from execution or seizure"
+        }
+      ]
+    },
+    {
+      "id": "insurable-interest",
+      "point": "In Ontario a contract of life insurance is void if the insured has no insurable interest at the time it would take effect, unless it is a contract of group insurance or the person whose life is insured has consented in writing.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "178-1",
+          "words": "where at the time a contract would otherwise take effect the insured has no insurable interest, the contract is void"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2",
+          "words": "A contract is not void for lack of insurable interest,"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2-a",
+          "words": "if it is a contract of group insurance; or"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2-b",
+          "words": "if the person whose life is insured has consented in writing to the insurance being placed on his or her life"
+        }
+      ]
+    },
+    {
+      "id": "insurable-interest-of-a-corporation",
+      "point": "A person that is not a natural person, a corporation for one, has an insurable interest in the lives of its directors, officers and employees, and of a person in the duration of whose life it has a pecuniary interest.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "179-b",
+          "words": "in the case of a primary person that is not a natural person, in the lives of,"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-b-i",
+          "words": "a director, officer or employee of the primary person"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-b-ii",
+          "words": "a person in the duration of whose life the primary person has a pecuniary interest"
+        }
+      ]
+    },
+    {
+      "id": "accrual-on-a-policy",
+      "point": "A taxpayer who holds an interest, last acquired after 1989, in a life insurance policy that is not an exempt policy, and is not one of two kinds of annuity contract the subsection names, has included in income on each anniversary day of the policy the amount by which the accumulating fund in respect of the interest exceeds its adjusted cost basis on that day.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "12.2-1",
+          "words": "Where in a taxation year a taxpayer holds an interest, last acquired after 1989, in a life insurance policy that is not"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "12.2-1-a",
+          "words": "an exempt policy"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "12.2-1-cont",
+          "words": "on any anniversary day of the policy, there shall be included in computing the taxpayer’s income for the taxation year the amount, if any, by which the accumulating fund on that day in respect of the interest in the policy, as determined in prescribed manner, exceeds the adjusted cost basis to the taxpayer of the interest in the policy on that day"
+        }
+      ]
+    },
+    {
+      "id": "policy-disposition",
+      "point": "A policyholder has included in income, in respect of the disposition of an interest in a life insurance policy (policies under registered plans and some annuity contracts aside), the amount by which the proceeds of the disposition that the policyholder, beneficiary or assignee became entitled to receive in the year exceed the adjusted cost basis of the interest immediately before the disposition. A disposition includes a surrender of the interest and a policy loan made after March 31, 1978.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "148-1",
+          "words": "There shall be included in computing the income for a taxation year of a policyholder in respect of the disposition of an interest in a life insurance policy, other than a policy that is or is issued pursuant to"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-1-cont",
+          "words": "the amount, if any, by which the proceeds of the disposition of the policyholder’s interest in the policy that the policyholder, beneficiary or assignee, as the case may be, became entitled to receive in the year exceeds the adjusted cost basis to the policyholder of that interest immediately before the disposition"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition",
+          "words": "disposition, in relation to an interest in a life insurance policy, includes"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-a",
+          "words": "a surrender thereof"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-b",
+          "words": "a policy loan made after March 31, 1978"
+        }
+      ]
+    },
+    {
+      "id": "death-benefit",
+      "point": "The Act taxes a policyholder on a disposition of an interest in a life insurance policy. A payment under a life insurance policy in consequence of the death of a person whose life was insured is not a disposition when the policy is an exempt policy or was last acquired before December 2, 1982.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "148-1",
+          "words": "There shall be included in computing the income for a taxation year of a policyholder in respect of the disposition of an interest in a life insurance policy"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-cont",
+          "words": "but does not include"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j",
+          "words": "a payment under a life insurance policy (other than an annuity contract) that"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-i",
+          "words": "was last acquired before December 2, 1982, or"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-ii",
+          "words": "is an exempt policy"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-cont",
+          "words": "in consequence of the death of any person whose life was insured under the policy"
+        }
+      ]
+    },
+    {
+      "id": "insurance-in-the-account",
+      "point": "A corporation’s capital dividend account takes in the proceeds of a life insurance policy that the corporation receives in consequence of a death (for a policy it was not a beneficiary of on or before June 28, 1982, an LIA policy is left out), and only to the extent that those proceeds exceed the total of amounts that include the adjusted cost basis of the policy immediately before the death.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account",
+          "words": "capital dividend account of a corporation at any particular time means the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d",
+          "words": "the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-i",
+          "words": "all amounts each of which is the proceeds of a life insurance policy of which the corporation was a beneficiary on or before June 28, 1982 received by the corporation in the period and after 1971 in consequence of the death of any person, and"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-ii",
+          "words": "all amounts each of which is the proceeds of a life insurance policy (other than an LIA policy) of which the corporation was not a beneficiary on or before June 28, 1982 received by the corporation in the period and after May 23, 1985 in consequence of the death of any person"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-cont",
+          "words": "exceeds the total of all amounts each of which is"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-iii",
+          "words": "the adjusted cost basis (in this paragraph as defined in subsection 148(9)), immediately before the death, of"
+        }
+      ]
+    },
+    {
+      "id": "capital-dividend-election",
+      "point": "When a dividend becomes payable by a private corporation and the corporation elects in respect of the full amount of the dividend, in the prescribed manner and form, at or before the time the dividend becomes payable or the first day on which any part of it was paid if that is earlier, the dividend is deemed to be a capital dividend to the extent of the corporation’s capital dividend account immediately before that time, and no part of it is included in a shareholder’s income.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "83-2",
+          "words": "Where at any particular time after 1971 a dividend becomes payable by a private corporation to shareholders of any class of shares of its capital stock and the corporation so elects in respect of the full amount of the dividend, in prescribed manner and prescribed form and at or before the particular time or the first day on which any part of the dividend was paid if that day is earlier than the particular time, the following rules apply"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2-a",
+          "words": "the dividend shall be deemed to be a capital dividend to the extent of the corporation’s capital dividend account immediately before the particular time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2-b",
+          "words": "no part of the dividend shall be included in computing the income of any shareholder of the corporation"
+        }
+      ]
+    },
+    {
+      "id": "election-above-the-account",
+      "point": "When a corporation has elected on the full amount of a dividend and that amount is more than the part deemed to be a capital dividend, the corporation has to pay a tax of 3/5 of the excess at the time of the election.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "184-2",
+          "words": "If a corporation has elected in accordance with subsection 83(2), 130.1(4) or 131(1) in respect of the full amount of any dividend payable by it on shares of any class of its capital stock"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "184-2",
+          "words": "the full amount of the original dividend exceeds the portion of the original dividend deemed by that subsection to be a capital dividend"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "184-2",
+          "words": "the corporation shall, at the time of the election, pay a tax under this Part equal to 3/5 of the excess"
+        }
+      ]
+    },
+    {
+      "id": "policy-valued-at-cash-value",
+      "point": "For the sale that is deemed to happen at death, the fair market value of the property, shares included, is determined as though a life insurance policy under which the person who died (or someone not at arm’s length with that person) was a life insured were worth its cash surrender value immediately before the death.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-5.3",
+          "words": "the fair market value at any time of any property deemed to have been disposed of at that time as a consequence of a particular individual’s death"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-5.3",
+          "words": "shall be determined as though the fair market value at that time of any life insurance policy, under which the particular individual (or any other individual not dealing at arm’s length with the particular individual at that time or at the time the policy was issued) was a person whose life was insured, were the cash surrender value (as defined in subsection 148(9)) of the policy immediately before the particular individual died"
+        }
+      ]
+    },
+    {
+      "id": "small-business-corporation",
+      "point": "A small business corporation is a Canadian-controlled private corporation all or substantially all of the fair market value of the assets of which is attributable to assets used principally in an active business carried on primarily in Canada by it or by a corporation related to it, to shares or debt of small business corporations connected with it, or to both. A qualified small business corporation share of an individual has, among other conditions, to be at the time it is tested a share of a small business corporation owned by the individual, the individual’s spouse or common-law partner or a partnership related to the individual. Throughout the 24 months before that time it must not have been owned by anyone other than the individual or a person or partnership related to the individual, and while it was so owned in those months it must have been a share of a Canadian-controlled private corporation more than 50% of the fair market value of the assets of which was attributable to assets used principally in such a business, or to shares or debt of connected corporations that meet conditions of their own.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-small-business-corporation",
+          "words": "a particular corporation that is a Canadian-controlled private corporation all or substantially all of the fair market value of the assets of which at that time is attributable to assets that are"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-small-business-corporation-a",
+          "words": "used principally in an active business carried on primarily in Canada by the particular corporation or by a corporation related to it"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-small-business-corporation-b",
+          "words": "shares of the capital stock or indebtedness of one or more small business corporations that are at that time connected with the particular corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-small-business-corporation-c",
+          "words": "assets described in paragraphs (a) and (b)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-1-qualified-small-business-corporation-share-a",
+          "words": "at the determination time, is a share of the capital stock of a small business corporation owned by the individual, the individual’s spouse or common-law partner or a partnership related to the individual"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-1-qualified-small-business-corporation-share-b",
+          "words": "throughout the 24 months immediately preceding the determination time, was not owned by anyone other than the individual or a person or partnership related to the individual"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-1-qualified-small-business-corporation-share-c",
+          "words": "throughout that part of the 24 months immediately preceding the determination time while it was owned by the individual or a person or partnership related to the individual, was a share of the capital stock of a Canadian-controlled private corporation more than 50% of the fair market value of the assets of which was attributable to"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-1-qualified-small-business-corporation-share-c-i",
+          "words": "assets used principally in an active business carried on primarily in Canada by the corporation or by a corporation related to it"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-1-qualified-small-business-corporation-share-c-ii",
+          "words": "shares of the capital stock or indebtedness of one or more other corporations that were connected"
+        }
+      ]
+    },
+    {
+      "id": "policy-and-the-small-business-test",
+      "point": "For the definitions of a qualified small business corporation share and of a small business corporation, where a person whose life is insured under a policy owned by a corporation owns shares of that corporation, or of a corporation connected with it, the fair market value of the policy is deemed, at any time before the death of the insured, to be its cash surrender value at that time.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-15",
+          "words": "For the purposes of the definitions qualified small business corporation share"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-15",
+          "words": "the definition small business corporation in subsection 248(1)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-15-a",
+          "words": "whose life was insured under an insurance policy owned by a particular corporation, owned shares of the capital stock (in this subsection referred to as the “subject shares”) of the particular corporation, any corporation connected with the particular corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-15-a-i",
+          "words": "the fair market value of the life insurance policy shall, at any time before the death of the insured, be deemed to be its cash surrender value (within the meaning assigned by subsection 148(9)) at that time"
+        }
+      ]
+    },
+    {
+      "id": "capital-gains-deduction",
+      "point": "In computing taxable income, an individual (not a trust) who was resident in Canada throughout the year and who disposed of a share that was, at the time, a qualified small business corporation share of the individual may deduct an amount the individual claims, up to limits the Act sets.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-2.1",
+          "words": "In computing the taxable income for a taxation year of an individual (other than a trust) who was resident in Canada throughout the year and who disposed of a share of a corporation in the year or a preceding taxation year and after June 17, 1987 that, at the time of disposition, was a qualified small business corporation share of the individual, there may be deducted such amount as the individual may claim not exceeding the least of"
+        }
+      ]
+    },
+    {
+      "id": "shareholder-benefit",
+      "point": "Subject to exceptions the subsection lists, the amount or value of a benefit that a corporation confers on a shareholder is included in computing the shareholder’s income.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "15-1",
+          "words": "If, at any time, a benefit is conferred by a corporation on a shareholder of the corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "15-1",
+          "words": "then the amount or value of the benefit is to be included in computing the income of the shareholder"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "15-1",
+          "words": "except to the extent that the amount or value of the benefit is deemed by section 84 to be a dividend or that the benefit is conferred on the shareholder"
+        }
+      ]
+    },
+    {
+      "id": "policy-transfer",
+      "point": "When a policyholder disposes of an interest in a life insurance policy by way of a gift, by distribution from a corporation, by operation of law only, or in any manner to a person with whom the policyholder does not deal at arm’s length (a disposition under paragraph 148(2)(b) aside), the policyholder is deemed to become entitled to proceeds equal to the greatest of three amounts: the value of the interest and, for a disposition after March 21, 2016, the fair market value of any consideration given for the interest and its adjusted cost basis to the policyholder immediately before the disposition. The person who acquires the interest is deemed to acquire it at a cost equal to that amount. The subsection goes on to cut back what such a disposition adds to the paid-up capital of a corporation’s shares, to its contributed surplus and to contributions of capital.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "148-7",
+          "words": "If an interest of a policyholder in a life insurance policy is, at any time (referred to in this subsection as the disposition time), disposed of (other than a disposition under paragraph (2)(b)) by way of a gift, by distribution from a corporation or by operation of law only to any person, or in any manner whatever to any person with whom the policyholder was not dealing at arm’s length"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-a",
+          "words": "the policyholder is deemed to become entitled to receive, at the disposition time, proceeds of the disposition equal to the greatest of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-a-i",
+          "words": "the value of the interest at the disposition time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-a-ii-b",
+          "words": "if the disposition time is after March 21, 2016, the fair market value at the disposition time of the consideration, if any, given for the interest"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-a-iii-b",
+          "words": "if the disposition time is after March 21, 2016, the adjusted cost basis to the policyholder of the interest immediately before the disposition time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-b",
+          "words": "the person that acquires the interest because of the disposition is deemed to acquire it, at the disposition time, at a cost equal to the amount determined under paragraph (a) in respect of the disposition"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-c",
+          "words": "in computing the paid-up capital in respect of each class of shares of the capital stock of a corporation at any time at or after the disposition time there shall be deducted the amount determined by the formula"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-d",
+          "words": "any contribution of capital to a corporation or partnership in connection with the disposition is deemed, to the extent that it exceeds the amount determined under subparagraph (a)(i) in respect of the disposition, not to result in a contribution of capital"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-e",
+          "words": "any contributed surplus of a corporation that arose in connection with the disposition is deemed, to the extent that it exceeds the amount determined under subparagraph (a)(i) in respect of the disposition, not to be contributed surplus"
+        }
+      ]
+    }
+  ],
+  "plain": {
+    "problems": [
+      {
+        "id": "who-owns-what",
+        "order": 12,
+        "shows": {
+          "red_flags": [],
+          "facts": [
+            "ownership"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "ownership"
+        ],
+        "who": [
+          "tax"
+        ],
+        "en": {
+          "title": "Who owns which company is not on record in full",
+          "text": "The review needs who holds the shares of each company, in person or through another company. That decides who can take the money out, and how."
+        },
+        "ru": {
+          "title": "Не записано до конца, кто чем владеет",
+          "text": "Разбору нужно знать, у кого акции каждой компании: у человека лично или у другой компании. От этого зависит, кто и как сможет забрать деньги."
+        }
+      },
+      {
+        "id": "spare-money-unconfirmed",
+        "order": 14,
+        "shows": {
+          "red_flags": [],
+          "facts": [
+            "surplus"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "surplus"
+        ],
+        "who": [
+          "tax"
+        ],
+        "en": {
+          "title": "How much is really spare has to be confirmed",
+          "text": "What looks spare and what the books show can differ. Your accountant confirms how much the company holds beyond what the business needs, and for how long it has held it."
+        },
+        "ru": {
+          "title": "Сколько денег действительно свободно, нужно подтвердить",
+          "text": "То, что кажется свободным, и то, что показывают книги, может не совпасть. Ваш бухгалтер подтверждает, сколько у компании денег сверх того, что нужно бизнесу, и как давно они лежат."
+        }
+      },
+      {
+        "id": "business-may-need-it",
+        "order": 16,
+        "shows": {
+          "red_flags": [
+            "business-needs-the-cash",
+            "one-good-year"
+          ],
+          "facts": [
+            "business-needs"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "business-needs"
+        ],
+        "who": [
+          "tax"
+        ],
+        "en": {
+          "title": "The business may still need this money",
+          "text": "Money is spare only if the business has no use for it in the next few years: equipment, a purchase, a debt coming due, a slow season. One good year does not show that yet."
+        },
+        "ru": {
+          "title": "Эти деньги ещё могут понадобиться бизнесу",
+          "text": "Деньги свободны, только если в ближайшие годы они не нужны самому бизнесу: на оборудование, покупку, долг, который пора гасить, или слабый сезон. Один удачный год этого ещё не показывает."
+        }
+      },
+      {
+        "id": "time-frame-open",
+        "order": 20,
+        "shows": {
+          "red_flags": [],
+          "facts": [
+            "horizon"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "horizon"
+        ],
+        "who": [
+          "tax"
+        ],
+        "en": {
+          "title": "How long the money can stay has to be pinned down",
+          "text": "Some ways tie money up for years, others keep it within reach. The review needs when you may want the money back, and for what."
+        },
+        "ru": {
+          "title": "Нужно уточнить, как долго деньги могут лежать",
+          "text": "Одни варианты связывают деньги на годы, другие оставляют их под рукой. Разбору нужно знать, когда деньги могут вам понадобиться и на что."
+        }
+      },
+      {
+        "id": "wanted-back-soon",
+        "order": 21,
+        "shows": {
+          "red_flags": [
+            "short-horizon"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [],
+        "who": [
+          "tax",
+          "underwriting"
+        ],
+        "en": {
+          "title": "You may want this money back within a few years",
+          "text": "Ways that tie money up for a long time do not fit money that may be wanted soon. Your accountant and an insurance specialist should look at how long it can really stay."
+        },
+        "ru": {
+          "title": "Деньги могут понадобиться вам уже через несколько лет",
+          "text": "Варианты, которые надолго связывают деньги, не подходят для денег, которые скоро понадобятся. Ваш бухгалтер и специалист по страхованию должны посмотреть, как долго они на самом деле могут лежать."
+        }
+      },
+      {
+        "id": "purpose-open",
+        "order": 22,
+        "shows": {
+          "red_flags": [],
+          "facts": [
+            "purpose"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "purpose"
+        ],
+        "who": [
+          "tax"
+        ],
+        "en": {
+          "title": "What the money is for in the end is not said",
+          "text": "Income for you later, something to leave to the family, getting ready for a sale, a cushion for the business: each points to a different way. The review does not have which one you mean."
+        },
+        "ru": {
+          "title": "Не сказано, для чего эти деньги в итоге",
+          "text": "Доход для вас потом, наследство семье, подготовка к продаже бизнеса, запас для бизнеса: каждой цели подходит свой вариант. В разборе нет того, какую имеете в виду вы."
+        }
+      },
+      {
+        "id": "investment-income-to-measure",
+        "order": 30,
+        "shows": {
+          "red_flags": [
+            "earns-investment-income"
+          ],
+          "facts": []
+        },
+        "picture": "questions",
+        "asks": [
+          "investment-income",
+          "year-end",
+          "associated",
+          "business-income"
+        ],
+        "who": [
+          "tax"
+        ],
+        "calculator": "federal-business-limit",
+        "en": {
+          "title": "What the money earns has to be checked against a limit",
+          "text": "What a company’s investments earn in a year is checked against a limit, together with what every company linked to it earns. Your accountant gives the figures for the last year. The review then works it out and shows the rule behind it."
+        },
+        "ru": {
+          "title": "То, что зарабатывают деньги, нужно сверить с лимитом",
+          "text": "Доход компании от вложений за год сверяют с лимитом вместе с доходом каждой компании, связанной с ней. Цифры за последний год даёт ваш бухгалтер. После этого разбор считает результат и показывает правило, на котором он основан."
+        }
+      },
+      {
+        "id": "debts-not-listed",
+        "order": 40,
+        "shows": {
+          "red_flags": [],
+          "facts": [
+            "debt"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "debt"
+        ],
+        "who": [
+          "lender"
+        ],
+        "en": {
+          "title": "What the company owes has to be listed",
+          "text": "Spare money can pay down a debt, and a lender may limit what the company does with its cash. The review needs what the company owes, to whom and on what terms."
+        },
+        "ru": {
+          "title": "Нужен список того, что должна компания",
+          "text": "Свободными деньгами можно погасить долг, а кредитор может ограничивать, что компания делает с деньгами. Разбору нужно знать, сколько, кому и на каких условиях должна компания."
+        }
+      },
+      {
+        "id": "lender-has-a-say",
+        "order": 42,
+        "shows": {
+          "red_flags": [
+            "lender-limits"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [
+          "debt"
+        ],
+        "who": [
+          "lender"
+        ],
+        "en": {
+          "title": "A lender has a say in what happens to the money",
+          "text": "A loan paper requires the company to keep a level of cash, or limits what it may pay out to its owners. Your lawyer should read it before money moves."
+        },
+        "ru": {
+          "title": "Кредитор может ограничивать, что компания делает с деньгами",
+          "text": "Кредитный договор требует, чтобы компания держала определённый запас денег, или ограничивает выплаты владельцам. Ваш юрист должен прочитать его до того, как деньги куда-то уйдут."
+        }
+      },
+      {
+        "id": "claims-on-the-business",
+        "order": 56,
+        "shows": {
+          "red_flags": [
+            "exposed-to-claims"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [
+          "claims"
+        ],
+        "who": [
+          "holding-company"
+        ],
+        "en": {
+          "title": "The business is exposed to claims",
+          "text": "A lawsuit, a guarantee, pressing creditors or the risks of the trade can reach money that sits in the company. Your lawyer should say how spare money can be kept apart from them."
+        },
+        "ru": {
+          "title": "К бизнесу могут предъявить требования",
+          "text": "Иск, поручительство, настойчивые кредиторы или риски самой работы могут дотянуться до денег, которые лежат в компании. Ваш юрист должен сказать, как отделить от них свободные деньги."
+        }
+      },
+      {
+        "id": "family-or-loan",
+        "order": 60,
+        "shows": {
+          "red_flags": [
+            "family-shareholders",
+            "loan-to-shareholder"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [],
+        "who": [
+          "family"
+        ],
+        "en": {
+          "title": "Money goes to family members, or out as a loan",
+          "text": "Paying members of the family who hold shares, or taking money out of the company as a loan, has rules of its own. Your accountant should check it, whether it is planned or already done."
+        },
+        "ru": {
+          "title": "Деньги идут членам семьи или берутся у компании в долг",
+          "text": "Для выплат членам семьи, у которых есть акции, и для займа у собственной компании есть свои правила. Ваш бухгалтер должен это проверить, планируется оно или уже сделано."
+        }
+      },
+      {
+        "id": "sale-is-coming",
+        "order": 64,
+        "shows": {
+          "red_flags": [
+            "sale-expected"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [
+          "sale"
+        ],
+        "who": [
+          "sale"
+        ],
+        "en": {
+          "title": "A sale of the business is expected",
+          "text": "What the company holds when its shares are sold can matter for the sale: spare money, investments, a policy. Your accountant should look at it well before a sale."
+        },
+        "ru": {
+          "title": "Ожидается продажа бизнеса",
+          "text": "То, что есть у компании в момент продажи её акций, может повлиять на сделку: свободные деньги, вложения, полис. Ваш бухгалтер должен посмотреть на это задолго до продажи."
+        }
+      },
+      {
+        "id": "policy-only-to-park-money",
+        "order": 70,
+        "shows": {
+          "red_flags": [
+            "no-need-at-death"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [
+          "need-at-death"
+        ],
+        "who": [
+          "underwriting"
+        ],
+        "en": {
+          "title": "A policy is looked at only as a place to put the money",
+          "text": "Nobody has named a need for money at a death. Life insurance pays at a death, so a policy fits when somebody will need money then. An insurance specialist should look at whether that is so here."
+        },
+        "ru": {
+          "title": "Полис рассматривают только как место для денег",
+          "text": "Никто не назвал, зачем понадобятся деньги в случае смерти. Страхование жизни платит именно тогда, поэтому полис подходит, когда деньги в этот момент будут кому-то нужны. Специалист по страхованию должен посмотреть, так ли это здесь."
+        }
+      },
+      {
+        "id": "premiums-outlast-the-money",
+        "order": 72,
+        "shows": {
+          "red_flags": [
+            "premiums-outlast-the-surplus"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [],
+        "who": [
+          "underwriting",
+          "illustration"
+        ],
+        "en": {
+          "title": "The premiums could run longer than the spare money lasts",
+          "text": "A policy asks for premiums for years. If the spare money runs out before they end, they would have to come out of what the business needs."
+        },
+        "ru": {
+          "title": "Взносы могут длиться дольше, чем хватит свободных денег",
+          "text": "За полис платят взносы много лет. Если свободные деньги кончатся раньше, платить придётся из того, что нужно бизнесу."
+        }
+      },
+      {
+        "id": "counts-on-taking-money-back",
+        "order": 74,
+        "shows": {
+          "red_flags": [
+            "counts-on-taking-money-back"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [],
+        "who": [
+          "tax",
+          "underwriting"
+        ],
+        "en": {
+          "title": "You count on taking money back out of the policy",
+          "text": "Taking money out of a policy later, by a withdrawal, a loan against it or giving it up, has a cost and changes the picture for the company. It has to be looked at before the policy is bought, not after."
+        },
+        "ru": {
+          "title": "Вы рассчитываете потом забрать деньги из полиса",
+          "text": "Забрать деньги из полиса позже (снять часть, взять заём под полис или отказаться от него) чего-то стоит и меняет картину для компании. На это нужно посмотреть до покупки полиса, а не после."
+        }
+      },
+      {
+        "id": "compared-on-values-not-promised",
+        "order": 78,
+        "shows": {
+          "red_flags": [
+            "compared-on-illustrated-values"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [],
+        "who": [
+          "illustration"
+        ],
+        "en": {
+          "title": "The policy is compared on values nobody promises",
+          "text": "An illustration shows values that are not guaranteed. Set beside an investment, they can make a policy look better than what it is sure to give. The comparison should rest on what is guaranteed."
+        },
+        "ru": {
+          "title": "Полис сравнивают по значениям, которые никто не гарантирует",
+          "text": "Иллюстрация показывает значения, которые не гарантированы. Рядом с инвестицией они могут представить полис лучше, чем то, что он даёт наверняка. Сравнивать нужно по гарантированному."
+        }
+      },
+      {
+        "id": "policy-changes-hands",
+        "order": 80,
+        "shows": {
+          "red_flags": [
+            "policy-to-change-hands"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [],
+        "who": [
+          "policy-ownership"
+        ],
+        "en": {
+          "title": "A policy is to change owner",
+          "text": "A policy an owner holds personally is to move into a company, or a company’s policy is to move out. Your accountant should look at it before it is done."
+        },
+        "ru": {
+          "title": "Полис собираются передать другому владельцу",
+          "text": "Полис, который владелец держит лично, хотят передать компании, или полис компании хотят передать из неё. Ваш бухгалтер должен посмотреть на это заранее."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "surplus",
+        "en": "How much cash does the company hold beyond what the business needs, and for how many years has it held that much?",
+        "ru": "Сколько у компании денег сверх того, что нужно бизнесу, и сколько лет они лежат?"
+      },
+      {
+        "id": "business-needs",
+        "en": "What will the business need cash for in the next few years: working capital, equipment, a purchase, debts coming due?",
+        "ru": "На что бизнесу понадобятся деньги в ближайшие годы: оборотные средства, оборудование, покупка, долги, которые пора гасить?"
+      },
+      {
+        "id": "horizon",
+        "en": "How long can the money stay put: when might you want it back, and for what?",
+        "ru": "Как долго деньги могут лежать: когда они могут вам понадобиться и на что?"
+      },
+      {
+        "id": "purpose",
+        "en": "What do you want the money to do in the end: income for you later, something for the family, a sale of the business, or a cushion for the business?",
+        "ru": "Чего вы хотите от этих денег в итоге: доход для себя потом, наследство семье, продажа бизнеса или запас для бизнеса?"
+      },
+      {
+        "id": "ownership",
+        "en": "What part of the company does each owner hold, and is it held in person or through a holding company?",
+        "ru": "Какая доля компании у каждого владельца и как он её держит: лично или через холдинговую компанию?"
+      },
+      {
+        "id": "debt",
+        "en": "What does the company owe and to whom, at what rates, and what do its loan papers require of it?",
+        "ru": "Сколько и кому должна компания, под какой процент и чего требуют её кредитные договоры?"
+      },
+      {
+        "id": "investment-income",
+        "en": "What was the company’s investment income for its last taxation year, as your accountant works it out?",
+        "ru": "Каким был инвестиционный доход компании за последний налоговый год по расчёту вашего бухгалтера?"
+      },
+      {
+        "id": "associated",
+        "en": "Which other companies are linked to this one through you or your family, and what was the investment income of each for its last year?",
+        "ru": "Какие ещё компании связаны с этой через вас или вашу семью и каким был инвестиционный доход каждой за последний год?"
+      },
+      {
+        "id": "year-end",
+        "en": "On what day does the company’s taxation year end?",
+        "ru": "В какой день кончается налоговый год компании?"
+      },
+      {
+        "id": "business-income",
+        "en": "What is the company’s income from the business itself for the year, and does it pay the lower small-business rate?",
+        "ru": "Каков доход компании от самого бизнеса за год и платит ли она по пониженной ставке для малого бизнеса?"
+      },
+      {
+        "id": "insurance",
+        "en": "Which policies are there already on the owners’ lives: who owns each, who pays for it, who receives the money, what kind it is and for how much?",
+        "ru": "Какие полисы на жизнь владельцев уже есть: кому принадлежит каждый, кто за него платит, кто получает выплату, какого он вида и на какую сумму?"
+      },
+      {
+        "id": "need-at-death",
+        "en": "What money would be needed if an owner died, by whom and for what?",
+        "ru": "Какие деньги понадобятся, если владельца не станет: кому и на что?"
+      },
+      {
+        "id": "underwriting",
+        "en": "How old is each owner, does anyone smoke, and has an insurer ever charged any of you extra or turned you down?",
+        "ru": "Сколько лет каждому владельцу, курит ли кто-то из вас и случалось ли, что страховая компания повышала вам тариф или отказывала?"
+      },
+      {
+        "id": "heirs",
+        "en": "Who inherits each owner’s shares under the will: a spouse, a spouse trust or someone else?",
+        "ru": "Кому по завещанию переходит доля каждого владельца: супругу, трасту в пользу супруга или кому-то ещё?"
+      },
+      {
+        "id": "sale",
+        "en": "Is a sale of the business or of its shares expected, and when?",
+        "ru": "Ожидается ли продажа бизнеса или его акций, и когда?"
+      },
+      {
+        "id": "personal-income",
+        "en": "What do the owners take out of the company each year, as salary or as other payments, and what more do they need?",
+        "ru": "Сколько владельцы забирают из компании каждый год зарплатой или другими выплатами и сколько им нужно ещё?"
+      },
+      {
+        "id": "claims",
+        "en": "What claims is the business exposed to: lenders, guarantees, lawsuits, the risks of its trade?",
+        "ru": "Какие требования могут предъявить бизнесу: кредиторы, поручительства, иски, риски самой работы?"
+      },
+      {
+        "id": "incorporation",
+        "en": "Which Act is the company incorporated under: Ontario or federal?",
+        "ru": "По какому закону зарегистрирована компания: Онтарио или федеральному?"
+      }
+    ],
+    "escalations": [
+      {
+        "id": "tax",
+        "en": {
+          "who": "Your accountant",
+          "ask": "Work out what the company’s investments earn and what that does for the company, what stands in its accounts, and how the money could leave the company in the end."
+        },
+        "ru": {
+          "who": "Ваш бухгалтер",
+          "ask": "Посчитать, сколько зарабатывают вложения компании и что это для неё значит, что числится на её счетах и как деньги в итоге смогут из неё выйти."
+        }
+      },
+      {
+        "id": "lender",
+        "en": {
+          "who": "Your lawyer",
+          "ask": "Read the loan papers: what cash the company has to keep, what it may pay out, and what early payment costs."
+        },
+        "ru": {
+          "who": "Ваш юрист",
+          "ask": "Прочитать кредитные договоры: какой запас денег компания обязана держать, что ей можно выплачивать и сколько стоит досрочное погашение."
+        }
+      },
+      {
+        "id": "holding-company",
+        "en": {
+          "who": "Your lawyer",
+          "ask": "Say whether a holding company should stand between you and the business, and how spare money can be kept apart from claims on the business."
+        },
+        "ru": {
+          "who": "Ваш юрист",
+          "ask": "Сказать, нужна ли холдинговая компания между вами и бизнесом и как отделить свободные деньги от требований к бизнесу."
+        }
+      },
+      {
+        "id": "sale",
+        "en": {
+          "who": "Your accountant",
+          "ask": "Look at what the company holds before a sale of its shares is planned."
+        },
+        "ru": {
+          "who": "Ваш бухгалтер",
+          "ask": "Посмотреть, что есть у компании, до того как планировать продажу её акций."
+        }
+      },
+      {
+        "id": "family",
+        "en": {
+          "who": "Your accountant",
+          "ask": "Check payments to family members who hold shares, and money an owner takes out of the company as a loan."
+        },
+        "ru": {
+          "who": "Ваш бухгалтер",
+          "ask": "Проверить выплаты членам семьи, у которых есть акции, и деньги, которые владелец берёт у компании в долг."
+        }
+      },
+      {
+        "id": "policy-ownership",
+        "en": {
+          "who": "Your accountant",
+          "ask": "Look at who owns the policy and whom it pays, before a policy changes hands."
+        },
+        "ru": {
+          "who": "Ваш бухгалтер",
+          "ask": "Посмотреть, кому принадлежит полис и кому он платит, до того как полис сменит владельца."
+        }
+      },
+      {
+        "id": "underwriting",
+        "en": {
+          "who": "An insurance specialist",
+          "ask": "Say what cover is possible and for how much, what it is for, and what papers the insurer will ask for."
+        },
+        "ru": {
+          "who": "Специалист по страхованию",
+          "ask": "Сказать, какое покрытие возможно и на какую сумму, для чего оно и какие документы запросит страховая компания."
+        }
+      },
+      {
+        "id": "illustration",
+        "en": {
+          "who": "The insurer",
+          "ask": "Give an illustration for each policy that is compared: its premium and its values."
+        },
+        "ru": {
+          "who": "Страховая компания",
+          "ask": "Дать иллюстрацию по каждому полису, который сравнивается: взнос и значения полиса."
+        }
+      },
+      {
+        "id": "contract-terms",
+        "en": {
+          "who": "The insurer",
+          "ask": "Give the information folder of the contract: its guarantees and its fees."
+        },
+        "ru": {
+          "who": "Страховая компания",
+          "ask": "Дать информационную папку контракта: его гарантии и комиссии."
+        }
+      }
+    ],
+    "alternatives": [
+      {
+        "id": "corporate-investing",
+        "today": "never",
+        "path": [
+          {
+            "from": "company",
+            "to": "investments",
+            "moves": "surplus"
+          }
+        ],
+        "en": {
+          "name": "The company invests the money",
+          "text": "The company keeps the money and invests it in its own name through an investment dealer. Which investments to buy is the dealer’s work and no part of this comparison.",
+          "funds": "In the company’s investment account",
+          "pays": "Your accountant works out what the earnings cost the company",
+          "waits": "When the investments are sold, at the price of that day"
+        },
+        "ru": {
+          "name": "Компания вкладывает деньги сама",
+          "text": "Компания оставляет деньги у себя и вкладывает их на своё имя через инвестиционного дилера. Что именно покупать, решает дилер, в это сравнение оно не входит.",
+          "funds": "На инвестиционном счёте компании",
+          "pays": "Во что обходится доход от вложений, считает ваш бухгалтер",
+          "waits": "Когда вложения продадут, по цене того дня"
+        }
+      },
+      {
+        "id": "segregated-funds",
+        "today": "never",
+        "path": [
+          {
+            "from": "company",
+            "to": "insurer",
+            "moves": "surplus"
+          }
+        ],
+        "en": {
+          "name": "An investment contract with an insurer",
+          "text": "The company puts the money into an investment contract with an insurance company. The contract names who receives the money if the insured person dies, and carries a guarantee, for a fee.",
+          "funds": "In a contract with an insurer",
+          "pays": "The fees of the contract",
+          "waits": "On the terms of the contract"
+        },
+        "ru": {
+          "name": "Вложение через страховую",
+          "text": "Компания вкладывает деньги в инвестиционный контракт страховой компании. В контракте указано, кто получит деньги, если застрахованного не станет, и есть гарантия, за которую берут плату.",
+          "funds": "В контракте со страховой",
+          "pays": "Комиссии контракта",
+          "waits": "На условиях контракта"
+        }
+      },
+      {
+        "id": "corporate-owned-policy",
+        "today": "company",
+        "path": [
+          {
+            "from": "company",
+            "to": "insurer",
+            "moves": "premiums"
+          },
+          {
+            "from": "insurer",
+            "to": "company",
+            "moves": "insurance"
+          }
+        ],
+        "en": {
+          "name": "A permanent policy the company owns",
+          "text": "The company buys life insurance on an owner that lasts for life, owns it and pays for it out of this money. When that owner dies, the insurer pays the company. Until then what was paid in is tied up.",
+          "funds": "In a policy the company owns",
+          "pays": "The company pays premiums, for as long as the illustration shows",
+          "waits": "It is tied up. What can be taken back depends on the policy"
+        },
+        "ru": {
+          "name": "Постоянный полис, которым владеет компания",
+          "text": "Компания покупает пожизненное страхование жизни владельца, владеет полисом и платит за него из этих денег. Когда этого владельца не станет, страховая платит компании. До тех пор внесённое связано.",
+          "funds": "В полисе, которым владеет компания",
+          "pays": "Компания платит взносы столько лет, сколько показывает иллюстрация",
+          "waits": "Деньги связаны. Что можно забрать, зависит от полиса"
+        }
+      },
+      {
+        "id": "debt-repayment",
+        "today": "never",
+        "path": [
+          {
+            "from": "company",
+            "to": "bank",
+            "moves": "debt"
+          }
+        ],
+        "en": {
+          "name": "The company pays down its debt",
+          "text": "The company uses the money to pay down what it owes, as far as its loan papers allow. Less interest is paid from then on. To have the money again it has to borrow again.",
+          "funds": "With the lender: the debt is smaller",
+          "pays": "Nothing more, unless the lender charges for early payment",
+          "waits": "Only by borrowing again"
+        },
+        "ru": {
+          "name": "Компания гасит долг",
+          "text": "Компания пускает деньги на погашение того, что должна, насколько позволяют кредитные договоры. После этого она платит меньше процентов. Чтобы деньги появились снова, придётся снова занимать.",
+          "funds": "У кредитора: долг стал меньше",
+          "pays": "Ничего, если кредитор не берёт плату за досрочное погашение",
+          "waits": "Только через новый заём"
+        }
+      },
+      {
+        "id": "pay-out",
+        "today": "never",
+        "path": [
+          {
+            "from": "company",
+            "to": "shareholders",
+            "moves": "surplus"
+          }
+        ],
+        "en": {
+          "name": "The money is paid out to the owners",
+          "text": "The company pays the money, or part of it, to its owners. It becomes their own, to spend or to invest. The business can no longer draw on it.",
+          "funds": "With the owners in person",
+          "pays": "What is left after the payment is for your accountant to work out",
+          "waits": "It is already yours"
+        },
+        "ru": {
+          "name": "Деньги выплачивают владельцам",
+          "text": "Компания выплачивает деньги или их часть владельцам. Они становятся их личными: можно тратить или вкладывать. Бизнес на них больше рассчитывать не может.",
+          "funds": "У владельцев лично",
+          "pays": "Сколько останется после выплаты, считает ваш бухгалтер",
+          "waits": "Они уже ваши"
+        }
+      },
+      {
+        "id": "holding-company",
+        "today": "never",
+        "path": [
+          {
+            "from": "company",
+            "to": "holding",
+            "moves": "surplus"
+          }
+        ],
+        "en": {
+          "name": "The money moves up to a holding company",
+          "text": "The company that runs the business pays the money up to a holding company that owns its shares. The money is out of the business and still inside a company you control. What to do with it there is the same choice again.",
+          "funds": "In the holding company",
+          "pays": "The yearly cost of keeping a second company",
+          "waits": "When the holding company pays it out"
+        },
+        "ru": {
+          "name": "Деньги уходят в холдинговую компанию",
+          "text": "Компания, которая ведёт бизнес, выплачивает деньги вверх, холдинговой компании, которая владеет её акциями. Деньги уже не в бизнесе, но всё ещё в компании, которую контролируете вы. Что делать с ними там, придётся решать заново.",
+          "funds": "В холдинговой компании",
+          "pays": "Ежегодные расходы на вторую компанию",
+          "waits": "Когда холдинговая компания их выплатит"
+        }
+      },
+      {
+        "id": "no-insurance",
+        "today": "nobody",
+        "path": [
+          {
+            "from": "company",
+            "to": "reserve",
+            "moves": "surplus"
+          }
+        ],
+        "en": {
+          "name": "No insurance, nothing changes",
+          "text": "Nothing is bought and nothing changes. The money stays in the company the way it is held today.",
+          "funds": "In the company, as today",
+          "pays": "Nothing",
+          "waits": "At once"
+        },
+        "ru": {
+          "name": "Без страховки, всё как есть",
+          "text": "Ничего не покупают и ничего не меняют. Деньги остаются в компании так, как лежат сегодня.",
+          "funds": "В компании, как сегодня",
+          "pays": "Ничего",
+          "waits": "Сразу"
+        }
+      }
+    ]
+  }
+}

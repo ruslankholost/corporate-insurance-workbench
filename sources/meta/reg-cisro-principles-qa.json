@@ -1,0 +1,24 @@
+{
+  "id": "reg-cisro-principles-qa",
+  "url": "https://www.cisro-ocra.com/Documents/View/2472",
+  "title": "Questions and Answers: CISRO Principles of Conduct for Insurance Intermediaries",
+  "publisher": "Canadian Insurance Services Regulatory Organizations (CISRO)",
+  "publisher_group": "CCIR and CISRO",
+  "authority_level": "B2_REGULATOR",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "currency_note": "April 2022",
+  "covers": "CISRO answers on how the Principles relate to the FTC guidance and how they apply to intermediaries.",
+  "final_url": "https://www.cisro-ocra.com/Documents/View/2472",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 114524,
+  "sha256": "07af6a054a5c2fbec82f06f764a0d7dc71bd85189bacd2b6e2b0b0bda12dc550",
+  "retrieved_at": "2026-11-12T19:38:49.733Z",
+  "file": "sources/raw/reg-cisro-principles-qa.pdf"
+}

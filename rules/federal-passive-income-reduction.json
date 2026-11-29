@@ -1,0 +1,29 @@
+{
+  "id": "federal-passive-income-reduction",
+  "versions": [
+    {
+      "id": "from-2019",
+      "status": "ENACTED",
+      "effective_from": "2019-01-01",
+      "effective_to": null,
+      "figures": { "divisor": "500000", "multiplier": "5", "threshold": "50000" },
+      "claim": {
+        "statement": "A Canadian-controlled private corporation’s business limit for a taxation year is the amount, if any, by which its business limit otherwise determined exceeds the greater of two amounts: one worked out from taxable capital (paragraph (a)), and D/$500,000 × 5(E − $50,000) (paragraph (b)), where D is the business limit the corporation would have but for the subsection and E is the total of the adjusted aggregate investment income of the corporation and of every corporation associated with it at any time in the year, for each of their taxation years that ended in the preceding calendar year (Income Tax Act, s. 125(5.1)). Paragraph (b) applies to taxation years that begin after 2018, and to a year that begins before 2019 and ends after 2018 where the preceding year was cut short with one of the reasons being to put the rule off (S.C. 2018, c. 12, s. 20(2) and (5)).",
+        "type": "TAX",
+        "topics": ["general-tax", "corporate-surplus"],
+        "as_of": "2026-11-14",
+        "passages": [
+          { "source": "ca-ita-full", "place": "125-5.1", "words": "a Canadian-controlled private corporation’s business limit for a particular taxation year ending in a calendar year is the amount, if any, by which its business limit otherwise determined for the particular taxation year exceeds the greater of" },
+          { "source": "ca-ita-full", "place": "125-5.1-b-formula", "words": "D/$500,000 × 5(E − $50,000)" },
+          { "source": "ca-ita-full", "place": "125-5.1-b-formula-d", "words": "is the amount determined for A in paragraph (a)" },
+          { "source": "ca-ita-full", "place": "125-5.1-a-formula-a", "words": "is the amount that would, but for this subsection, be the corporation’s business limit for the particular taxation year" },
+          { "source": "ca-ita-full", "place": "125-5.1-b-formula-e", "words": "is the total of all amounts each of which is the adjusted aggregate investment income of the corporation, or of any corporation with which it is associated at any time in the particular taxation year, for each taxation year of the corporation, or associated corporation, as the case may be, that ended in the preceding calendar year" },
+          { "source": "ca-sc-2018-c12", "place": "r.s.-c.-1-5th-supp.-income-tax-act-item-53", "words": "Subsection 125(5.1) of the Act is replaced by the following:" },
+          { "source": "ca-sc-2018-c12", "place": "r.s.-c.-1-5th-supp.-income-tax-act-item-56", "words": "Subsections (2) and (3) apply to taxation years that begin after 2018. However, subsections (2) and (3), 7(1), 22(1) to (5), 23(1) and (2) and 29(1) also apply to a taxation year of a corporation that begins before 2019 and ends after 2018 if" },
+          { "source": "ca-sc-2018-c12", "place": "r.s.-c.-1-5th-supp.-income-tax-act-item-56-item", "words": "the corporation’s preceding taxation year was, because of a transaction or event or a series of transactions or events, shorter than it would have been in the absence of that transaction, event or series" },
+          { "source": "ca-sc-2018-c12", "place": "r.s.-c.-1-5th-supp.-income-tax-act-item-56-item-2", "words": "one of the reasons for the transaction, event or series was to defer the application of subsections (2) and (3) or 22(1) to (5) to the corporation" }
+        ]
+      }
+    }
+  ]
+}

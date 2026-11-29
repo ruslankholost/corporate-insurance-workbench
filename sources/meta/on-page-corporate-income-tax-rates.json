@@ -1,0 +1,33 @@
+{
+  "id": "on-page-corporate-income-tax-rates",
+  "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+  "title": "Corporate Income Tax (Ontario general rate and small business deduction)",
+  "publisher": "Government of Ontario, Ministry of Finance (ontario.ca)",
+  "publisher_group": "Ontario Ministry of Finance",
+  "authority_level": "B2_REGULATOR",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "general-tax"
+  ],
+  "currency_note": "Updated: April 27, 2026",
+  "covers": "Official Ontario rates table: general rate 11.5% and the Ontario small business deduction lower rate (2.2% from July 1, 2026, 3.2% before), the $500,000 limit and the taxable capital phase-out. Shows the Ontario rate change a surplus-planning model must use.",
+  "key_passages": [
+    "Lower rates, Small Business Deduction table",
+    "Effective July 1, 2026 lower rate reduced from 3.2 to 2.2 per cent"
+  ],
+  "must_contain": [
+    "Generally, corporations carrying on business",
+    "Lower rate of Ontario corporation income tax"
+  ],
+  "final_url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 105278,
+  "sha256": "3c75999f49567eedb290eabb919b0bb769d60f782d9f197da4c10b020986f9e5",
+  "retrieved_at": "2026-11-12T19:37:17.096Z",
+  "file": "sources/raw/on-page-corporate-income-tax-rates.html"
+}

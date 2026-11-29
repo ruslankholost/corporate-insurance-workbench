@@ -1,0 +1,30 @@
+{
+  "id": "on-reg-132-97-variable-insurance-contracts",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/970132",
+  "title": "O. Reg. 132/97 VARIABLE INSURANCE CONTRACTS",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "insurance-law",
+    "corporate-surplus"
+  ],
+  "currency_note": "Consolidation period: January 1, 2026. Last amendment: 370/25.",
+  "covers": "O. Reg. 132/97 Variable Insurance Contracts: rules for segregated fund contracts, relevant to segregated funds held by a corporation and creditor protection.",
+  "key_passages": [],
+  "must_contain": [
+    "variable insurance contract",
+    "In this Regulation"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/970132",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 14172,
+  "sha256": "aab2aad021bcaacfea5c75d030a337ed76efd1d6bec8cd8d391af47f62fe6f70",
+  "retrieved_at": "2026-11-12T19:35:50.225Z",
+  "file": "sources/raw/on-reg-132-97-variable-insurance-contracts.json"
+}

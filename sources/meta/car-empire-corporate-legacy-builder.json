@@ -1,0 +1,25 @@
+{
+  "id": "car-empire-corporate-legacy-builder",
+  "url": "https://www.empire.ca/sites/default/files/2024-04/INS-2147-CorporateLegacyBuilder-EN-web.pdf",
+  "title": "Corporate Legacy Builder",
+  "publisher": "Empire Life",
+  "publisher_group": "Empire Life",
+  "authority_level": "C2_CARRIER",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "estate-liquidity"
+  ],
+  "currency_note": "figures as of February 2024",
+  "covers": "Empire Life advisor brochure on moving surplus into a permanent policy (corporate estate transfer concept), with passive income points and a case study.",
+  "final_url": "https://www.empire.ca/sites/default/files/2024-04/INS-2147-CorporateLegacyBuilder-EN-web.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Tue, 01 Oct 2024 18:16:21 GMT",
+  "bytes": 857536,
+  "sha256": "1429429f2b95a3cee37544b19c03eec22804e5f78f5e234eda6a69c909efd0f6",
+  "retrieved_at": "2026-11-12T19:36:34.200Z",
+  "file": "sources/raw/car-empire-corporate-legacy-builder.pdf"
+}

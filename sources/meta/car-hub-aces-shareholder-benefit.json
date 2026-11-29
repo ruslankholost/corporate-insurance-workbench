@@ -1,0 +1,27 @@
+{
+  "id": "car-hub-aces-shareholder-benefit",
+  "url": "https://www.hubfinancial.com/insights/aces-blog-shareholder-benefit-what-is-it/",
+  "title": "ACES blog: Shareholder benefit, what is it?",
+  "publisher": "HUB Financial",
+  "publisher_group": "HUB Financial",
+  "authority_level": "D1_MGA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus"
+  ],
+  "currency_note": "",
+  "covers": "HUB Financial ACES blog post on shareholder benefit tests and policy transfers between a corporation and shareholders not at fair market value.",
+  "must_contain": [
+    "A shareholder benefit is deemed to have accrued to a shareholder"
+  ],
+  "final_url": "https://www.hubfinancial.com/insights/aces-blog-shareholder-benefit-what-is-it/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 56253,
+  "sha256": "b3f60ad03d461cf682098c6af9622065f8fd6ba0781a5b34e979ca9d872d5dab",
+  "retrieved_at": "2026-11-12T19:37:43.211Z",
+  "file": "sources/raw/car-hub-aces-shareholder-benefit.html"
+}

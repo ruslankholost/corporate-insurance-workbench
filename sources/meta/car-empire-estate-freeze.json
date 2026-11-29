@@ -1,0 +1,24 @@
+{
+  "id": "car-empire-estate-freeze",
+  "url": "https://www.empire.ca/docs/pdf/CapYourTaxesWithAnEstateFreeze-EN-web.pdf",
+  "title": "Cap taxes with an estate freeze",
+  "publisher": "Empire Life",
+  "publisher_group": "Empire Life",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "estate-liquidity"
+  ],
+  "currency_note": "",
+  "covers": "Empire Life brochure explaining the estate freeze and how insurance can fund the tax on frozen value.",
+  "final_url": "https://www.empire.ca/sites/default/files/2024-01/INS-1486652-Cap-Your-Taxes-with-an-Estate-Freeze-EN-web.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Tue, 01 Oct 2024 18:16:11 GMT",
+  "bytes": 209236,
+  "sha256": "9c16551d37f7fab7dc1e920f8b96c71111100d8da2abd9f01b9f8bba8512775e",
+  "retrieved_at": "2026-11-12T19:37:41.793Z",
+  "file": "sources/raw/car-empire-estate-freeze.pdf"
+}

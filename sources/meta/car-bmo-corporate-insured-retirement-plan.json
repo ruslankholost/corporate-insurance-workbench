@@ -1,0 +1,25 @@
+{
+  "id": "car-bmo-corporate-insured-retirement-plan",
+  "url": "https://www.bmo.com/advisor/PDFs/the-bmo-insurance-corporate-insured-retirement-plan-advisor-guide-333e.pdf",
+  "title": "The BMO Insurance Corporate Insured Retirement Plan advisor guide",
+  "publisher": "BMO Insurance",
+  "publisher_group": "BMO Insurance",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "BMO Insurance advisor material on corporate-owned insurance planning. Product-concept document.",
+  "final_url": "https://www.bmo.com/advisor/PDFs/the-bmo-insurance-corporate-insured-retirement-plan-advisor-guide-333e.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Fri, 16 Apr 2021 19:45:04 GMT",
+  "bytes": 1051959,
+  "sha256": "ff7896485796d3030ff3300e8c6c1595f1d77a0341e0c7a4b816be3266d8c723",
+  "retrieved_at": "2026-11-12T19:36:38.490Z",
+  "file": "sources/raw/car-bmo-corporate-insured-retirement-plan.pdf"
+}

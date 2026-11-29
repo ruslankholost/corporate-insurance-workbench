@@ -1,0 +1,36 @@
+{
+  "id": "on-insurance-act",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/90i08",
+  "title": "Insurance Act, R.S.O. 1990, c. I.8",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "insurance-law",
+    "estate-liquidity",
+    "key-person",
+    "corporate-surplus"
+  ],
+  "currency_note": "Consolidation Period:  From January 1, 2026 to the e-Laws currency date.",
+  "covers": "Whole Act: Part V life insurance (beneficiary designation, creditor/exemption rules, insurable interest), Part VII, variable insurance contracts, agents licensing. Core law for all four topics.",
+  "key_passages": [
+    "s. 178 insurable interest",
+    "s. 190-196 beneficiary designation and trusts",
+    "s. 196 creditor protection of insurance money"
+  ],
+  "must_contain": [
+    "Insurance Act",
+    "insurable interest"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/90i08",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 1594114,
+  "sha256": "104bd540a4f27bba4b5efa802e047bab85df552b4b20115eafabe327415ee705",
+  "retrieved_at": "2026-11-12T19:35:49.271Z",
+  "file": "sources/raw/on-insurance-act.json"
+}

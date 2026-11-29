@@ -1,0 +1,55 @@
+Business partners who have settled nothing, entered by the interview and read by the real reading model (2026-11-16).
+A one-off look after the owner went through such a case in production (case 18) and its review raised nothing:
+five readings on a throwaway database in memory holding the templates of the repo and the sources they quote.
+Production was not touched and no case was kept. One analysis each, as the second step of a case makes it.
+
+What the case in production held: two shareholders, an operating company, an agreement that is not in place,
+and three facts (the split of the shares as an open question, no life insurance, shares never valued). Shares
+that are not split equally get no figure, so the case held no holding: nothing in it said that the owners hold
+the company. The four templates about the shares of an owner who dies each ask for that, and none was raised.
+
+First two wordings were tried on those answers, each added by hand as a fact:
+
+== A: "Each owner holds shares of the company personally. No percentage is on record."
+  buy-sell-cross-purchase | flags: no-agreement | six escalations | spent 0.13
+== B: "It has not been said who is to buy the shares of an owner who dies: the surviving owners themselves,
+   the company, or partly each. Each of these ways is being weighed."
+  buy-sell-corporate-redemption | flags: no-agreement
+  buy-sell-cross-purchase | flags: no-agreement, money-not-tied-to-purchase
+  buy-sell-hybrid | flags: choice-not-written, and who chooses read as known
+  spent 0.16
+
+B raises three templates and reads a choice nobody made; A raises the one a case with nothing settled calls
+for, and that template compares all four ways. The interview now writes A in words that do not claim more than
+the client said, whenever the shares get no figure. Three cases with it, through the interview alone:
+
+== two partners, nothing settled (the answers of production case 18)
+   answers: owners 2, split UNEQUAL, agreement NONE, insurance NONE, value NEVER
+  buy-sell-cross-purchase
+    facts: ownership=UNKNOWN, price=UNKNOWN, value=UNKNOWN, insurance=UNKNOWN, payor=UNKNOWN, means=UNKNOWN, related=UNKNOWN, heirs=UNKNOWN, underwriting=UNKNOWN, cost-of-shares=UNKNOWN, agreement=KNOWN
+    flags: no-agreement, money-not-tied-to-purchase
+    sent to: agreement (CORPORATE_LAWYER), price-and-tax (CPA), corporation-pays (CPA), related-or-spouse (TAX_LAWYER), underwriting (MGA_SPECIALIST), illustration (CARRIER)
+  spent 0.11
+
+== partners who are sure of nothing
+   answers: owners NOT_SURE, split NOT_SURE, agreement NOT_SURE, insurance NOT_SURE, value NOT_SURE
+  buy-sell-cross-purchase
+    facts: all eleven UNKNOWN
+    flags: none
+    sent to: agreement (CORPORATE_LAWYER), price-and-tax (CPA), corporation-pays (CPA), related-or-spouse (TAX_LAWYER), underwriting (MGA_SPECIALIST), illustration (CARRIER)
+  spent 0.12
+
+== three partners who hold the policies themselves
+   answers: owners 3, split UNEQUAL, agreement RECENT, insurance OWNERS, amount 750000, value RECENT
+  buy-sell-cross-purchase
+    facts: all eleven UNKNOWN
+    flags: none
+    sent to: agreement (CORPORATE_LAWYER), price-and-tax (CPA), corporation-pays (CPA), related-or-spouse (TAX_LAWYER), underwriting (MGA_SPECIALIST)
+  spent 0.13
+
+Spent 0.67 US dollars over the five readings.
+
+What it shows: a case of business partners is raised whatever the client answers, the one who is sure of
+nothing included. The preview reads its case of two partners with nothing settled as the model read those
+answers here (scripts/preview.ts). The flag about money not tied to the purchase was matched in one of the
+two readings of the same answers: the card it shows speaks of insurance money, which that case has none of.

@@ -1,0 +1,30 @@
+{
+  "id": "reg-ciro-mutual-fund-dealer-rules",
+  "url": "https://www.ciro.ca/media/21/download",
+  "title": "Mutual Fund Dealer Rules",
+  "publisher": "Canadian Investment Regulatory Organization (CIRO)",
+  "publisher_group": "CIRO",
+  "authority_level": "B2_REGULATOR",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "currency_note": "Cover page: \"RULES April 1, 2026\"",
+  "covers": "CIRO's rulebook for mutual fund dealers and their Approved Persons. It binds a dealing representative who also sells insurance: outside activities, advertising and communications with clients.",
+  "key_passages": [
+    "Rule 1.3 Outside Activity",
+    "Rule 2.7 Advertising and Sales Communications",
+    "Rule 2.8 Client Communications"
+  ],
+  "final_url": "https://www.ciro.ca/media/21/download",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 1252583,
+  "sha256": "37be8a9eec198cbce52798bdbc72ded02ce794c5fe39e5cd850c1d53f63d833d",
+  "retrieved_at": "2026-11-12T21:25:57.707Z",
+  "file": "sources/raw/reg-ciro-mutual-fund-dealer-rules.pdf"
+}

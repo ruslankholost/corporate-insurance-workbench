@@ -1,0 +1,29 @@
+{
+  "id": "cra-cda-balance-page",
+  "url": "https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-businesses/business-account/capital-dividend-accounts.html",
+  "title": "Capital dividend accounts (My Business Account)",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "buy-sell",
+    "corporate-surplus"
+  ],
+  "currency_note": "Page details 2017-05-15",
+  "covers": "CRA page on CDA balances shown in My Business Account and balance verification.",
+  "key_passages": [],
+  "must_contain": [
+    "capital dividend account (CDA) balances"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-businesses/business-account/capital-dividend-accounts.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 17:56:30 GMT",
+  "bytes": 24149,
+  "sha256": "9726d0fe3a748a385762330541a23ea33a774904ff0510af87060ca2207353c7",
+  "retrieved_at": "2026-11-12T19:37:06.155Z",
+  "file": "sources/raw/cra-cda-balance-page.html"
+}

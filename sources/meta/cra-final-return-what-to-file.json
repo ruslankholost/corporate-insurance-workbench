@@ -1,0 +1,28 @@
+{
+  "id": "cra-final-return-what-to-file",
+  "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/what-to-file.html",
+  "title": "What returns you need to file - Prepare tax returns for someone who died",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "estate-liquidity"
+  ],
+  "currency_note": "Page details 2026-01-20",
+  "covers": "CRA page on final return and optional returns for a deceased person, with legal representative duties.",
+  "key_passages": [],
+  "must_contain": [
+    "called the final return"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/what-to-file.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 18:01:07 GMT",
+  "bytes": 44762,
+  "sha256": "9f5dae4eaca5c4246532bf209c9cb5ce5a5a4d7f0062ba243d5f4f50af31978d",
+  "retrieved_at": "2026-11-12T19:37:08.675Z",
+  "file": "sources/raw/cra-final-return-what-to-file.html"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "cra-t4012-ch4",
+  "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-4-page-4-t2-return.html",
+  "title": "T2 Corporation - Income Tax Guide (T4012, 2025), Chapter 4 - Page 4 of the T2 return",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "buy-sell"
+  ],
+  "currency_note": "Page details 2026-05-28 (on the guide's index page; guide titled T2 Corporation - Income Tax Guide - 2025)",
+  "covers": "Small business deduction, business limit and the reduction for adjusted aggregate investment income and taxable capital, as instructed for the T2 return.",
+  "key_passages": [],
+  "must_contain": [
+    "Small business deduction"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-4-page-4-t2-return.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 17:21:46 GMT",
+  "bytes": 53842,
+  "sha256": "006bb17aae688573ed348f79292b86f48ede5d8adff80bc4899f65efe2b552e6",
+  "retrieved_at": "2026-11-12T19:35:45.161Z",
+  "file": "sources/raw/cra-t4012-ch4.html"
+}

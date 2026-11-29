@@ -1,0 +1,1223 @@
+{
+  "id": "buy-sell-capital-dividend-account",
+  "title": "Buy-sell on a death: the buy-out and the capital dividend account",
+  "topic": "buy-sell",
+  "trigger": "A corporation is, or is to be, the beneficiary of insurance on a shareholder’s life, and the buy-out counts on its capital dividend account: the plan is to pay a capital dividend out of the insurance money, to the estate or to the survivors.",
+  "required_facts": [
+    {
+      "id": "owner-and-beneficiary",
+      "fact": "Which corporation owns each policy and which corporation is its beneficiary",
+      "critical": true
+    },
+    {
+      "id": "policy-cost-basis",
+      "fact": "The adjusted cost basis of each policy, as the carrier states it, with the date of the carrier’s statement",
+      "critical": true
+    },
+    {
+      "id": "account",
+      "fact": "The balance of the corporation’s capital dividend account and what it is made of, as the corporation’s accountant has it",
+      "critical": true
+    },
+    {
+      "id": "agreement",
+      "fact": "Whether a shareholders’ or buy-sell agreement is in place, when it was last updated, and what it says happens to the shares of a shareholder who dies",
+      "critical": true
+    },
+    {
+      "id": "ownership",
+      "fact": "Who holds what percentage of each class of shares, in person or through a holding company",
+      "critical": true
+    },
+    {
+      "id": "cost-of-shares",
+      "fact": "The adjusted cost base of each shareholder’s shares",
+      "critical": true
+    },
+    {
+      "id": "value",
+      "fact": "What each shareholder’s shares are worth today, and who estimated it",
+      "critical": false
+    },
+    {
+      "id": "shares",
+      "fact": "What the articles say about the shares: whether they are redeemable, at what price, and the paid-up capital and stated capital of each class",
+      "critical": false
+    },
+    {
+      "id": "heirs",
+      "fact": "Who inherits each shareholder’s shares under the will: a spouse, a spouse trust or others",
+      "critical": false
+    },
+    {
+      "id": "residence",
+      "fact": "Whether every shareholder, and every heir who is to receive a dividend, is resident in Canada",
+      "critical": false
+    },
+    {
+      "id": "collateral",
+      "fact": "Whether a policy is assigned, or is to be assigned, to a lender as collateral",
+      "critical": false
+    },
+    {
+      "id": "incorporation",
+      "fact": "The Act the corporation is incorporated under: Ontario or federal",
+      "critical": false
+    },
+    {
+      "id": "finances",
+      "fact": "The corporation’s debts, lender covenants and working capital",
+      "critical": false
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "whole-benefit-counted",
+      "flag": "The plan treats the whole death benefit as an addition to the capital dividend account.",
+      "law": [
+        "insurance-in-the-account",
+        "cost-basis-of-any-policyholder"
+      ]
+    },
+    {
+      "id": "cost-basis-unknown",
+      "flag": "The adjusted cost basis of a policy is not known, or the figure is not the carrier’s.",
+      "law": [
+        "insurance-in-the-account"
+      ]
+    },
+    {
+      "id": "owner-is-not-beneficiary",
+      "flag": "One corporation owns the policy and another is its beneficiary.",
+      "law": [
+        "cost-basis-of-any-policyholder"
+      ]
+    },
+    {
+      "id": "account-has-a-history",
+      "flag": "The corporation has paid capital dividends before, or has capital gains and losses of its own.",
+      "law": [
+        "capital-dividends-use-the-account",
+        "capital-losses-and-the-account"
+      ]
+    },
+    {
+      "id": "dividend-before-the-money",
+      "flag": "The dividend is to be declared or paid before the insurance money arrives, or before the election is filed.",
+      "law": [
+        "capital-dividend-election",
+        "account-rises-on-receipt",
+        "election-above-the-account",
+        "late-election"
+      ]
+    },
+    {
+      "id": "whole-dividend-and-the-loss",
+      "flag": "The plan pays the whole buy-back as a capital dividend and also counts on the estate’s loss to cancel the gain at death.",
+      "law": [
+        "estate-loss-and-capital-dividends",
+        "capital-dividend-may-reduce-a-loss",
+        "estate-loss-carried-back"
+      ]
+    },
+    {
+      "id": "estate-out-of-time",
+      "flag": "The buy-back may fall after the estate’s first three taxation years, or the estate may not be a graduated rate estate.",
+      "law": [
+        "estate-loss-carried-back",
+        "estate-loss-and-capital-dividends"
+      ]
+    },
+    {
+      "id": "someone-not-resident",
+      "flag": "A shareholder, or an heir who is to receive a dividend, is not resident in Canada.",
+      "law": [
+        "capital-dividend-to-a-non-resident"
+      ]
+    },
+    {
+      "id": "policy-assigned-to-lender",
+      "flag": "A policy is, or is to be, assigned to a lender as collateral.",
+      "law": [
+        "policy-as-collateral"
+      ]
+    },
+    {
+      "id": "shares-moved-before-the-dividend",
+      "flag": "Shares are to change hands shortly before a capital dividend is paid on them.",
+      "law": [
+        "shares-acquired-for-the-dividend"
+      ]
+    },
+    {
+      "id": "thin-solvency",
+      "flag": "The corporation carries heavy debt, thin working capital or lender covenants that restrict payments to shareholders.",
+      "law": [
+        "solvency-ontario",
+        "redeemable-shares-ontario",
+        "solvency-federal",
+        "directors-ontario",
+        "directors-federal"
+      ]
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "corporate-redemption",
+      "title": "Redemption: the corporation buys the shares back",
+      "how": "The corporation owns a policy on the life of each shareholder and is its beneficiary. On a death it receives the insurance money and redeems or buys back the shares from the estate.",
+      "addresses": "The estate is to be paid in cash at once out of the insurance money the corporation receives, if the corporation is allowed to make the payment. The survivors are left holding the whole company without paying personally.",
+      "cash": "Premiums, paid by the corporation: one policy for each shareholder.",
+      "facts": [
+        "owner-and-beneficiary",
+        "policy-cost-basis",
+        "account",
+        "agreement",
+        "ownership",
+        "cost-of-shares",
+        "value",
+        "shares",
+        "heirs",
+        "residence",
+        "collateral",
+        "incorporation",
+        "finances"
+      ],
+      "reviews": [
+        "CORPORATE_LAWYER",
+        "CPA",
+        "MGA_SPECIALIST"
+      ],
+      "illustration": true,
+      "law": [
+        "insurable-interest-of-a-corporation",
+        "insurance-in-the-account",
+        "buy-back-is-a-dividend",
+        "capital-dividend-election",
+        "estate-loss-and-capital-dividends",
+        "solvency-ontario",
+        "solvency-federal"
+      ]
+    },
+    {
+      "id": "partial-capital-dividend",
+      "title": "Redemption with a capital dividend on part of the price",
+      "how": "The corporation buys the shares back in more than one step, and a capital dividend is elected on some steps and not on others. Whether and how that can be done in the case is for the CPA and the tax lawyer.",
+      "addresses": "What the parties are after: how much of its loss on the buy-back the estate can use, and how much of the capital dividend account the buy-back takes up. Both are the CPA’s to work out.",
+      "cash": "Premiums, paid by the corporation. The tax on each part of what the estate receives is the CPA’s to work out.",
+      "facts": [
+        "owner-and-beneficiary",
+        "policy-cost-basis",
+        "account",
+        "agreement",
+        "ownership",
+        "cost-of-shares",
+        "value",
+        "shares",
+        "heirs",
+        "residence",
+        "collateral",
+        "incorporation",
+        "finances"
+      ],
+      "reviews": [
+        "CPA",
+        "TAX_LAWYER",
+        "CORPORATE_LAWYER"
+      ],
+      "illustration": true,
+      "law": [
+        "estate-loss-and-capital-dividends",
+        "estate-loss-carried-back",
+        "capital-dividend-election",
+        "buy-back-is-a-dividend",
+        "taxable-dividend-in-income"
+      ]
+    },
+    {
+      "id": "hybrid",
+      "title": "Hybrid: part bought by the survivors, part bought back by the corporation",
+      "how": "The corporation owns the policies and receives the insurance money. The agreement lets the parties settle, after a death, how many shares the survivors buy from the estate and how many the corporation buys back.",
+      "addresses": "The estate is to be paid in cash at once, and the split between a sale and a buy-back can follow the tax position of the estate and of the survivors as it stands at the death. Whether the corporation is allowed to pay for its part is one of the things to check.",
+      "cash": "Premiums, paid by the corporation. More legal and accounting work when the agreement is drawn, and again at the death.",
+      "facts": [
+        "owner-and-beneficiary",
+        "policy-cost-basis",
+        "account",
+        "agreement",
+        "ownership",
+        "cost-of-shares",
+        "value",
+        "shares",
+        "heirs",
+        "residence",
+        "collateral",
+        "incorporation",
+        "finances"
+      ],
+      "reviews": [
+        "CORPORATE_LAWYER",
+        "CPA",
+        "TAX_LAWYER",
+        "MGA_SPECIALIST"
+      ],
+      "illustration": true,
+      "law": [
+        "insurance-in-the-account",
+        "buy-back-is-a-dividend",
+        "deemed-disposition",
+        "capital-gains-deduction",
+        "estate-loss-and-capital-dividends",
+        "solvency-ontario",
+        "solvency-federal"
+      ]
+    },
+    {
+      "id": "cross-purchase",
+      "title": "Cross-purchase: the survivors buy the shares",
+      "how": "Each shareholder owns a policy on the life of each of the others and is its beneficiary. On a death the survivors receive the insurance money and buy the shares from the estate at the price the agreement sets.",
+      "addresses": "The estate is to be paid in cash at once, and the survivors end up owning the whole company. The insurance money does not pass through the corporation.",
+      "cash": "Premiums, paid by each shareholder. The cost falls unevenly when ages, smoking status or shareholdings differ.",
+      "facts": [
+        "owner-and-beneficiary",
+        "agreement",
+        "ownership",
+        "cost-of-shares",
+        "value",
+        "heirs"
+      ],
+      "reviews": [
+        "CORPORATE_LAWYER",
+        "CPA",
+        "MGA_SPECIALIST"
+      ],
+      "illustration": true,
+      "law": [
+        "death-benefit",
+        "deemed-disposition",
+        "estate-cost",
+        "insurable-interest",
+        "insurable-interest-of-a-person"
+      ]
+    },
+    {
+      "id": "no-insurance",
+      "title": "No insurance",
+      "how": "No policy is bought. The agreement still says who buys the shares and at what price, and the buyers pay from what they have when it happens: savings, a reserve built up in the corporation, a bank loan, or instalments to the estate over some years.",
+      "addresses": "The agreement alone settles who buys and at what price, and no premiums are paid. The estate waits for its money, and what it gets depends on what the buyers and the company can pay after losing a shareholder.",
+      "cash": "Nothing now. The whole price at the death, at once or in instalments, from the buyers or from the corporation.",
+      "facts": [
+        "owner-and-beneficiary",
+        "agreement",
+        "ownership",
+        "cost-of-shares",
+        "value",
+        "shares",
+        "heirs",
+        "incorporation",
+        "finances"
+      ],
+      "reviews": [
+        "CORPORATE_LAWYER",
+        "CPA"
+      ],
+      "illustration": false,
+      "law": [
+        "solvency-ontario",
+        "solvency-federal",
+        "buy-back-is-a-dividend"
+      ]
+    }
+  ],
+  "escalations": [
+    {
+      "id": "account",
+      "role": "CPA",
+      "when": "Always: the balance of the capital dividend account, the adjusted cost basis taken off the proceeds, and the size and timing of the election."
+    },
+    {
+      "id": "estate-loss",
+      "role": "CPA",
+      "when": "The estate is to have a loss on the buy-back, or the plan elects a capital dividend on the whole of it."
+    },
+    {
+      "id": "timing-and-residence",
+      "role": "TAX_LAWYER",
+      "when": "The buy-back may fall outside the estate’s first three taxation years, someone who is to receive a dividend is not resident in Canada, or shares change hands before the dividend."
+    },
+    {
+      "id": "cost-basis-figure",
+      "role": "CARRIER",
+      "when": "Always: this app takes the adjusted cost basis of each policy, and the date of the figure, only from the carrier."
+    },
+    {
+      "id": "owner-and-lender",
+      "role": "CORPORATE_LAWYER",
+      "when": "The owner and the beneficiary of a policy are different corporations, a policy is assigned to a lender, or the corporation has heavy debt."
+    },
+    {
+      "id": "policy-changes",
+      "role": "MGA_SPECIALIST",
+      "when": "A new policy, or a change of owner or beneficiary of an existing one, is being considered."
+    }
+  ],
+  "forbidden": [
+    {
+      "id": "whole-benefit-is-tax-free-dividend",
+      "statement": "The insurance proceeds are added to the capital dividend account in full, whatever the adjusted cost basis of the policy.",
+      "law": [
+        "insurance-in-the-account"
+      ]
+    },
+    {
+      "id": "account-is-the-insurance",
+      "statement": "The capital dividend account is always whatever the insurance paid.",
+      "law": [
+        "insurance-in-the-account",
+        "capital-dividends-use-the-account"
+      ]
+    },
+    {
+      "id": "pay-it-out-as-a-dividend",
+      "statement": "The corporation can simply pay the insurance money out as a tax-free dividend.",
+      "law": [
+        "capital-dividend-election",
+        "election-above-the-account"
+      ]
+    },
+    {
+      "id": "election-can-wait",
+      "statement": "The capital dividend election can be sorted out after the dividend is paid, at no cost.",
+      "law": [
+        "capital-dividend-election",
+        "late-election"
+      ]
+    },
+    {
+      "id": "loss-cancels-the-gain",
+      "statement": "The estate’s loss on the buy-back always cancels the tax on the gain at death.",
+      "law": [
+        "estate-loss-and-capital-dividends",
+        "estate-loss-carried-back"
+      ]
+    },
+    {
+      "id": "buy-back-is-tax-free",
+      "statement": "A buy-back of the shares by the corporation is always tax-free for the estate.",
+      "law": [
+        "buy-back-is-a-dividend",
+        "taxable-dividend-in-income",
+        "estate-loss-and-capital-dividends"
+      ]
+    },
+    {
+      "id": "corporation-can-always-pay",
+      "statement": "Once the insurance is paid, the corporation can always buy the shares back.",
+      "law": [
+        "solvency-ontario",
+        "solvency-federal"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "deemed-disposition",
+      "point": "Unless another rule of the Act applies in its place (the transfer to a spouse, further down, is one), a person who dies is treated as having sold each capital property, shares included, immediately before the death for its fair market value at that time.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-5-a",
+          "words": "the taxpayer shall be deemed to have, immediately before the taxpayer’s death, disposed of each capital property of the taxpayer and received proceeds of disposition therefor equal to the fair market value of the property immediately before the death"
+        }
+      ]
+    },
+    {
+      "id": "estate-cost",
+      "point": "A person who acquires, in consequence of the death, a property that was deemed sold in this way is treated as having acquired it at a cost equal to that fair market value.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-5-b",
+          "words": "any person who as a consequence of the taxpayer’s death acquires any property that is deemed by paragraph 70(5)(a) to have been disposed of by the taxpayer shall be deemed to have acquired it at the time of the death at a cost equal to its fair market value immediately before the death"
+        }
+      ]
+    },
+    {
+      "id": "death-benefit",
+      "point": "The Act taxes a policyholder on a disposition of an interest in a life insurance policy. A payment under a life insurance policy in consequence of the death of a person whose life was insured is not a disposition when the policy is an exempt policy or was last acquired before December 2, 1982.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "148-1",
+          "words": "There shall be included in computing the income for a taxation year of a policyholder in respect of the disposition of an interest in a life insurance policy"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-cont",
+          "words": "but does not include"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j",
+          "words": "a payment under a life insurance policy (other than an annuity contract) that"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-i",
+          "words": "was last acquired before December 2, 1982, or"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-ii",
+          "words": "is an exempt policy"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-cont",
+          "words": "in consequence of the death of any person whose life was insured under the policy"
+        }
+      ]
+    },
+    {
+      "id": "insurable-interest",
+      "point": "In Ontario a contract of life insurance is void if the insured has no insurable interest at the time it would take effect, unless it is a contract of group insurance or the person whose life is insured has consented in writing.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "178-1",
+          "words": "where at the time a contract would otherwise take effect the insured has no insurable interest, the contract is void"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2",
+          "words": "A contract is not void for lack of insurable interest,"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2-a",
+          "words": "if it is a contract of group insurance; or"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2-b",
+          "words": "if the person whose life is insured has consented in writing to the insurance being placed on his or her life"
+        }
+      ]
+    },
+    {
+      "id": "insurable-interest-of-a-person",
+      "point": "A natural person has an insurable interest in the life of a person in the duration of whose life they have a pecuniary interest.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "179-a",
+          "words": "in the case of a primary person who is a natural person, in his or her own life and in the lives of,"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-a-v",
+          "words": "a person in the duration of whose life the primary person has a pecuniary interest"
+        }
+      ]
+    },
+    {
+      "id": "insurable-interest-of-a-corporation",
+      "point": "A person that is not a natural person, a corporation for one, has an insurable interest in the lives of its directors, officers and employees, and of a person in the duration of whose life it has a pecuniary interest.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "179-b",
+          "words": "in the case of a primary person that is not a natural person, in the lives of,"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-b-i",
+          "words": "a director, officer or employee of the primary person"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-b-ii",
+          "words": "a person in the duration of whose life the primary person has a pecuniary interest"
+        }
+      ]
+    },
+    {
+      "id": "insurance-in-the-account",
+      "point": "A corporation’s capital dividend account takes in the proceeds of a life insurance policy that the corporation receives in consequence of a death (for a policy it was not a beneficiary of on or before June 28, 1982, an LIA policy is left out), and only to the extent that those proceeds exceed the total of amounts that include the adjusted cost basis of the policy immediately before the death.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account",
+          "words": "capital dividend account of a corporation at any particular time means the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d",
+          "words": "the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-i",
+          "words": "all amounts each of which is the proceeds of a life insurance policy of which the corporation was a beneficiary on or before June 28, 1982 received by the corporation in the period and after 1971 in consequence of the death of any person, and"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-ii",
+          "words": "all amounts each of which is the proceeds of a life insurance policy (other than an LIA policy) of which the corporation was not a beneficiary on or before June 28, 1982 received by the corporation in the period and after May 23, 1985 in consequence of the death of any person"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-cont",
+          "words": "exceeds the total of all amounts each of which is"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-iii",
+          "words": "the adjusted cost basis (in this paragraph as defined in subsection 148(9)), immediately before the death, of"
+        }
+      ]
+    },
+    {
+      "id": "cost-basis-of-any-policyholder",
+      "point": "For a death after March 21, 2016, the adjusted cost basis taken off the proceeds is that of a policyholder’s interest in the policy, whether or not the corporation that receives the proceeds was the policyholder.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-iii-b",
+          "words": "if the death occurs after March 21, 2016, a policyholder’s interest in a policy referred to in subparagraph (i) or (ii)"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.60.1",
+          "words": "It is the adjusted cost basis (defined in subsection 148(9)), immediately before the death, of a policyholder’s interest in the policy, whether or not the corporation was the policyholder"
+        }
+      ]
+    },
+    {
+      "id": "account-rises-on-receipt",
+      "point": "CRA says, in a bulletin it has since archived, that the capital dividend account goes up at the time the proceeds are received and not at the time of entitlement to them.",
+      "passages": [
+        {
+          "source": "cra-it430r3",
+          "place": "8",
+          "words": "The increase in the capital dividend account, or the adjusted cost base of a partnership interest occurs at the time of receipt of proceeds rather than the time of entitlement to proceeds"
+        }
+      ]
+    },
+    {
+      "id": "capital-dividend-election",
+      "point": "When a dividend becomes payable by a private corporation and the corporation elects in respect of the full amount of the dividend, in the prescribed manner and form, at or before the time the dividend becomes payable or the first day on which any part of it was paid if that is earlier, the dividend is deemed to be a capital dividend to the extent of the corporation’s capital dividend account immediately before that time, and no part of it is included in a shareholder’s income.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "83-2",
+          "words": "Where at any particular time after 1971 a dividend becomes payable by a private corporation to shareholders of any class of shares of its capital stock and the corporation so elects in respect of the full amount of the dividend, in prescribed manner and prescribed form and at or before the particular time or the first day on which any part of the dividend was paid if that day is earlier than the particular time, the following rules apply"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2-a",
+          "words": "the dividend shall be deemed to be a capital dividend to the extent of the corporation’s capital dividend account immediately before the particular time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2-b",
+          "words": "no part of the dividend shall be included in computing the income of any shareholder of the corporation"
+        }
+      ]
+    },
+    {
+      "id": "late-election",
+      "point": "CRA says that an election not filed by its due date can still be filed late, together with payment of a late-filing penalty.",
+      "passages": [
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.9",
+          "words": "If the election is not filed by the election due date, it can still be filed late, together with payment of a late-filing penalty"
+        }
+      ]
+    },
+    {
+      "id": "election-above-the-account",
+      "point": "When a corporation has elected on the full amount of a dividend and that amount is more than the part deemed to be a capital dividend, the corporation has to pay a tax of 3/5 of the excess at the time of the election.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "184-2",
+          "words": "If a corporation has elected in accordance with subsection 83(2), 130.1(4) or 131(1) in respect of the full amount of any dividend payable by it on shares of any class of its capital stock"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "184-2",
+          "words": "the full amount of the original dividend exceeds the portion of the original dividend deemed by that subsection to be a capital dividend"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "184-2",
+          "words": "the corporation shall, at the time of the election, pay a tax under this Part equal to 3/5 of the excess"
+        }
+      ]
+    },
+    {
+      "id": "capital-dividends-use-the-account",
+      "point": "Capital dividends that became payable by the corporation come off its capital dividend account.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-cont",
+          "words": "exceeds the total of all capital dividends that became payable by the corporation after the commencement of the period and before the particular time"
+        }
+      ]
+    },
+    {
+      "id": "capital-losses-and-the-account",
+      "point": "CRA says that the first component of the account is the excess of the non-taxable portion of capital gains over the non-deductible portion of capital losses, that a capital loss reduces that component, and that a negative balance in it is not carried over to the balance of the account and does not reduce the other components.",
+      "passages": [
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.45",
+          "words": "the first component of the CDA is the excess of the non-taxable portion of capital gains over the non-deductible portion of capital losses realized by the corporation over the relevant period"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.45",
+          "words": "When a capital loss is realized, the amount of the first component added to the corporation’s CDA is reduced"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.45",
+          "words": "a negative balance in that component is not carried over to the computation of the CDA balance itself"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.45",
+          "words": "it does not reduce the aggregate amount of the other components included in the corporation’s CDA"
+        }
+      ]
+    },
+    {
+      "id": "capital-dividend-to-a-non-resident",
+      "point": "CRA says that capital dividends paid to non-residents are subject to non-resident withholding tax of 25%, and that the rate may be reduced when the dividend is paid to a resident of a country that has a tax treaty with Canada.",
+      "passages": [
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.18",
+          "words": "Capital dividends paid to non-residents are subject to non-resident withholding tax of 25% under subsection 212(2)"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.18",
+          "words": "The withholding tax rate may be reduced if the dividend is paid to a person that is resident in a country that has a tax treaty with Canada"
+        }
+      ]
+    },
+    {
+      "id": "shares-acquired-for-the-dividend",
+      "point": "A dividend on a share that its holder acquired in a transaction, or a series of transactions, one of the main purposes of which was to receive the dividend is deemed to be a taxable dividend and not a capital dividend.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "83-2.1",
+          "words": "the share (or another share for which the share was substituted) was acquired by its holder in a transaction or as part of a series of transactions one of the main purposes of which was to receive the dividend"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2.1-a",
+          "words": "be deemed to be received by the shareholder and paid by the corporation as a taxable dividend and not as a capital dividend"
+        }
+      ]
+    },
+    {
+      "id": "policy-as-collateral",
+      "point": "CRA says that when a policy is assigned to a creditor as collateral and the debtor corporation remains entitled to the proceeds as beneficiary or policyholder, the net proceeds are included in the debtor’s capital dividend account, even if they are paid directly to the creditor. By net proceeds the folio means the excess that the definition of the account takes in.",
+      "passages": [
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.60",
+          "words": "The amount included in the CDA is the amount by which the total of the amounts described in A and B exceeds C (the excess amount is referred to in this Chapter as the net proceeds)"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.67",
+          "words": "If the life insurance policy has been assigned as collateral for securing indebtedness (as opposed to an absolute assignment of the policy) or is the subject of a hypothecary claim by the creditor, and the debtor remains entitled to the proceeds as beneficiary or policyholder, the net proceeds of the policy would be included in the debtor’s CDA"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.67",
+          "words": "the proceeds of the insurance policy would be constructively received by the debtor in its capacity as beneficiary or policyholder even if paid directly to the creditor in accordance with the assignment or hypothec"
+        }
+      ]
+    },
+    {
+      "id": "buy-back-is-a-dividend",
+      "point": "When a corporation resident in Canada redeems, acquires or cancels its own shares (otherwise than in a transaction that subsection 84(2) describes), the amount it pays above the paid-up capital of those shares is deemed to be a dividend, received by each person who held the shares.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "84-3",
+          "words": "Where at any time after December 31, 1977 a corporation resident in Canada has redeemed, acquired or cancelled in any manner whatever (otherwise than by way of a transaction described in subsection 84(2)) any of the shares of any class of its capital stock"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-3-a",
+          "words": "the corporation shall be deemed to have paid at that time a dividend on a separate class of shares comprising the shares so redeemed, acquired or cancelled equal to the amount, if any, by which the amount paid by the corporation on the redemption, acquisition or cancellation, as the case may be, of those shares exceeds the paid-up capital in respect of those shares immediately before that time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-3-b",
+          "words": "a dividend shall be deemed to have been received at that time by each person who held any of the shares of that separate class at that time"
+        }
+      ]
+    },
+    {
+      "id": "taxable-dividend-in-income",
+      "point": "A taxable dividend is a dividend other than, among others, one on which the corporation paying it elected under subsection 83(2). Amounts received from corporations resident in Canada as taxable dividends are brought into the income of the taxpayer who receives them, as subsection 82(1) provides.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-taxable-dividend",
+          "words": "taxable dividend means a dividend other than"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-taxable-dividend-a",
+          "words": "a dividend in respect of which the corporation paying the dividend has elected in accordance with subsection 83(1) as it read prior to 1979 or in accordance with subsection 83(2)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "82-1",
+          "words": "In computing the income of a taxpayer for a taxation year, there shall be included the total of the following amounts"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "82-1-a-i",
+          "words": "received by the taxpayer in the taxation year from corporations resident in Canada as, on account of, in lieu of payment of or in satisfaction of, taxable dividends"
+        }
+      ]
+    },
+    {
+      "id": "estate-loss-and-capital-dividends",
+      "point": "The loss of a trust on a share is reduced by amounts that include this one: the dividends the trust received on the share under a capital dividend election, where subsection 83(2.1) does not deem them taxable dividends (or, if less, the loss net of taxable dividends on the share), less an allowance. There is an allowance only when the trust is a graduated rate estate, the share was acquired as a consequence of the death and it is disposed of during the estate’s first three taxation years; it is one half of the lesser of the loss and the capital gain of the person who died from the disposition of the share immediately before the death.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2",
+          "words": "the amount of any loss of a trust (other than a mutual fund trust) from the disposition of a share of the capital stock of a corporation that is capital property of the trust is deemed to be the amount of the loss determined without reference to this subsection minus the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a",
+          "words": "the amount, if any, by which the lesser of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-i",
+          "words": "the total of all amounts each of which is a dividend received by the trust on the share in respect of which an election was made under subsection 83(2) where subsection 83(2.1) does not deem the dividend to be a taxable dividend, and"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-ii",
+          "words": "the loss determined without reference to this subsection minus the total of all amounts each of which is the amount of a taxable dividend"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-cont",
+          "words": "exceeds"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-iii",
+          "words": "if the trust is an individual’s graduated rate estate, the share was acquired as a consequence of the individual’s death and the disposition occurs during the trust’s first three taxation years, 1/2 of the lesser of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-iii-a",
+          "words": "the loss determined without reference to this subsection, and"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-iii-b",
+          "words": "the individual’s capital gain from the disposition of the share immediately before the individual’s death"
+        }
+      ]
+    },
+    {
+      "id": "capital-dividend-may-reduce-a-loss",
+      "point": "CRA says that a dividend received on a share under a capital dividend election may reduce a loss on the disposition of that share.",
+      "passages": [
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.17",
+          "words": "the receipt of a dividend on a share in respect of which an election was made under subsection 83(2) may reduce a loss on the disposition of the share"
+        }
+      ]
+    },
+    {
+      "id": "estate-loss-carried-back",
+      "point": "When the legal representative of a graduated rate estate disposes of capital property of the estate in one of its first three taxation years and the capital losses of that year exceed its capital gains, the representative can elect that capital losses of the estate, up to that excess, be treated as capital losses of the person who died in that person’s last taxation year and not as losses of the estate. The election is made in the prescribed form and manner by the estate’s filing-due date for that year.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "164-6",
+          "words": "If in the course of administering the graduated rate estate of a taxpayer, the taxpayer’s legal representative has, in a taxation year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "164-6",
+          "words": "that is within the first three taxation years of the estate"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "164-6-a",
+          "words": "disposed of capital property of the estate so that the total of all amounts each of which is a capital loss from the disposition of a property in the particular year exceeds the total of all amounts each of which is a capital gain from the disposition of a property in the particular year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "164-6-c",
+          "words": "such parts of one or more capital losses of the estate from the disposition of properties in the particular year (the total of which is not to exceed the excess referred to in paragraph (a)) as the legal representative so elects, in prescribed form and manner on or before the filing-due date for the particular taxation year of the estate, are deemed (except for the purpose of subsection 112(3) and this paragraph) to be capital losses of the deceased taxpayer from the disposition of the properties by the taxpayer in the taxpayer’s last taxation year and not to be capital losses of the estate from the disposition of those properties"
+        }
+      ]
+    },
+    {
+      "id": "capital-gains-deduction",
+      "point": "In computing taxable income, an individual (not a trust) who was resident in Canada throughout the year and who disposed of a share that was, at the time, a qualified small business corporation share of the individual may deduct an amount the individual claims, up to limits the Act sets.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-2.1",
+          "words": "In computing the taxable income for a taxation year of an individual (other than a trust) who was resident in Canada throughout the year and who disposed of a share of a corporation in the year or a preceding taxation year and after June 17, 1987 that, at the time of disposition, was a qualified small business corporation share of the individual, there may be deducted such amount as the individual may claim not exceeding the least of"
+        }
+      ]
+    },
+    {
+      "id": "solvency-ontario",
+      "point": "Subject to its articles and to this test, an Ontario corporation may buy its own shares. It shall not pay for them if there are reasonable grounds for believing that it is, or after the payment would be, unable to pay its liabilities as they become due, or that after the payment the realizable value of its assets would be less than its liabilities and its stated capital of all classes together.",
+      "passages": [
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-1",
+          "words": "Subject to subsection (2) and to its articles, a corporation may purchase or otherwise acquire any of its issued shares"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2",
+          "words": "A corporation shall not make any payment to purchase or otherwise acquire shares issued by it if there are reasonable grounds for believing that,"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2-a",
+          "words": "the corporation is or, after the payment, would be unable to pay its liabilities as they become due"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2-b",
+          "words": "after the payment, the realizable value of the corporation’s assets would be less than the aggregate of,"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2-b-i",
+          "words": "its liabilities, and"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2-b-ii",
+          "words": "its stated capital of all classes"
+        }
+      ]
+    },
+    {
+      "id": "redeemable-shares-ontario",
+      "point": "Subject to its articles and to a test of its own, an Ontario corporation may redeem redeemable shares at a price not above the redemption price stated in its articles or worked out by a formula stated there. It shall not pay if there are reasonable grounds for believing that it is, or after the payment would be, unable to pay its liabilities as they become due, or that after the payment the realizable value of its assets would be less than its liabilities together with what would be needed to pay holders of shares that rank with or ahead of the shares being redeemed.",
+      "passages": [
+        {
+          "source": "on-business-corporations-act",
+          "place": "32-1",
+          "words": "Despite subsection 30 (2) and subsection 31 (3), but subject to subsection (2) and to its articles, a corporation may purchase or redeem any redeemable shares issued by it at prices not exceeding the redemption price thereof stated in the articles or calculated according to a formula stated in the articles"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "32-2",
+          "words": "A corporation shall not make any payment to purchase or redeem any redeemable shares issued by it if there are reasonable grounds for believing that,"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "32-2-a",
+          "words": "the corporation is or, after the payment, would be unable to pay its liabilities as they become due"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "32-2-b",
+          "words": "after the payment, the realizable value of the corporation’s assets would be less than the aggregate of,"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "32-2-b-i",
+          "words": "its liabilities, and"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "32-2-b-ii",
+          "words": "the amount that would be required to pay the holders of shares that have a right to be paid, on a redemption or in a liquidation, rateably with or before the holders of the shares to be purchased or redeemed, to the extent that the amount has not been included in its liabilities"
+        }
+      ]
+    },
+    {
+      "id": "directors-ontario",
+      "point": "Directors of an Ontario corporation who vote for or consent to a resolution authorizing a purchase or redemption of shares contrary to those rules are jointly and severally liable to restore to the corporation the amounts paid and not otherwise recovered by it.",
+      "passages": [
+        {
+          "source": "on-business-corporations-act",
+          "place": "130-2",
+          "words": "Directors of a corporation who vote for or consent to a resolution authorizing,"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "130-2-b",
+          "words": "a purchase, redemption or other acquisition of shares contrary to section 30, 31 or 32"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "130-2-cont",
+          "words": "are jointly and severally liable to restore to the corporation any amounts so distributed or paid and not otherwise recovered by the corporation"
+        }
+      ]
+    },
+    {
+      "id": "solvency-federal",
+      "point": "A federal corporation shall not pay to acquire its own shares if there are reasonable grounds for believing that it is, or after the payment would be, unable to pay its liabilities as they become due, or that the realizable value of its assets would after the payment be less than its liabilities and its stated capital of all classes together.",
+      "passages": [
+        {
+          "source": "ca-cbca-full",
+          "place": "34-2",
+          "words": "A corporation shall not make any payment to purchase or otherwise acquire shares issued by it if there are reasonable grounds for believing that"
+        },
+        {
+          "source": "ca-cbca-full",
+          "place": "34-2-a",
+          "words": "the corporation is, or would after the payment be, unable to pay its liabilities as they become due"
+        },
+        {
+          "source": "ca-cbca-full",
+          "place": "34-2-b",
+          "words": "the realizable value of the corporation’s assets would after the payment be less than the aggregate of its liabilities and stated capital of all classes"
+        }
+      ]
+    },
+    {
+      "id": "directors-federal",
+      "point": "Directors of a federal corporation who vote for or consent to a resolution authorizing a purchase or redemption of shares contrary to those rules are jointly and severally, or solidarily, liable to restore to the corporation the amounts paid and not otherwise recovered by it.",
+      "passages": [
+        {
+          "source": "ca-cbca-full",
+          "place": "118-2",
+          "words": "Directors of a corporation who vote for or consent to a resolution authorizing any of the following are jointly and severally, or solidarily, liable to restore to the corporation any amounts so distributed or paid and not otherwise recovered by the corporation"
+        },
+        {
+          "source": "ca-cbca-full",
+          "place": "118-2-a",
+          "words": "a purchase, redemption or other acquisition of shares contrary to section 34, 35 or 36"
+        }
+      ]
+    }
+  ],
+  "waiting": [
+    {
+      "point": "Whether an agreement or a policy that was already in place when the loss rule of subsection 112(3.2) came in is treated differently.",
+      "needs": "The transitional provision of the amending Act. The consolidated Income Tax Act does not print it."
+    },
+    {
+      "point": "What a buy-back by the corporation does to the adjusted cost base of the surviving shareholders’ own shares, compared with a purchase by the survivors.",
+      "needs": "A CRA statement that compares the two. The library has none."
+    },
+    {
+      "point": "Whether insurance money payable to the corporation can be reached by the corporation’s creditors.",
+      "needs": "The creditor provisions of the Insurance Act read for a corporate beneficiary, or case law. No passage has been tied to this yet."
+    },
+    {
+      "point": "Whether premiums for buy-sell insurance can be deducted by whoever pays them.",
+      "needs": "A CRA statement on life insurance premiums outside the collateral case. The saved bulletin IT-309R2 covers only a policy assigned to a lender."
+    }
+  ],
+  "calculators": [
+    { "id": "cda-life-insurance-proceeds", "alternatives": ["corporate-redemption", "partial-capital-dividend", "hybrid"] }
+  ],
+  "plain": {
+    "problems": [
+      {
+        "id": "agreement-not-read", "order": 15, "shows": {"red_flags": [], "facts": ["agreement"]}, "picture": "questions", "asks": ["agreement"], "who": ["owner-and-lender"],
+        "en": {"title": "What the agreement says about a death is not known", "text": "What happens to the shares of an owner who dies is written in the agreement between the owners. The review does not have what yours says, or whether it is signed and up to date."},
+        "ru": {"title": "Неизвестно, что соглашение говорит о смерти владельца", "text": "Что будет с долей умершего владельца, записывают в соглашении между владельцами. В разборе пока нет того, что сказано в вашем, подписано ли оно и не устарело ли."}
+      },
+      {
+        "id": "shares-split-unknown", "order": 18, "shows": {"red_flags": [], "facts": ["ownership"]}, "picture": "questions", "asks": ["ownership"], "who": ["account"],
+        "en": {"title": "How the company is split between the owners is not known", "text": "The review needs the part of the company each owner holds. The bigger a share, the more money it takes to buy it."},
+        "ru": {"title": "Неизвестно, как компания поделена между владельцами", "text": "Разбору нужна доля каждого владельца. Чем больше доля, тем больше денег нужно на её выкуп."}
+      },
+      {
+        "id": "company-can-pay", "order": 30, "shows": {"red_flags": ["thin-solvency"], "facts": []}, "picture": "questions", "asks": ["incorporation", "finances", "shares"], "who": ["owner-and-lender"],
+        "en": {"title": "Nobody has checked that the company can pay", "text": "The plan is that your company pays the family for the shares. Before anyone relies on that, a few things about the company have to be looked at, and nobody has yet."},
+        "ru": {"title": "Никто не проверил, что компания сможет заплатить", "text": "По плану за долю семье платит ваша компания. Прежде чем на это полагаться, нужно посмотреть на несколько вещей о самой компании. Пока этого никто не сделал."}
+      },
+      {
+        "id": "money-out-of-the-company", "order": 35, "shows": {"red_flags": ["cost-basis-unknown", "account-has-a-history"], "facts": ["account", "policy-cost-basis", "cost-of-shares"]}, "picture": "split", "asks": ["account", "policy-cost-basis", "cost-of-shares"], "who": ["account", "cost-basis-figure"], "calculator": "cda-life-insurance-proceeds",
+        "en": {"title": "How the money leaves the company is not worked out", "text": "The insurer pays your company, and your company pays the family. How that money leaves the company has to be worked out by your accountant, with figures, before anyone relies on the plan."},
+        "ru": {"title": "Не просчитано, как деньги выйдут из компании", "text": "Страховая платит вашей компании, а компания платит семье. Как эти деньги выйдут из компании, должен посчитать ваш бухгалтер, в цифрах, до того как на план будут полагаться."}
+      },
+      {
+        "id": "policy-details-missing", "order": 50, "shows": {"red_flags": ["owner-is-not-beneficiary"], "facts": ["owner-and-beneficiary"]}, "picture": "questions", "asks": ["owner-and-beneficiary"], "who": ["policy-changes", "owner-and-lender"],
+        "en": {"title": "The policies are not fully on record", "text": "For each policy the review needs to know who owns it, who pays for it and who receives the money. Some of that is missing, or the papers do not say the same thing."},
+        "ru": {"title": "О полисах известно не всё", "text": "По каждому полису разбору нужно знать, кому он принадлежит, кто за него платит и кто получает выплату. Часть этого неизвестна, или документы говорят разное."}
+      },
+      {
+        "id": "tax-not-checked", "order": 55, "shows": {"red_flags": ["whole-benefit-counted", "whole-dividend-and-the-loss"], "facts": []}, "picture": "none", "asks": [], "who": ["estate-loss", "timing-and-residence"],
+        "en": {"title": "The plan counts on a tax result nobody has checked", "text": "Part of the plan works only if the tax comes out a certain way. Nobody has worked that out for this case with figures. Your accountant or a tax lawyer should, before anyone relies on it."},
+        "ru": {"title": "План рассчитывает на налоговый результат, который никто не проверил", "text": "Часть плана работает, только если налог получится определённым. Для этого случая это никто не посчитал в цифрах. Сначала это должен сделать ваш бухгалтер или налоговый юрист."}
+      },
+      {
+        "id": "policy-pledged", "order": 85, "shows": {"red_flags": ["policy-assigned-to-lender"], "facts": []}, "picture": "none", "asks": ["collateral"], "who": ["owner-and-lender"],
+        "en": {"title": "A policy is pledged to a lender", "text": "A policy is, or is to be, assigned to a lender as security for a loan. Nobody has worked out what that leaves for buying the shares."},
+        "ru": {"title": "Полис в залоге у кредитора", "text": "Полис передан или будет передан кредитору в залог по кредиту. Никто не посчитал, сколько после этого останется на выкуп доли."}
+      },
+      {
+        "id": "order-of-steps", "order": 90, "shows": {"red_flags": ["dividend-before-the-money", "estate-out-of-time", "shares-moved-before-the-dividend"], "facts": []}, "picture": "none", "asks": [], "who": ["timing-and-residence", "account"],
+        "en": {"title": "The order of the steps after a death is not laid out", "text": "The plan depends on things happening in a certain order and in time: when the insurance money arrives, when the company pays, when shares change hands. Nobody has laid that order out for this case."},
+        "ru": {"title": "Порядок шагов после смерти владельца не расписан", "text": "План зависит от того, что происходит, в каком порядке и в какие сроки: когда приходит страховая выплата, когда платит компания, когда акции меняют владельца. Для этого случая такой порядок никто не расписал."}
+      },
+      {
+        "id": "someone-not-resident", "order": 95, "shows": {"red_flags": ["someone-not-resident"], "facts": []}, "picture": "none", "asks": ["residence"], "who": ["timing-and-residence"],
+        "en": {"title": "Someone who is to be paid lives outside Canada", "text": "An owner, or an heir the company is to pay, is not resident in Canada. A tax lawyer should look at the plan before anyone relies on it."},
+        "ru": {"title": "Тот, кому должны заплатить, живёт за пределами Канады", "text": "Один из владельцев или наследник, которому должна платить компания, не является резидентом Канады. На план должен посмотреть налоговый юрист, прежде чем на него полагаться."}
+      }
+    ],
+    "questions": [
+      {
+        "id": "owner-and-beneficiary",
+        "en": "Which company owns each policy, and which company receives the money?",
+        "ru": "Какой компании принадлежит каждый полис и какая компания получает выплату?"
+      },
+      {
+        "id": "policy-cost-basis",
+        "en": "What is the adjusted cost basis of each policy on the insurer’s statement, and what is the date of that statement?",
+        "ru": "Какова налоговая стоимость каждого полиса (adjusted cost basis) по справке страховой компании и от какого числа эта справка?"
+      },
+      {
+        "id": "account",
+        "en": "What is the balance of the company’s capital dividend account, and what is it made of, as your accountant has it?",
+        "ru": "Каков остаток на счёте капитальных дивидендов компании (capital dividend account) и из чего он сложился, по данным вашего бухгалтера?"
+      },
+      {
+        "id": "agreement",
+        "en": "Is there a signed agreement between the owners, when was it last updated, and what does it say happens to the shares of an owner who dies?",
+        "ru": "Есть ли подписанное соглашение между владельцами, когда его обновляли в последний раз и что по нему происходит с долей умершего владельца?"
+      },
+      {
+        "id": "ownership",
+        "en": "What part of the company does each owner hold, and is it held in person or through a holding company?",
+        "ru": "Какая доля компании у каждого владельца и как он её держит: лично или через холдинговую компанию?"
+      },
+      {
+        "id": "cost-of-shares",
+        "en": "What is the adjusted cost base of each owner’s shares, the figure your accountant keeps for tax?",
+        "ru": "Какова налоговая стоимость доли каждого владельца (adjusted cost base), цифра, которую ведёт ваш бухгалтер?"
+      },
+      {
+        "id": "value",
+        "en": "What are each owner’s shares worth today, and who put the figure on them?",
+        "ru": "Сколько сегодня стоит доля каждого владельца и кто её оценивал?"
+      },
+      {
+        "id": "shares",
+        "en": "What do the company’s articles say about buying its shares back, and what are the paid-up capital and the stated capital of each class?",
+        "ru": "Что устав компании (articles) говорит о выкупе её акций и каковы оплаченный капитал (paid-up capital) и объявленный капитал (stated capital) каждого класса акций?"
+      },
+      {
+        "id": "heirs",
+        "en": "Who inherits each owner’s shares under the will: a spouse, a spouse trust or someone else?",
+        "ru": "Кому по завещанию переходит доля каждого владельца: супругу, трасту в пользу супруга или кому-то ещё?"
+      },
+      {
+        "id": "residence",
+        "en": "Is every owner, and every heir the company is to pay, resident in Canada?",
+        "ru": "Все ли владельцы и все наследники, которым должна платить компания, резиденты Канады?"
+      },
+      {
+        "id": "collateral",
+        "en": "Is any policy assigned to a lender as security for a loan, or is that planned?",
+        "ru": "Передан ли какой-то полис кредитору в залог по кредиту, или это планируется?"
+      },
+      {
+        "id": "incorporation",
+        "en": "Which Act is the company incorporated under: Ontario or federal?",
+        "ru": "По какому закону зарегистрирована компания: Онтарио или федеральному?"
+      },
+      {
+        "id": "finances",
+        "en": "What are the company’s debts, its bank’s loan conditions and its working capital?",
+        "ru": "Какие у компании долги, условия банка по кредитам и оборотные средства?"
+      }
+    ],
+    "escalations": [
+      {
+        "id": "account",
+        "en": {"who": "Your accountant", "ask": "Give the balance of the capital dividend account, and work out what the insurance money does to it."},
+        "ru": {"who": "Ваш бухгалтер", "ask": "Назвать остаток на счёте капитальных дивидендов и посчитать, как на него повлияет страховая выплата."}
+      },
+      {
+        "id": "estate-loss",
+        "en": {"who": "Your accountant", "ask": "Work out the buy-back for the estate with figures, before the plan is relied on."},
+        "ru": {"who": "Ваш бухгалтер", "ask": "Посчитать выкуп для наследства в цифрах до того, как на план будут полагаться."}
+      },
+      {
+        "id": "timing-and-residence",
+        "en": {"who": "A tax lawyer", "ask": "Look at the order and the timing of the steps after a death, and at anyone who lives outside Canada."},
+        "ru": {"who": "Налоговый юрист", "ask": "Посмотреть на порядок и сроки шагов после смерти владельца и на тех, кто живёт за пределами Канады."}
+      },
+      {
+        "id": "cost-basis-figure",
+        "en": {"who": "The insurer", "ask": "Confirm the adjusted cost basis of each policy and the date of the figure."},
+        "ru": {"who": "Страховая компания", "ask": "Подтвердить налоговую стоимость каждого полиса (adjusted cost basis) и дату, на которую она посчитана."}
+      },
+      {
+        "id": "owner-and-lender",
+        "en": {"who": "Your lawyer", "ask": "Look at who owns each policy, who is paid, and what a lender holds."},
+        "ru": {"who": "Ваш юрист", "ask": "Посмотреть, кому принадлежит каждый полис, кто получает выплату и что находится в залоге у кредитора."}
+      },
+      {
+        "id": "policy-changes",
+        "en": {"who": "An insurance specialist", "ask": "Say what a new policy, or a change of the owner of a policy or of who is paid, would take."},
+        "ru": {"who": "Специалист по страхованию", "ask": "Сказать, что потребуется для нового полиса или для смены владельца полиса или получателя выплаты."}
+      }
+    ],
+    "alternatives": [
+      {
+        "id": "corporate-redemption", "today": "company",
+        "path": [{"from": "insurer", "to": "company", "moves": "insurance"}, {"from": "company", "to": "family", "moves": "price"}, {"from": "family", "to": "company", "moves": "shares"}],
+        "en": {"name": "The company buys the shares", "text": "The company owns a policy on each owner. The insurer pays the company, and the company buys the shares from the family.", "funds": "The insurer pays the company", "pays": "The company pays the premiums", "waits": "At once, if the company is allowed to pay"},
+        "ru": {"name": "Долю выкупает компания", "text": "У компании есть полис на каждого владельца. Страховая платит компании, а компания выкупает долю у семьи.", "funds": "Страховая платит компании", "pays": "Взносы платит компания", "waits": "Сразу, если компании разрешено платить"}
+      },
+      {
+        "id": "partial-capital-dividend", "today": "never",
+        "path": [{"from": "insurer", "to": "company", "moves": "insurance"}, {"from": "company", "to": "family", "moves": "price"}, {"from": "family", "to": "company", "moves": "shares"}],
+        "en": {"name": "The company buys the shares in steps", "text": "The company buys the shares back in more than one step. Whether that can be done here, and how, is for the accountant and the tax lawyer.", "funds": "The insurer pays the company", "pays": "The company pays the premiums", "waits": "In steps. The accountant and the tax lawyer set them"},
+        "ru": {"name": "Компания выкупает долю по частям", "text": "Компания выкупает долю в несколько шагов. Можно ли так сделать здесь и как именно, решают бухгалтер и налоговый юрист.", "funds": "Страховая платит компании", "pays": "Взносы платит компания", "waits": "По частям. Шаги определяют бухгалтер и налоговый юрист"}
+      },
+      {
+        "id": "hybrid", "today": "never",
+        "path": [{"from": "insurer", "to": "company", "moves": "insurance"}, {"from": "company", "to": "family", "moves": "part-of-price"}, {"from": "owner", "to": "family", "moves": "part-of-price"}, {"from": "family", "to": "company", "moves": "shares"}, {"from": "family", "to": "owner", "moves": "shares"}],
+        "en": {"name": "A mix of the two", "text": "The company owns the policies. After a death the owners settle how much of the shares the company buys and how much the owner who stays buys.", "funds": "The insurer pays the company", "pays": "The company pays the premiums", "waits": "At once. More legal and accounting work"},
+        "ru": {"name": "Смешанный вариант", "text": "Полисы у компании. После смерти владельца решают, какую часть доли выкупает компания, а какую тот, кто остался.", "funds": "Страховая платит компании", "pays": "Взносы платит компания", "waits": "Сразу. Больше работы для юриста и бухгалтера"}
+      },
+      {
+        "id": "cross-purchase", "today": "owners",
+        "path": [{"from": "insurer", "to": "owner", "moves": "insurance"}, {"from": "owner", "to": "family", "moves": "price"}, {"from": "family", "to": "owner", "moves": "shares"}],
+        "en": {"name": "The owners buy the shares", "text": "The owners hold policies on each other. The insurer pays the owner who stays, and that owner buys the shares from the family.", "funds": "The insurer pays the owner who stays", "pays": "Each owner pays personally. It costs unevenly when ages or shares differ", "waits": "At once"},
+        "ru": {"name": "Долю выкупают владельцы", "text": "Владельцы держат полисы друг на друга. Страховая платит тому, кто остался, и он выкупает долю у семьи.", "funds": "Страховая платит владельцу, который остался", "pays": "Каждый владелец платит сам. Выходит неодинаково, если отличаются возраст или доли", "waits": "Сразу"}
+      },
+      {
+        "id": "no-insurance", "today": "nobody",
+        "path": [{"from": "lender", "to": "owner", "moves": "price"}, {"from": "owner", "to": "family", "moves": "price"}, {"from": "family", "to": "owner", "moves": "shares"}],
+        "en": {"name": "No insurance", "text": "No policy is bought. The buyers pay from what they have on the day: savings, a loan, or instalments over some years.", "funds": "Savings, a loan or instalments", "pays": "Nobody. Nothing is paid now", "waits": "The family waits. It depends on what the buyers can pay"},
+        "ru": {"name": "Без страховки", "text": "Полис не покупают. Покупатели платят из того, что у них будет в этот день: сбережения, заём или рассрочка на несколько лет.", "funds": "Сбережения, заём или рассрочка", "pays": "Никто. Сейчас ничего не платится", "waits": "Семья ждёт. Срок зависит от того, сколько смогут заплатить покупатели"}
+      }
+    ]
+  }
+}

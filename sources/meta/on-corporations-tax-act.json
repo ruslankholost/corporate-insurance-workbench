@@ -1,0 +1,30 @@
+{
+  "id": "on-corporations-tax-act",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/90c40",
+  "title": "Corporations Tax Act, R.S.O. 1990, c. C.40",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "general-tax"
+  ],
+  "currency_note": "Consolidation Period: From April 24, 2026\nto the e-Laws currency date.",
+  "covers": "Corporations Tax Act (Ontario): legacy corporate tax statute that still governs some matters and prior years.",
+  "key_passages": [],
+  "must_contain": [
+    "Corporations Tax Act",
+    "Taxes payable"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/90c40",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 1518720,
+  "sha256": "2329bf4916194a094f5e99b8aabaada60640ef57c180c911941319dc459733c6",
+  "retrieved_at": "2026-11-12T19:36:00.251Z",
+  "file": "sources/raw/on-corporations-tax-act.json"
+}

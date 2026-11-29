@@ -1,0 +1,28 @@
+{
+  "publisher": "Canadian Radio-television and Telecommunications Commission (CRTC)",
+  "publisher_group": "CRTC",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "status": "UNKNOWN",
+  "id": "reg-crtc-casl-faq",
+  "url": "https://crtc.gc.ca/eng/com500/faq500.htm",
+  "title": "Frequently Asked Questions about Canada's Anti-Spam Legislation",
+  "covers": "CRTC staff answers on when CASL applies, what a commercial electronic message is, consent, identification and unsubscribe.",
+  "must_contain": [
+    "commercial electronic message"
+  ],
+  "currency_note": "",
+  "final_url": "https://crtc.gc.ca/eng/com500/faq500.htm",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 81346,
+  "sha256": "532f49296fd45d17267cef9483f1b58b5b78cb65a6ffbc5c6f3e59ec17cebf33",
+  "retrieved_at": "2026-11-12T20:46:20.102Z",
+  "file": "sources/raw/reg-crtc-casl-faq.html"
+}

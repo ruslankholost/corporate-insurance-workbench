@@ -1,0 +1,24 @@
+{
+  "id": "reg-ccir-cisro-incentive-mgmt-guidance",
+  "url": "https://www.ccir-ccrra.org/Documents/View/3735",
+  "title": "CCIR/CISRO Incentive Management Guidance",
+  "publisher": "Canadian Council of Insurance Regulators (CCIR) and Canadian Insurance Services Regulatory Organizations (CISRO)",
+  "publisher_group": "CCIR and CISRO",
+  "authority_level": "B2_REGULATOR",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "currency_note": "",
+  "covers": "Expectations for designing and controlling commissions, bonuses and other incentives so they do not drive unfair outcomes. Relevant to MGA and insurer compensation an independent agent receives.",
+  "final_url": "https://www.ccir-ccrra.org/Documents/View/3735",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 249390,
+  "sha256": "0cb64389c8f7e3c70156452937a22cd8a5aad6b318fce357a1a52e6e4e898ffd",
+  "retrieved_at": "2026-11-12T19:37:27.269Z",
+  "file": "sources/raw/reg-ccir-cisro-incentive-mgmt-guidance.pdf"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "cra-it64r4",
+  "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it64r4-consolid/archived-corporations-association-control.html",
+  "title": "IT-64R4 (Consolidated) Corporations: Association and Control",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "ARCHIVED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "buy-sell"
+  ],
+  "currency_note": "We have archived this page and will not be updating it. You can use it for research or reference.",
+  "covers": "Archived bulletin on associated corporations and control, which determine sharing of the small business limit.",
+  "key_passages": [],
+  "must_contain": [
+    "We have archived this page and will not be updating it",
+    "Association and Control"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it64r4-consolid/archived-corporations-association-control.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 16:10:53 GMT",
+  "bytes": 87540,
+  "sha256": "eefc570a7131da551efa5ed50227fc5091de7d68a6bbb7a78a953d23ee8aace1",
+  "retrieved_at": "2026-11-12T19:34:36.977Z",
+  "file": "sources/raw/cra-it64r4.html"
+}

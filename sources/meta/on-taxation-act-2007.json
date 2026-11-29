@@ -1,0 +1,32 @@
+{
+  "id": "on-taxation-act-2007",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/07t11",
+  "title": "Taxation Act, 2007, S.O. 2007, c. 11, Sched. A",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "general-tax"
+  ],
+  "currency_note": "Consolidation Period:  From July 1, 2026 to\nthe e-Laws currency date.",
+  "covers": "Taxation Act, 2007 (Ontario personal and corporate income tax): Ontario small business deduction and corporate rates.",
+  "key_passages": [
+    "Ontario small business deduction (corporate income tax part)"
+  ],
+  "must_contain": [
+    "Taxation Act, 2007",
+    "Tax on split income"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/07t11",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 1760535,
+  "sha256": "45e0fd05eb21d2a984c40255e8cf61245c745f1b15db915757472673edb79cb1",
+  "retrieved_at": "2026-11-12T19:35:58.324Z",
+  "file": "sources/raw/on-taxation-act-2007.json"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ca-parl-c15-royal-assent",
+  "url": "https://www.parl.ca/documentviewer/en/45-1/bill/C-15/royal-assent",
+  "title": "Bill C-15 (45-1), Budget 2025 Implementation Act, No. 1, as given Royal Assent",
+  "publisher": "Parliament of Canada",
+  "publisher_group": "Parliament of Canada",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "estate-liquidity",
+    "general-tax",
+    "corporate-surplus"
+  ],
+  "currency_note": "Assented to 26th March, 2026",
+  "covers": "Enacted text of the Budget 2025 Implementation Act, No. 1, which amends the Income Tax Act including subsection 164(6). Shows what is law as of its assent date; later amendments are in the consolidated Act.",
+  "key_passages": [
+    "amendments to subsection 164(6)"
+  ],
+  "must_contain": [
+    "Budget 2025 Implementation Act, No. 1"
+  ],
+  "final_url": "https://www.parl.ca/documentviewer/en/45-1/bill/C-15/royal-assent",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 4340575,
+  "sha256": "b7bb87cbe2b6481173cc483170c302ee50c4c0cbaccd76aa41e650939b486b8a",
+  "retrieved_at": "2026-11-12T19:37:37.477Z",
+  "file": "sources/raw/ca-parl-c15-royal-assent.html"
+}

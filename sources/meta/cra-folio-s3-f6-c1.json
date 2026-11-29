@@ -1,0 +1,29 @@
+{
+  "id": "cra-folio-s3-f6-c1",
+  "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-6-interest/income-tax-folio-s3-f6-c1-interest-deductibility.html",
+  "title": "Income Tax Folio S3-F6-C1, Interest Deductibility",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "buy-sell"
+  ],
+  "currency_note": "Page details 2024-08-08",
+  "covers": "CRA commentary on deductibility of interest under paragraph 20(1)(c), including borrowing to fund insurance, redemptions and loans to shareholders.",
+  "key_passages": [],
+  "must_contain": [
+    "Interest Deductibility"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-6-interest/income-tax-folio-s3-f6-c1-interest-deductibility.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 17:59:53 GMT",
+  "bytes": 128983,
+  "sha256": "c09c7abdce2bded3e1a2725f0011a82d3b9613aae7560103a5d5f152a6f9e29e",
+  "retrieved_at": "2026-11-12T19:35:10.743Z",
+  "file": "sources/raw/cra-folio-s3-f6-c1.html"
+}

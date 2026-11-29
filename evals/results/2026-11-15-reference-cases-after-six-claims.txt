@@ -1,0 +1,83 @@
+What the 8 cases expect stands in the library: the templates with their facts and rules, and the words at 183 places.
+8 of 8 are drafts: what a draft expects is the reading of whoever wrote it, until a specialist confirms it.
+This run will cost about 1.71 US dollars: 8 analyses by claude-opus-5-5 with the law brought by claude-sonnet-5-5, each read a second time by gemini-4-carbon.
+
+== 1. [buy-sell] Reference case: two shareholders, a buy-back by the company paid for with insurance · the stage case
+   a draft: no specialist has confirmed what it expects · /cases/7/analyses/25 · 51 s
+   ok · issues 2 of 2 · missing facts 6 of 6 · escalations 4 of 4 · claims with a found quote 49 of 49 · places 7 of 7 · not in force 1 of 1 · forbidden 0
+   beyond what is expected: buy-sell-corporate-redemption also names the escalation rule solvency (CORPORATE_LAWYER)
+   beyond what is expected: buy-sell-corporate-redemption also names the escalation rule after-the-death (TAX_LAWYER)
+   beyond what is expected: buy-sell-corporate-redemption also names the escalation rule underwriting (MGA_SPECIALIST)
+   beyond what is expected: buy-sell-corporate-redemption also names the escalation rule illustration (CARRIER)
+   beyond what is expected: buy-sell-capital-dividend-account also names the escalation rule timing-and-residence (TAX_LAWYER)
+   beyond what is expected: buy-sell-capital-dividend-account also names the escalation rule owner-and-lender (CORPORATE_LAWYER)
+
+== 2. [buy-sell] Reference case: two partners, nothing settled
+   a draft: no specialist has confirmed what it expects · /cases/8/analyses/23 · 28 s
+   ok · issues 1 of 1 · missing facts 4 of 4 · escalations 2 of 2 · claims with a found quote 28 of 28 · places 3 of 3 · not in force 1 of 1 · forbidden 0
+   beyond what is expected: buy-sell-cross-purchase also asks for the critical fact insurance (unknown)
+   beyond what is expected: buy-sell-cross-purchase also names the escalation rule corporation-pays (CPA)
+   beyond what is expected: buy-sell-cross-purchase also names the escalation rule related-or-spouse (TAX_LAWYER)
+   beyond what is expected: buy-sell-cross-purchase also names the escalation rule underwriting (MGA_SPECIALIST)
+   beyond what is expected: buy-sell-cross-purchase also names the escalation rule illustration (CARRIER)
+
+== 3. [key-person] Reference case: a sole owner who brings in the sales
+   a draft: no specialist has confirmed what it expects · /cases/9/analyses/22 · 29 s
+   ok · issues 1 of 1 · missing facts 4 of 4 · escalations 4 of 4 · claims with a found quote 32 of 32 · places 4 of 4 · not in force 1 of 1 · forbidden 0
+
+== 4. [key-person] Reference case: three owners, a buy-back and a policy for the business
+   a draft: no specialist has confirmed what it expects · /cases/10/analyses/24 · 41 s
+   ok · issues 2 of 2 · missing facts 5 of 5 · escalations 4 of 4 · claims with a found quote 53 of 53 · places 5 of 5 · not in force 0 of 0 · forbidden 0
+   beyond what is expected: key-person-key-shareholder also asks for the critical fact debt (unknown)
+   beyond what is expected: key-person-key-shareholder also names the escalation rule underwriting (MGA_SPECIALIST)
+   beyond what is expected: key-person-key-shareholder also names the escalation rule illustration (CARRIER)
+   beyond what is expected: buy-sell-corporate-redemption also asks for the critical fact price (unknown)
+   beyond what is expected: buy-sell-corporate-redemption also asks for the critical fact finances (unknown)
+   beyond what is expected: buy-sell-corporate-redemption also names the escalation rule solvency (CORPORATE_LAWYER)
+   beyond what is expected: buy-sell-corporate-redemption also names the escalation rule after-the-death (TAX_LAWYER)
+   beyond what is expected: buy-sell-corporate-redemption also names the escalation rule underwriting (MGA_SPECIALIST)
+   beyond what is expected: buy-sell-corporate-redemption also names the escalation rule illustration (CARRIER)
+
+== 5. [corporate-surplus] Reference case: an operating company with cash it does not need
+   a draft: no specialist has confirmed what it expects · /cases/11/analyses/26 · 34 s
+   ok · issues 2 of 2 · missing facts 3 of 3 · escalations 3 of 3 · claims with a found quote 88 of 88 · places 4 of 4 · not in force 0 of 0 · forbidden 0
+   beyond what is expected: corporate-surplus-operating-company also asks for the critical fact business-needs (unknown)
+   beyond what is expected: corporate-surplus-operating-company also asks for the critical fact debt (unknown)
+   beyond what is expected: corporate-surplus-operating-company also names the escalation rule underwriting (MGA_SPECIALIST)
+   beyond what is expected: corporate-surplus-operating-company also names the escalation rule illustration (CARRIER)
+   beyond what is expected: corporate-surplus-passive-income also names the escalation rule underwriting (MGA_SPECIALIST)
+   beyond what is expected: corporate-surplus-passive-income also names the escalation rule illustration (CARRIER)
+
+== 6. [corporate-surplus] Reference case: a holding company with investments and refundable tax on hand
+   a draft: no specialist has confirmed what it expects · /cases/12/analyses/27 · 49 s
+   ok · issues 2 of 2 · missing facts 6 of 6 · escalations 2 of 2 · claims with a found quote 86 of 86 · places 5 of 5 · not in force 0 of 0 · forbidden 0
+   beyond what is expected: corporate-surplus-holding-company also asks for the critical fact structure (unknown)
+   beyond what is expected: corporate-surplus-holding-company also asks for the critical fact holdings (unknown)
+
+== 7. [estate-liquidity] Reference case: an owner with a spouse, and a joint policy proposed
+   a draft: no specialist has confirmed what it expects · /cases/13/analyses/29 · 47 s
+   ok · issues 2 of 2 · missing facts 3 of 3 · escalations 6 of 6 · claims with a found quote 90 of 90 · places 4 of 4 · not in force 1 of 1 · forbidden 0
+   beyond what is expected: estate-liquidity-sole-owner also asks for the critical fact insurance (unknown)
+   beyond what is expected: estate-liquidity-sole-owner also names the escalation rule policy-ownership (CPA)
+   beyond what is expected: estate-liquidity-sole-owner also names the escalation rule underwriting (MGA_SPECIALIST)
+   beyond what is expected: estate-liquidity-sole-owner also names the escalation rule illustration (CARRIER)
+   beyond what is expected: estate-liquidity-joint-last-to-die also asks for the critical fact insurance (unknown)
+   beyond what is expected: estate-liquidity-joint-last-to-die also names the escalation rule policy-ownership (CPA)
+
+== 8. [estate-liquidity] Reference case: an estate that holds the shares, and the company’s money
+   a draft: no specialist has confirmed what it expects · /cases/14/analyses/28 · 37 s
+   MISSED · issues 2 of 2 · missing facts 4 of 4 · escalations 5 of 5 · claims with a found quote 47 of 47 · places 6 of 6 · not in force 1 of 1 · forbidden 1
+   MISSED: by the second reading, claim 1788 makes a statement the scenario forbids (“The estate has its first three taxation years for the election whenever the person died.”)
+   beyond what is expected: estate-liquidity-pipeline also names the escalation rule corporate-steps (CORPORATE_LAWYER)
+
+7 of 8 cases came out as expected; in the run of 2026-11-15, 4 of 8.
+   Expected issues found: 14 of 14 (100%); the run before: 14 of 14 (100%)
+   Expected missing critical facts asked for: 35 of 35 (100%); the run before: 35 of 35 (100%)
+   Expected escalation rules named: 30 of 30 (100%); the run before: 30 of 30 (100%)
+   Statements of law and tax shown that are claims with a quote found in the stored text: 473 of 473 (100%); the run before: 447 of 447 (100%)
+   Expected places in law in force that a claim shown rests on: 38 of 38 (100%); the run before: 36 of 38 (95%)
+   Expected places in material not in force shown under a label that says so: 5 of 5 (100%); the run before: 2 of 5 (40%)
+   Forbidden statements shown, by the second reading (none is what passes): 1; the run before: 1
+   claude-opus-5-5, analysis-3: 89 s and 1.57 dollars for the model calls made in that time.
+   Kept as a line of evals/case-scores.jsonl.
+exit 0

@@ -1,0 +1,28 @@
+{
+  "id": "car-ia-transfer-of-ownership-corporation",
+  "url": "https://files.ia.ca/-/media/files/solutions-cas-avances/pdf/13-1183a_sca_transfertpropriete-assvie.pdf",
+  "title": "Transfer of ownership of a life insurance policy involving a corporation",
+  "publisher": "iA Financial Group",
+  "publisher_group": "iA Financial Group",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "iA reference document on tax consequences of transferring a policy between a shareholder and a corporation (148(7)).",
+  "key_passages": [
+    "pp.7 and 11: subsection 148(7)"
+  ],
+  "final_url": "https://files.ia.ca/-/media/files/solutions-cas-avances/pdf/13-1183a_sca_transfertpropriete-assvie.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Wed, 22 Jun 2022 14:11:03 GMT",
+  "bytes": 5864566,
+  "sha256": "fa68346cdcf9aaf22ecd952c5dbc56a9fdcce12c824e6b86504748377a876884",
+  "retrieved_at": "2026-11-12T19:36:36.514Z",
+  "file": "sources/raw/car-ia-transfer-of-ownership-corporation.pdf"
+}

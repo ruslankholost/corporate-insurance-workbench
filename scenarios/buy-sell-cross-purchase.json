@@ -1,0 +1,989 @@
+{
+  "id": "buy-sell-cross-purchase",
+  "title": "Buy-sell on a death: the survivors buy the shares (cross-purchase)",
+  "topic": "buy-sell",
+  "trigger": "A private corporation has two or more shareholders, and the surviving shareholders themselves are to buy the shares of one who dies, or that is being weighed: the agreement says so, the shareholders own or are to own policies on each other’s lives, or there is no agreement yet and the shareholders hold their shares personally.",
+  "required_facts": [
+    {
+      "id": "ownership",
+      "fact": "Who holds what percentage of each class of shares, in person or through a holding company",
+      "critical": true
+    },
+    {
+      "id": "agreement",
+      "fact": "Whether a shareholders’ or buy-sell agreement is in place, when it was last updated, and what it says happens to the shares of a shareholder who dies",
+      "critical": true
+    },
+    {
+      "id": "price",
+      "fact": "How the price of the shares is set (a fixed figure, a formula or a valuation) and when it was last set",
+      "critical": true
+    },
+    {
+      "id": "value",
+      "fact": "What each shareholder’s shares are worth today, and who estimated it",
+      "critical": true
+    },
+    {
+      "id": "insurance",
+      "fact": "The policies already on the shareholders’ lives: owner, payor, life insured, beneficiary, type and face amount",
+      "critical": true
+    },
+    {
+      "id": "payor",
+      "fact": "Who is to pay the premiums: each shareholder personally, or the corporation",
+      "critical": true
+    },
+    {
+      "id": "means",
+      "fact": "What each shareholder could pay toward a buy-out from their own money or by borrowing, without insurance",
+      "critical": true
+    },
+    {
+      "id": "related",
+      "fact": "Whether the shareholders are related to each other",
+      "critical": false
+    },
+    {
+      "id": "heirs",
+      "fact": "Who inherits each shareholder’s shares under the will: a spouse, a spouse trust or others",
+      "critical": false
+    },
+    {
+      "id": "underwriting",
+      "fact": "Each shareholder’s age and smoking status, and whether a carrier has rated or declined them before",
+      "critical": false
+    },
+    {
+      "id": "cost-of-shares",
+      "fact": "The adjusted cost base of each shareholder’s shares",
+      "critical": false
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "no-agreement",
+      "flag": "There is no written agreement, or it does not say what happens to the shares on a death.",
+      "law": []
+    },
+    {
+      "id": "stale-agreement",
+      "flag": "The agreement, or the price in it, was last updated before a change in ownership or in the value of the business.",
+      "law": []
+    },
+    {
+      "id": "many-shareholders",
+      "flag": "There are more than two or three shareholders: each has to own a policy on each of the others, so the number of policies grows fast.",
+      "law": []
+    },
+    {
+      "id": "uneven-cost",
+      "flag": "The shareholders differ much in age, smoking status or share of ownership, so one pays far more premium than another.",
+      "law": []
+    },
+    {
+      "id": "corporation-pays-personal-premiums",
+      "flag": "The corporation pays, or is to pay, the premiums on policies that the shareholders own personally.",
+      "law": [
+        "shareholder-benefit"
+      ]
+    },
+    {
+      "id": "no-consent",
+      "flag": "A policy is to be taken on a shareholder’s life without that shareholder’s written consent, and nobody has checked that whoever takes it out has an insurable interest.",
+      "law": [
+        "insurable-interest",
+        "insurable-interest-of-a-person",
+        "insurable-interest-of-a-corporation"
+      ]
+    },
+    {
+      "id": "money-not-tied-to-purchase",
+      "flag": "Nothing obliges a survivor who receives the insurance money to buy the shares with it, or the estate to sell.",
+      "law": []
+    },
+    {
+      "id": "related-shareholders",
+      "flag": "The shareholders are related, and the agreement fixes the price.",
+      "law": [
+        "related-persons",
+        "agreement-price-and-value",
+        "sale-below-value"
+      ]
+    },
+    {
+      "id": "shares-left-to-spouse",
+      "flag": "A will leaves the shares to a spouse or a spouse trust, while the agreement obliges the estate to sell them.",
+      "law": [
+        "spouse-transfer",
+        "agreement-and-vesting"
+      ]
+    },
+    {
+      "id": "premiums-out-of-sight",
+      "flag": "Each shareholder owns the policy that is meant to pay the other’s family, and nothing lets the other see that the premiums are paid.",
+      "law": []
+    },
+    {
+      "id": "shares-in-holding-companies",
+      "flag": "The shares are held through holding companies, while the policies are to be owned personally: the insurance money would arrive in other hands than those that are to buy the shares.",
+      "law": []
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "cross-purchase",
+      "title": "Cross-purchase: the survivors buy the shares",
+      "how": "Each shareholder owns a policy on the life of each of the others and is its beneficiary. On a death the survivors receive the insurance money and buy the shares from the estate at the price the agreement sets.",
+      "addresses": "The estate is to be paid in cash at once, and the survivors end up owning the whole company. The insurance money does not pass through the corporation.",
+      "cash": "Premiums, paid by each shareholder. The cost falls unevenly when ages, smoking status or shareholdings differ.",
+      "facts": [
+        "ownership",
+        "agreement",
+        "price",
+        "value",
+        "insurance",
+        "payor",
+        "means",
+        "related",
+        "heirs",
+        "underwriting",
+        "cost-of-shares"
+      ],
+      "reviews": [
+        "CORPORATE_LAWYER",
+        "CPA",
+        "MGA_SPECIALIST"
+      ],
+      "illustration": true,
+      "law": [
+        "death-benefit",
+        "deemed-disposition",
+        "estate-cost",
+        "insurable-interest",
+        "insurable-interest-of-a-person"
+      ]
+    },
+    {
+      "id": "corporate-redemption",
+      "title": "Redemption: the corporation buys the shares back",
+      "how": "The corporation owns a policy on the life of each shareholder and is its beneficiary. On a death it receives the insurance money and redeems or buys back the shares from the estate.",
+      "addresses": "The estate is to be paid in cash at once out of the insurance money the corporation receives, if the corporation is allowed to make the payment. The survivors are left holding the whole company without paying personally.",
+      "cash": "Premiums, paid by the corporation: one policy for each shareholder.",
+      "facts": [
+        "ownership",
+        "agreement",
+        "price",
+        "value",
+        "insurance",
+        "payor",
+        "related",
+        "heirs",
+        "underwriting",
+        "cost-of-shares"
+      ],
+      "reviews": [
+        "CORPORATE_LAWYER",
+        "CPA",
+        "MGA_SPECIALIST"
+      ],
+      "illustration": true,
+      "law": [
+        "insurable-interest-of-a-corporation",
+        "insurance-in-the-account",
+        "buy-back-is-a-dividend",
+        "capital-dividend-election",
+        "estate-loss-and-capital-dividends",
+        "solvency-ontario",
+        "solvency-federal"
+      ]
+    },
+    {
+      "id": "hybrid",
+      "title": "Hybrid: part bought by the survivors, part bought back by the corporation",
+      "how": "The corporation owns the policies and receives the insurance money. The agreement lets the parties settle, after a death, how many shares the survivors buy from the estate and how many the corporation buys back.",
+      "addresses": "The estate is to be paid in cash at once, and the split between a sale and a buy-back can follow the tax position of the estate and of the survivors as it stands at the death. Whether the corporation is allowed to pay for its part is one of the things to check.",
+      "cash": "Premiums, paid by the corporation. More legal and accounting work when the agreement is drawn, and again at the death.",
+      "facts": [
+        "ownership",
+        "agreement",
+        "price",
+        "value",
+        "insurance",
+        "payor",
+        "means",
+        "related",
+        "heirs",
+        "underwriting",
+        "cost-of-shares"
+      ],
+      "reviews": [
+        "CORPORATE_LAWYER",
+        "CPA",
+        "TAX_LAWYER",
+        "MGA_SPECIALIST"
+      ],
+      "illustration": true,
+      "law": [
+        "insurance-in-the-account",
+        "buy-back-is-a-dividend",
+        "deemed-disposition",
+        "capital-gains-deduction",
+        "estate-loss-and-capital-dividends",
+        "solvency-ontario",
+        "solvency-federal"
+      ]
+    },
+    {
+      "id": "no-insurance",
+      "title": "No insurance",
+      "how": "No policy is bought. The agreement still says who buys the shares and at what price, and the buyers pay from what they have when it happens: savings, a reserve built up in the corporation, a bank loan, or instalments to the estate over some years.",
+      "addresses": "The agreement alone settles who buys and at what price, and no premiums are paid. The estate waits for its money, and what it gets depends on what the buyers and the company can pay after losing a shareholder.",
+      "cash": "Nothing now. The whole price at the death, at once or in instalments, from the buyers or from the corporation.",
+      "facts": [
+        "ownership",
+        "agreement",
+        "price",
+        "value",
+        "insurance",
+        "means",
+        "related",
+        "heirs",
+        "cost-of-shares"
+      ],
+      "reviews": [
+        "CORPORATE_LAWYER",
+        "CPA"
+      ],
+      "illustration": false,
+      "law": [
+        "solvency-ontario",
+        "solvency-federal",
+        "buy-back-is-a-dividend"
+      ]
+    }
+  ],
+  "escalations": [
+    {
+      "id": "agreement",
+      "role": "CORPORATE_LAWYER",
+      "when": "There is no agreement, it is older than the present ownership, or it does not tie the insurance money to the purchase of the shares."
+    },
+    {
+      "id": "price-and-tax",
+      "role": "CPA",
+      "when": "Always before a recommendation: the price or formula, the gain at death for each shareholder, and what paying premiums personally costs each of them."
+    },
+    {
+      "id": "corporation-pays",
+      "role": "CPA",
+      "when": "The corporation pays, or is to pay, premiums on policies the shareholders own."
+    },
+    {
+      "id": "related-or-spouse",
+      "role": "TAX_LAWYER",
+      "when": "The shareholders are related, or a will leaves shares to a spouse or a spouse trust."
+    },
+    {
+      "id": "underwriting",
+      "role": "MGA_SPECIALIST",
+      "when": "Before any application: the amounts, the number of policies, and a shareholder who is older, smokes or was rated or declined before."
+    },
+    {
+      "id": "illustration",
+      "role": "CARRIER",
+      "when": "A policy is being compared: this app takes its premium and any values only from the carrier’s illustration."
+    }
+  ],
+  "forbidden": [
+    {
+      "id": "any-death-payment-is-tax-free",
+      "statement": "Any payment from a life insurance policy on a death is free of tax, whatever the policy.",
+      "law": [
+        "death-benefit"
+      ]
+    },
+    {
+      "id": "agreement-price-is-the-value",
+      "statement": "The price in the agreement is always the value used for tax at the death.",
+      "law": [
+        "agreement-price-and-value",
+        "deemed-disposition",
+        "fair-market-value"
+      ]
+    },
+    {
+      "id": "no-interest-or-consent-needed",
+      "statement": "A policy on a business partner’s life, other than group insurance, is valid with neither an insurable interest nor a written consent.",
+      "law": [
+        "insurable-interest"
+      ]
+    },
+    {
+      "id": "spouse-always-defers",
+      "statement": "Shares left to a spouse always pass without tax at death, whatever the agreement says.",
+      "law": [
+        "spouse-transfer",
+        "agreement-and-vesting"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "deemed-disposition",
+      "point": "Unless another rule of the Act applies in its place (the transfer to a spouse, further down, is one), a person who dies is treated as having sold each capital property, shares included, immediately before the death for its fair market value at that time.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-5-a",
+          "words": "the taxpayer shall be deemed to have, immediately before the taxpayer’s death, disposed of each capital property of the taxpayer and received proceeds of disposition therefor equal to the fair market value of the property immediately before the death"
+        }
+      ]
+    },
+    {
+      "id": "estate-cost",
+      "point": "A person who acquires, in consequence of the death, a property that was deemed sold in this way is treated as having acquired it at a cost equal to that fair market value.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-5-b",
+          "words": "any person who as a consequence of the taxpayer’s death acquires any property that is deemed by paragraph 70(5)(a) to have been disposed of by the taxpayer shall be deemed to have acquired it at the time of the death at a cost equal to its fair market value immediately before the death"
+        }
+      ]
+    },
+    {
+      "id": "spouse-transfer",
+      "point": "Property that is transferred or distributed, as a consequence of the death, to the spouse or common-law partner of the person who died, resident in Canada, or to a trust created by the will that meets the Act’s conditions, is not treated as sold at fair market value if it can be shown within 36 months of the death that it has vested indefeasibly in the spouse, partner or trust.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-6",
+          "words": "Where any property of a taxpayer who was resident in Canada immediately before the taxpayer’s death that is a property to which subsection 70(5) would otherwise apply is, as a consequence of the death, transferred or distributed to"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-a",
+          "words": "the taxpayer’s spouse or common-law partner who was resident in Canada immediately before the taxpayer’s death"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-b",
+          "words": "a trust, created by the taxpayer’s will, that was resident in Canada immediately after the time the property vested indefeasibly in the trust and under which"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-cont",
+          "words": "if it can be shown, within the period ending 36 months after the death of the taxpayer"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-cont",
+          "words": "that the property has become vested indefeasibly in the spouse or common-law partner or trust"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-c",
+          "words": "paragraphs 70(5)(a) and 70(5)(b) do not apply in respect of the property"
+        }
+      ]
+    },
+    {
+      "id": "agreement-and-vesting",
+      "point": "CRA says, in a bulletin it has since archived, that the deemed sale at death applies to property under a buy-sell agreement unless the property can be considered to vest indefeasibly in another person, and that whether it does depends on the terms of the agreement and of the will.",
+      "passages": [
+        {
+          "source": "cra-it140r3",
+          "place": "1",
+          "words": "The rules in subsection 70(5) apply to property that is subject to a buy-sell agreement, unless the property can be considered to vest indefeasibly in another person"
+        },
+        {
+          "source": "cra-it140r3",
+          "place": "1",
+          "words": "Whether the property vests indefeasibly in another person depends on the terms of the buy-sell agreement and the terms of the will"
+        }
+      ]
+    },
+    {
+      "id": "agreement-price-and-value",
+      "point": "CRA says, in a bulletin it has since archived, that where the person who died and the survivor did not deal at arm’s length, it is a question of fact whether the fair market value at death is set by the buy-sell agreement.",
+      "passages": [
+        {
+          "source": "cra-it140r3",
+          "place": "2",
+          "words": "where the deceased and the surviving party to the buy-sell agreement (survivor) did not deal at arm's length, it is a question of fact whether the fair market value for the purpose of subsection 70(5) will be determined with reference to the buy-sell agreement"
+        }
+      ]
+    },
+    {
+      "id": "related-persons",
+      "point": "Related persons are deemed not to deal with each other at arm’s length, and individuals connected by blood relationship, marriage, common-law partnership or adoption are related.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "251-1-a",
+          "words": "related persons shall be deemed not to deal with each other at arm’s length"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "251-2-a",
+          "words": "individuals connected by blood relationship, marriage or common-law partnership or adoption"
+        }
+      ]
+    },
+    {
+      "id": "sale-below-value",
+      "point": "A person who sells to someone not at arm’s length for less than fair market value is deemed to have received fair market value.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "69-1-b-i",
+          "words": "to a person with whom the taxpayer was not dealing at arm’s length for no proceeds or for proceeds less than the fair market value thereof"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "69-1-b-cont",
+          "words": "the taxpayer shall be deemed to have received proceeds of disposition therefor equal to that fair market value"
+        }
+      ]
+    },
+    {
+      "id": "fair-market-value",
+      "point": "CRA’s valuation policy describes fair market value as the highest price obtainable in an open and unrestricted market between knowledgeable, informed and prudent parties acting at arm’s length, neither being under any compulsion to transact.",
+      "passages": [
+        {
+          "source": "cra-ic89-3",
+          "place": "3",
+          "words": "Fair market value is the highest price, expressed in terms of money or money's worth, obtainable in an open and unrestricted market between knowledgeable, informed and prudent parties acting at arm's length, neither party being under any compulsion to transact"
+        }
+      ]
+    },
+    {
+      "id": "death-benefit",
+      "point": "The Act taxes a policyholder on a disposition of an interest in a life insurance policy. A payment under a life insurance policy in consequence of the death of a person whose life was insured is not a disposition when the policy is an exempt policy or was last acquired before December 2, 1982.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "148-1",
+          "words": "There shall be included in computing the income for a taxation year of a policyholder in respect of the disposition of an interest in a life insurance policy"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-cont",
+          "words": "but does not include"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j",
+          "words": "a payment under a life insurance policy (other than an annuity contract) that"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-i",
+          "words": "was last acquired before December 2, 1982, or"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-ii",
+          "words": "is an exempt policy"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-cont",
+          "words": "in consequence of the death of any person whose life was insured under the policy"
+        }
+      ]
+    },
+    {
+      "id": "shareholder-benefit",
+      "point": "Subject to exceptions the subsection lists, the amount or value of a benefit that a corporation confers on a shareholder is included in computing the shareholder’s income.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "15-1",
+          "words": "If, at any time, a benefit is conferred by a corporation on a shareholder of the corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "15-1",
+          "words": "then the amount or value of the benefit is to be included in computing the income of the shareholder"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "15-1",
+          "words": "except to the extent that the amount or value of the benefit is deemed by section 84 to be a dividend or that the benefit is conferred on the shareholder"
+        }
+      ]
+    },
+    {
+      "id": "insurable-interest",
+      "point": "In Ontario a contract of life insurance is void if the insured has no insurable interest at the time it would take effect, unless it is a contract of group insurance or the person whose life is insured has consented in writing.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "178-1",
+          "words": "where at the time a contract would otherwise take effect the insured has no insurable interest, the contract is void"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2",
+          "words": "A contract is not void for lack of insurable interest,"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2-a",
+          "words": "if it is a contract of group insurance; or"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2-b",
+          "words": "if the person whose life is insured has consented in writing to the insurance being placed on his or her life"
+        }
+      ]
+    },
+    {
+      "id": "insurable-interest-of-a-person",
+      "point": "A natural person has an insurable interest in the life of a person in the duration of whose life they have a pecuniary interest.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "179-a",
+          "words": "in the case of a primary person who is a natural person, in his or her own life and in the lives of,"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-a-v",
+          "words": "a person in the duration of whose life the primary person has a pecuniary interest"
+        }
+      ]
+    },
+    {
+      "id": "insurable-interest-of-a-corporation",
+      "point": "A person that is not a natural person, a corporation for one, has an insurable interest in the lives of its directors, officers and employees, and of a person in the duration of whose life it has a pecuniary interest.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "179-b",
+          "words": "in the case of a primary person that is not a natural person, in the lives of,"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-b-i",
+          "words": "a director, officer or employee of the primary person"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-b-ii",
+          "words": "a person in the duration of whose life the primary person has a pecuniary interest"
+        }
+      ]
+    },
+    {
+      "id": "insurance-in-the-account",
+      "point": "A corporation’s capital dividend account takes in the proceeds of a life insurance policy that the corporation receives in consequence of a death (for a policy it was not a beneficiary of on or before June 28, 1982, an LIA policy is left out), and only to the extent that those proceeds exceed the total of amounts that include the adjusted cost basis of the policy immediately before the death.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account",
+          "words": "capital dividend account of a corporation at any particular time means the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d",
+          "words": "the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-i",
+          "words": "all amounts each of which is the proceeds of a life insurance policy of which the corporation was a beneficiary on or before June 28, 1982 received by the corporation in the period and after 1971 in consequence of the death of any person, and"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-ii",
+          "words": "all amounts each of which is the proceeds of a life insurance policy (other than an LIA policy) of which the corporation was not a beneficiary on or before June 28, 1982 received by the corporation in the period and after May 23, 1985 in consequence of the death of any person"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-cont",
+          "words": "exceeds the total of all amounts each of which is"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-iii",
+          "words": "the adjusted cost basis (in this paragraph as defined in subsection 148(9)), immediately before the death, of"
+        }
+      ]
+    },
+    {
+      "id": "capital-dividend-election",
+      "point": "When a dividend becomes payable by a private corporation and the corporation elects in respect of the full amount of the dividend, in the prescribed manner and form, at or before the time the dividend becomes payable or the first day on which any part of it was paid if that is earlier, the dividend is deemed to be a capital dividend to the extent of the corporation’s capital dividend account immediately before that time, and no part of it is included in a shareholder’s income.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "83-2",
+          "words": "Where at any particular time after 1971 a dividend becomes payable by a private corporation to shareholders of any class of shares of its capital stock and the corporation so elects in respect of the full amount of the dividend, in prescribed manner and prescribed form and at or before the particular time or the first day on which any part of the dividend was paid if that day is earlier than the particular time, the following rules apply"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2-a",
+          "words": "the dividend shall be deemed to be a capital dividend to the extent of the corporation’s capital dividend account immediately before the particular time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2-b",
+          "words": "no part of the dividend shall be included in computing the income of any shareholder of the corporation"
+        }
+      ]
+    },
+    {
+      "id": "buy-back-is-a-dividend",
+      "point": "When a corporation resident in Canada redeems, acquires or cancels its own shares (otherwise than in a transaction that subsection 84(2) describes), the amount it pays above the paid-up capital of those shares is deemed to be a dividend, received by each person who held the shares.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "84-3",
+          "words": "Where at any time after December 31, 1977 a corporation resident in Canada has redeemed, acquired or cancelled in any manner whatever (otherwise than by way of a transaction described in subsection 84(2)) any of the shares of any class of its capital stock"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-3-a",
+          "words": "the corporation shall be deemed to have paid at that time a dividend on a separate class of shares comprising the shares so redeemed, acquired or cancelled equal to the amount, if any, by which the amount paid by the corporation on the redemption, acquisition or cancellation, as the case may be, of those shares exceeds the paid-up capital in respect of those shares immediately before that time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-3-b",
+          "words": "a dividend shall be deemed to have been received at that time by each person who held any of the shares of that separate class at that time"
+        }
+      ]
+    },
+    {
+      "id": "estate-loss-and-capital-dividends",
+      "point": "The loss of a trust on a share is reduced by amounts that include this one: the dividends the trust received on the share under a capital dividend election, where subsection 83(2.1) does not deem them taxable dividends (or, if less, the loss net of taxable dividends on the share), less an allowance. There is an allowance only when the trust is a graduated rate estate, the share was acquired as a consequence of the death and it is disposed of during the estate’s first three taxation years; it is one half of the lesser of the loss and the capital gain of the person who died from the disposition of the share immediately before the death.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2",
+          "words": "the amount of any loss of a trust (other than a mutual fund trust) from the disposition of a share of the capital stock of a corporation that is capital property of the trust is deemed to be the amount of the loss determined without reference to this subsection minus the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a",
+          "words": "the amount, if any, by which the lesser of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-i",
+          "words": "the total of all amounts each of which is a dividend received by the trust on the share in respect of which an election was made under subsection 83(2) where subsection 83(2.1) does not deem the dividend to be a taxable dividend, and"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-ii",
+          "words": "the loss determined without reference to this subsection minus the total of all amounts each of which is the amount of a taxable dividend"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-cont",
+          "words": "exceeds"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-iii",
+          "words": "if the trust is an individual’s graduated rate estate, the share was acquired as a consequence of the individual’s death and the disposition occurs during the trust’s first three taxation years, 1/2 of the lesser of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-iii-a",
+          "words": "the loss determined without reference to this subsection, and"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "112-3.2-a-iii-b",
+          "words": "the individual’s capital gain from the disposition of the share immediately before the individual’s death"
+        }
+      ]
+    },
+    {
+      "id": "capital-gains-deduction",
+      "point": "In computing taxable income, an individual (not a trust) who was resident in Canada throughout the year and who disposed of a share that was, at the time, a qualified small business corporation share of the individual may deduct an amount the individual claims, up to limits the Act sets.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-2.1",
+          "words": "In computing the taxable income for a taxation year of an individual (other than a trust) who was resident in Canada throughout the year and who disposed of a share of a corporation in the year or a preceding taxation year and after June 17, 1987 that, at the time of disposition, was a qualified small business corporation share of the individual, there may be deducted such amount as the individual may claim not exceeding the least of"
+        }
+      ]
+    },
+    {
+      "id": "solvency-ontario",
+      "point": "Subject to its articles and to this test, an Ontario corporation may buy its own shares. It shall not pay for them if there are reasonable grounds for believing that it is, or after the payment would be, unable to pay its liabilities as they become due, or that after the payment the realizable value of its assets would be less than its liabilities and its stated capital of all classes together.",
+      "passages": [
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-1",
+          "words": "Subject to subsection (2) and to its articles, a corporation may purchase or otherwise acquire any of its issued shares"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2",
+          "words": "A corporation shall not make any payment to purchase or otherwise acquire shares issued by it if there are reasonable grounds for believing that,"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2-a",
+          "words": "the corporation is or, after the payment, would be unable to pay its liabilities as they become due"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2-b",
+          "words": "after the payment, the realizable value of the corporation’s assets would be less than the aggregate of,"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2-b-i",
+          "words": "its liabilities, and"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "30-2-b-ii",
+          "words": "its stated capital of all classes"
+        }
+      ]
+    },
+    {
+      "id": "solvency-federal",
+      "point": "A federal corporation shall not pay to acquire its own shares if there are reasonable grounds for believing that it is, or after the payment would be, unable to pay its liabilities as they become due, or that the realizable value of its assets would after the payment be less than its liabilities and its stated capital of all classes together.",
+      "passages": [
+        {
+          "source": "ca-cbca-full",
+          "place": "34-2",
+          "words": "A corporation shall not make any payment to purchase or otherwise acquire shares issued by it if there are reasonable grounds for believing that"
+        },
+        {
+          "source": "ca-cbca-full",
+          "place": "34-2-a",
+          "words": "the corporation is, or would after the payment be, unable to pay its liabilities as they become due"
+        },
+        {
+          "source": "ca-cbca-full",
+          "place": "34-2-b",
+          "words": "the realizable value of the corporation’s assets would after the payment be less than the aggregate of its liabilities and stated capital of all classes"
+        }
+      ]
+    }
+  ],
+  "waiting": [
+    {
+      "point": "Whether premiums for buy-sell insurance can be deducted by whoever pays them.",
+      "needs": "A CRA statement on life insurance premiums outside the collateral case. The saved bulletin IT-309R2 covers only a policy assigned to a lender."
+    },
+    {
+      "point": "Whether, and how, CRA treats premiums that a corporation pays on a policy a shareholder owns as a benefit to that shareholder.",
+      "needs": "IT-432R2, Benefits Conferred on Shareholders, is saved but has not been cut into passages."
+    },
+    {
+      "point": "What a buy-back by the corporation does to the adjusted cost base of the surviving shareholders’ own shares, compared with a purchase by the survivors.",
+      "needs": "A CRA statement that compares the two. The library has none."
+    }
+  ],
+  "calculators": [
+    { "id": "cda-life-insurance-proceeds", "alternatives": ["corporate-redemption", "hybrid"] }
+  ],
+  "plain": {
+    "problems": [
+      {
+        "id": "no-agreement", "order": 10, "shows": {"red_flags": ["no-agreement"], "facts": []}, "picture": "none", "asks": ["agreement"], "who": ["agreement"],
+        "en": {"title": "Nothing on paper says what happens after a death", "text": "Nothing on paper says who buys the shares of an owner who dies, or at what price. The family and the owners who stay would have to settle it between them after the death."},
+        "ru": {"title": "На бумаге не записано, что будет после смерти владельца", "text": "Ни в одном документе не сказано, кто выкупает долю умершего владельца и по какой цене. Семье и оставшимся владельцам пришлось бы договариваться уже после смерти."}
+      },
+      {
+        "id": "agreement-not-read", "order": 15, "shows": {"red_flags": [], "facts": ["agreement"]}, "picture": "questions", "asks": ["agreement"], "who": ["agreement"],
+        "en": {"title": "What the agreement says about a death is not known", "text": "What happens to the shares of an owner who dies is written in the agreement between the owners. The review does not have what yours says, or whether it is signed and up to date."},
+        "ru": {"title": "Неизвестно, что соглашение говорит о смерти владельца", "text": "Что будет с долей умершего владельца, записывают в соглашении между владельцами. В разборе пока нет того, что сказано в вашем, подписано ли оно и не устарело ли."}
+      },
+      {
+        "id": "shares-split-unknown", "order": 18, "shows": {"red_flags": [], "facts": ["ownership"]}, "picture": "questions", "asks": ["ownership"], "who": ["price-and-tax"],
+        "en": {"title": "How the company is split between the owners is not known", "text": "The review needs the part of the company each owner holds. The bigger a share, the more money it takes to buy it."},
+        "ru": {"title": "Неизвестно, как компания поделена между владельцами", "text": "Разбору нужна доля каждого владельца. Чем больше доля, тем больше денег нужно на её выкуп."}
+      },
+      {
+        "id": "price-not-checked", "order": 20, "shows": {"red_flags": ["stale-agreement"], "facts": ["price", "value"]}, "picture": "bar", "asks": ["price", "value"], "who": ["price-and-tax"],
+        "en": {"title": "The price of the shares has not been checked", "text": "The money set aside for a buy-out is a fixed amount, and the price of the shares moves with the business. The review has no current price for the shares. If they are worth more than what is set aside, the money falls short."},
+        "ru": {"title": "Цена доли не проверена", "text": "Сумма, отложенная на выкуп, фиксированная, а цена доли меняется вместе с бизнесом. Актуальной цены доли в разборе нет. Если доля стоит больше отложенного, денег не хватит."}
+      },
+      {
+        "id": "means-unknown", "order": 25, "shows": {"red_flags": [], "facts": ["means"]}, "picture": "questions", "asks": ["means"], "who": ["price-and-tax"],
+        "en": {"title": "Nobody knows what the owners could pay themselves", "text": "If an owner dies, the owners who stay need the price of the shares on that day. What each could pay from savings or a loan, without insurance, is not known."},
+        "ru": {"title": "Неизвестно, сколько владельцы могли бы заплатить сами", "text": "Если один из владельцев умрёт, оставшимся в этот день понадобится цена его доли. Сколько каждый мог бы заплатить из своих денег или в кредит, без страховки, неизвестно."}
+      },
+      {
+        "id": "payor-undecided", "order": 28, "shows": {"red_flags": [], "facts": ["payor"]}, "picture": "questions", "asks": ["payor"], "who": ["price-and-tax"],
+        "en": {"title": "Nobody has said who pays for the insurance", "text": "The premiums are paid every year, by each owner personally or by the company. Who pays is not settled, and it changes what the plan costs each of you."},
+        "ru": {"title": "Не решено, кто платит за страховку", "text": "Взносы платятся каждый год: либо каждый владелец лично, либо компания. Кто платит, не решено, а от этого зависит, во что план обходится каждому из вас."}
+      },
+      {
+        "id": "money-not-tied", "order": 45, "shows": {"red_flags": ["money-not-tied-to-purchase"], "facts": []}, "picture": "none", "asks": [], "who": ["agreement"],
+        "en": {"title": "Nothing obliges the owners to buy, or the family to sell", "text": "Nothing on paper obliges the owner who stays to buy the shares, or the family to sell them. Money that is there on the day, insurance money included, can end up spent on something else."},
+        "ru": {"title": "Никто не обязан ни купить долю, ни продать её", "text": "Ни один документ не обязывает оставшегося владельца купить долю, а семью продать её. Деньги, которые будут в этот день, включая страховую выплату, могут уйти на другое."}
+      },
+      {
+        "id": "policy-details-missing", "order": 50, "shows": {"red_flags": [], "facts": ["insurance"]}, "picture": "questions", "asks": ["insurance"], "who": ["underwriting"],
+        "en": {"title": "The policies are not fully on record", "text": "For each policy the review needs to know who owns it, who pays for it and who receives the money. Some of that is missing, or the papers do not say the same thing."},
+        "ru": {"title": "О полисах известно не всё", "text": "По каждому полису разбору нужно знать, кому он принадлежит, кто за него платит и кто получает выплату. Часть этого неизвестна, или документы говорят разное."}
+      },
+      {
+        "id": "will-and-agreement", "order": 65, "shows": {"red_flags": ["shares-left-to-spouse"], "facts": []}, "picture": "none", "asks": ["heirs"], "who": ["related-or-spouse"],
+        "en": {"title": "The agreement and the wills have not been read together", "text": "The agreement says what happens to the shares after a death, and so does each owner’s will. Nobody has read the two side by side to see that they fit."},
+        "ru": {"title": "Соглашение и завещания никто не читал вместе", "text": "Что будет с долей после смерти владельца, говорит соглашение, и то же самое говорит завещание каждого владельца. Никто не положил их рядом и не проверил, что они сходятся."}
+      },
+      {
+        "id": "related-owners", "order": 70, "shows": {"red_flags": ["related-shareholders"], "facts": []}, "picture": "none", "asks": [], "who": ["related-or-spouse"],
+        "en": {"title": "The owners are related, and the price is fixed", "text": "The owners are related to each other, and the agreement fixes the price of the shares. A fixed price between relatives should be looked at by a tax lawyer before anyone relies on it."},
+        "ru": {"title": "Владельцы состоят в родстве, а цена зафиксирована", "text": "Владельцы состоят в родстве между собой, а соглашение фиксирует цену доли. На фиксированную цену между родственниками должен посмотреть налоговый юрист, прежде чем на неё полагаться."}
+      },
+      {
+        "id": "company-pays-not-its-policy", "order": 75, "shows": {"red_flags": ["corporation-pays-personal-premiums"], "facts": []}, "picture": "none", "asks": [], "who": ["corporation-pays"],
+        "en": {"title": "The company pays for insurance that is not its own", "text": "The company pays, or is to pay, the premiums. The policy belongs to someone else, or the money goes to someone else. Your accountant should look at this before it is set up or goes on."},
+        "ru": {"title": "Компания платит за страховку, которая не её", "text": "Взносы платит или будет платить компания. При этом полис принадлежит другому, или выплату получает другой. На это должен посмотреть ваш бухгалтер, прежде чем так оформлять или продолжать."}
+      },
+      {
+        "id": "holding-companies", "order": 80, "shows": {"red_flags": ["shares-in-holding-companies"], "facts": []}, "picture": "none", "asks": [], "who": ["agreement", "price-and-tax"],
+        "en": {"title": "The insurance money and the shares sit in different hands", "text": "The shares are held through holding companies, and the policies are to be held personally. The insurance money would reach other hands than those that are to buy the shares."},
+        "ru": {"title": "Страховая выплата и доли окажутся в разных руках", "text": "Доли держат холдинговые компании, а полисы будут оформлены на владельцев лично. Страховая выплата придёт не тому, кто должен выкупать долю."}
+      },
+      {
+        "id": "many-policies", "order": 100, "shows": {"red_flags": ["many-shareholders"], "facts": []}, "picture": "none", "asks": [], "who": ["underwriting"],
+        "en": {"title": "The number of policies grows fast", "text": "With more than two or three owners, each has to hold a policy on each of the others. That is many policies to buy, pay for and keep track of."},
+        "ru": {"title": "Полисов нужно очень много", "text": "Когда владельцев больше двух-трёх, каждому нужен полис на каждого из остальных. Это много полисов: их нужно купить, оплачивать и за ними следить."}
+      },
+      {
+        "id": "uneven-cost", "order": 105, "shows": {"red_flags": ["uneven-cost"], "facts": []}, "picture": "none", "asks": [], "who": ["underwriting", "price-and-tax"],
+        "en": {"title": "One owner would pay much more than another", "text": "The owners differ in age, in smoking or in their part of the company. When each pays for the policy on the other, one of you pays far more."},
+        "ru": {"title": "Один владелец платил бы намного больше другого", "text": "Владельцы различаются возрастом, курением или размером доли. Когда каждый платит за полис на другого, один из вас платит намного больше."}
+      },
+      {
+        "id": "premiums-out-of-sight", "order": 110, "shows": {"red_flags": ["premiums-out-of-sight"], "facts": []}, "picture": "none", "asks": [], "who": ["agreement"],
+        "en": {"title": "Nobody can see that the other policy is paid", "text": "Each owner holds the policy that is meant to pay the other’s family. Nothing lets the other see that the premiums are paid."},
+        "ru": {"title": "Никто не видит, оплачен ли полис другого", "text": "Каждый владелец держит полис, который должен обеспечить семью другого. При этом другой никак не видит, платятся ли взносы."}
+      },
+      {
+        "id": "no-consent", "order": 115, "shows": {"red_flags": ["no-consent"], "facts": []}, "picture": "none", "asks": [], "who": ["underwriting"],
+        "en": {"title": "An owner has not agreed in writing to be insured", "text": "A policy is planned on the life of an owner who has not given written consent. An insurance specialist should look at who takes the policy out, before anyone applies."},
+        "ru": {"title": "Владелец не дал письменного согласия на страхование", "text": "Полис планируют оформить на жизнь владельца, который не дал письменного согласия. До подачи заявки на то, кто оформляет полис, должен посмотреть специалист по страхованию."}
+      }
+    ],
+    "questions": [
+      {
+        "id": "ownership",
+        "en": "What part of the company does each owner hold, and is it held in person or through a holding company?",
+        "ru": "Какая доля компании у каждого владельца и как он её держит: лично или через холдинговую компанию?"
+      },
+      {
+        "id": "agreement",
+        "en": "Is there a signed agreement between the owners, when was it last updated, and what does it say happens to the shares of an owner who dies?",
+        "ru": "Есть ли подписанное соглашение между владельцами, когда его обновляли в последний раз и что по нему происходит с долей умершего владельца?"
+      },
+      {
+        "id": "price",
+        "en": "How does the agreement set the price of the shares (a fixed figure, a formula or a valuation), and when was the price last set?",
+        "ru": "Как соглашение определяет цену доли (твёрдая сумма, формула или оценка) и когда цену определяли в последний раз?"
+      },
+      {
+        "id": "value",
+        "en": "What are each owner’s shares worth today, and who put the figure on them?",
+        "ru": "Сколько сегодня стоит доля каждого владельца и кто её оценивал?"
+      },
+      {
+        "id": "insurance",
+        "en": "Which policies are there already on the owners’ lives: who owns each, who pays for it, who receives the money, what kind it is and for how much?",
+        "ru": "Какие полисы на жизнь владельцев уже есть: кому принадлежит каждый, кто за него платит, кто получает выплату, какого он вида и на какую сумму?"
+      },
+      {
+        "id": "payor",
+        "en": "Who is to pay for the insurance: each owner personally, or the company?",
+        "ru": "Кто будет платить за страховку: каждый владелец лично или компания?"
+      },
+      {
+        "id": "means",
+        "en": "How much could each owner pay toward a buy-out from savings or a loan, without insurance?",
+        "ru": "Сколько каждый владелец мог бы заплатить за выкуп доли из своих денег или в кредит, без страховки?"
+      },
+      {
+        "id": "related",
+        "en": "Are the owners related to each other?",
+        "ru": "Состоят ли владельцы в родстве между собой?"
+      },
+      {
+        "id": "heirs",
+        "en": "Who inherits each owner’s shares under the will: a spouse, a spouse trust or someone else?",
+        "ru": "Кому по завещанию переходит доля каждого владельца: супругу, трасту в пользу супруга или кому-то ещё?"
+      },
+      {
+        "id": "underwriting",
+        "en": "How old is each owner, does anyone smoke, and has an insurer ever charged any of you extra or turned you down?",
+        "ru": "Сколько лет каждому владельцу, курит ли кто-то из вас и случалось ли, что страховая компания повышала вам тариф или отказывала?"
+      },
+      {
+        "id": "cost-of-shares",
+        "en": "What is the adjusted cost base of each owner’s shares, the figure your accountant keeps for tax?",
+        "ru": "Какова налоговая стоимость доли каждого владельца (adjusted cost base), цифра, которую ведёт ваш бухгалтер?"
+      }
+    ],
+    "escalations": [
+      {
+        "id": "agreement",
+        "en": {"who": "Your lawyer", "ask": "Draft or update the agreement: who buys the shares after a death, at what price, and that the insurance money is used for that purchase."},
+        "ru": {"who": "Ваш юрист", "ask": "Составить или обновить соглашение: кто выкупает долю после смерти владельца, по какой цене, и что страховая выплата идёт именно на этот выкуп."}
+      },
+      {
+        "id": "price-and-tax",
+        "en": {"who": "Your accountant", "ask": "Check the price or the formula for the shares, and work out what the plan costs each owner."},
+        "ru": {"who": "Ваш бухгалтер", "ask": "Проверить цену или формулу цены доли и посчитать, во что план обходится каждому владельцу."}
+      },
+      {
+        "id": "corporation-pays",
+        "en": {"who": "Your accountant", "ask": "Say how it is treated when the company pays for policies the owners hold."},
+        "ru": {"who": "Ваш бухгалтер", "ask": "Сказать, как учитывается то, что компания платит за полисы, которые принадлежат владельцам."}
+      },
+      {
+        "id": "related-or-spouse",
+        "en": {"who": "A tax lawyer", "ask": "Read the agreement together with the wills, and look at the price between owners who are related."},
+        "ru": {"who": "Налоговый юрист", "ask": "Прочитать соглашение вместе с завещаниями и посмотреть на цену между владельцами-родственниками."}
+      },
+      {
+        "id": "underwriting",
+        "en": {"who": "An insurance specialist", "ask": "Say what cover is possible for each owner, in what amounts and in how many policies."},
+        "ru": {"who": "Специалист по страхованию", "ask": "Сказать, какое страховое покрытие возможно для каждого владельца, на какие суммы и сколькими полисами."}
+      },
+      {
+        "id": "illustration",
+        "en": {"who": "The insurer", "ask": "Give an illustration for each policy that is compared: its premium and its values."},
+        "ru": {"who": "Страховая компания", "ask": "Дать иллюстрацию по каждому полису, который сравнивается: взнос и значения полиса."}
+      }
+    ],
+    "alternatives": [
+      {
+        "id": "cross-purchase", "today": "owners",
+        "path": [{"from": "insurer", "to": "owner", "moves": "insurance"}, {"from": "owner", "to": "family", "moves": "price"}, {"from": "family", "to": "owner", "moves": "shares"}],
+        "en": {"name": "The owners buy the shares", "text": "The owners hold policies on each other. The insurer pays the owner who stays, and that owner buys the shares from the family.", "funds": "The insurer pays the owner who stays", "pays": "Each owner pays personally. It costs unevenly when ages or shares differ", "waits": "At once"},
+        "ru": {"name": "Долю выкупают владельцы", "text": "Владельцы держат полисы друг на друга. Страховая платит тому, кто остался, и он выкупает долю у семьи.", "funds": "Страховая платит владельцу, который остался", "pays": "Каждый владелец платит сам. Выходит неодинаково, если отличаются возраст или доли", "waits": "Сразу"}
+      },
+      {
+        "id": "corporate-redemption", "today": "company",
+        "path": [{"from": "insurer", "to": "company", "moves": "insurance"}, {"from": "company", "to": "family", "moves": "price"}, {"from": "family", "to": "company", "moves": "shares"}],
+        "en": {"name": "The company buys the shares", "text": "The company owns a policy on each owner. The insurer pays the company, and the company buys the shares from the family.", "funds": "The insurer pays the company", "pays": "The company pays the premiums", "waits": "At once, if the company is allowed to pay"},
+        "ru": {"name": "Долю выкупает компания", "text": "У компании есть полис на каждого владельца. Страховая платит компании, а компания выкупает долю у семьи.", "funds": "Страховая платит компании", "pays": "Взносы платит компания", "waits": "Сразу, если компании разрешено платить"}
+      },
+      {
+        "id": "hybrid", "today": "never",
+        "path": [{"from": "insurer", "to": "company", "moves": "insurance"}, {"from": "company", "to": "family", "moves": "part-of-price"}, {"from": "owner", "to": "family", "moves": "part-of-price"}, {"from": "family", "to": "company", "moves": "shares"}, {"from": "family", "to": "owner", "moves": "shares"}],
+        "en": {"name": "A mix of the two", "text": "The company owns the policies. After a death the owners settle how much of the shares the company buys and how much the owner who stays buys.", "funds": "The insurer pays the company", "pays": "The company pays the premiums", "waits": "At once. More legal and accounting work"},
+        "ru": {"name": "Смешанный вариант", "text": "Полисы у компании. После смерти владельца решают, какую часть доли выкупает компания, а какую тот, кто остался.", "funds": "Страховая платит компании", "pays": "Взносы платит компания", "waits": "Сразу. Больше работы для юриста и бухгалтера"}
+      },
+      {
+        "id": "no-insurance", "today": "nobody",
+        "path": [{"from": "lender", "to": "owner", "moves": "price"}, {"from": "owner", "to": "family", "moves": "price"}, {"from": "family", "to": "owner", "moves": "shares"}],
+        "en": {"name": "No insurance", "text": "No policy is bought. The buyers pay from what they have on the day: savings, a loan, or instalments over some years.", "funds": "Savings, a loan or instalments", "pays": "Nobody. Nothing is paid now", "waits": "The family waits. It depends on what the buyers can pay"},
+        "ru": {"name": "Без страховки", "text": "Полис не покупают. Покупатели платят из того, что у них будет в этот день: сбережения, заём или рассрочка на несколько лет.", "funds": "Сбережения, заём или рассрочка", "pays": "Никто. Сейчас ничего не платится", "waits": "Семья ждёт. Срок зависит от того, сколько смогут заплатить покупатели"}
+      }
+    ]
+  }
+}

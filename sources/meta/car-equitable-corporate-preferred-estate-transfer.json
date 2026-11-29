@@ -1,0 +1,25 @@
+{
+  "id": "car-equitable-corporate-preferred-estate-transfer",
+  "url": "https://cdn.equitable.ca/forms/unsecured/insurance/1562.pdf",
+  "title": "Corporate Preferred Estate Transfer",
+  "publisher": "The Equitable Life Insurance Company of Canada",
+  "publisher_group": "Equitable",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "estate-liquidity"
+  ],
+  "currency_note": "",
+  "covers": "Equitable's two-page concept sheet for its corporate preferred estate transfer strategy (corporate estate transfer concept).",
+  "final_url": "https://cdn.equitable.ca/forms/unsecured/insurance/1562.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Fri, 11 Sep 2020 18:08:07 GMT",
+  "bytes": 881581,
+  "sha256": "daa12b98d6014b246c5a19d1e6fdbd61ba2d66683558443528aad0d0e5d37e63",
+  "retrieved_at": "2026-11-12T19:36:33.630Z",
+  "file": "sources/raw/car-equitable-corporate-preferred-estate-transfer.pdf"
+}

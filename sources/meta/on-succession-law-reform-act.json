@@ -1,0 +1,31 @@
+{
+  "id": "on-succession-law-reform-act",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/90s26",
+  "title": "Succession Law Reform Act, R.S.O. 1990, c. S.26",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "estate-liquidity"
+  ],
+  "currency_note": "Consolidation Period:  From December 11, 2025 to the e-Laws currency date.",
+  "covers": "Succession Law Reform Act: wills, beneficiary designations of plans, dependants' support claims against an estate.",
+  "key_passages": [
+    "Part V support for dependants"
+  ],
+  "must_contain": [
+    "Succession Law Reform Act",
+    "Disposition of property"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/90s26",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 177028,
+  "sha256": "70e2344cd2e1e28ad26ebb57537842b52bb463886ab9022a93fd30161bb72174",
+  "retrieved_at": "2026-11-12T19:36:01.362Z",
+  "file": "sources/raw/on-succession-law-reform-act.json"
+}

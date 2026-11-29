@@ -1,0 +1,114 @@
+Cases about money left in the company entered by the interview, read by the real reading model (2026-11-16).
+A one-off look while ticket #52 was built, before the plain layer was written: eleven readings on a throwaway
+database in memory holding the templates of the repo and the sources they quote. Production was not touched
+and no case was kept. One analysis each, as the second step of a case makes it. Three of the readings are of
+thin cases of the two other topics: the same day a case of business partners had come back from production
+with an empty review (evals/results/2026-11-16-partners-nothing-settled.txt), so every topic was read once
+more with a client who is sure of nothing.
+
+First four cases about money, with the sentences as first written:
+
+== an owner alone, money in the operating company, invested
+   answers: owners 1, where OPERATING, surplus 900000, needs SPARE, debt NONE, invested INVESTED, rate YES, horizon LATER, purpose RETIREMENT
+  corporate-surplus-operating-company
+    known: business-needs, horizon, purpose, ownership; not known: surplus, debt, and every fact nobody asked for
+    flags: earns-investment-income
+    sent to: tax (CPA)
+  corporate-surplus-passive-income
+    known: ownership, horizon, purpose; not known: investment-income, associated, year-end, business-income
+    flags: none
+    sent to: investment-income-figure (CPA), tax (CPA)
+  spent 0.17
+
+== two owners, money in a holding company, in the bank
+   answers: owners 2, split EQUAL, where HOLDING, surplus 500000, invested CASH, horizon NOT_SURE, purpose FAMILY
+  corporate-surplus-holding-company
+    known: purpose; not known: structure, ownership, holdings, horizon, investment-income, associated
+    flags: none
+    sent to: tax (CPA), between-corporations (CPA), sale (CPA)
+  spent 0.15
+
+== an owner who is sure of nothing
+   answers: every question NOT_SURE
+   NO ISSUES
+  spent 0.09
+
+== money the business may need, wanted back soon, with a debt
+   answers: owners 1, where OPERATING, surplus 250000, needs NEEDED, debt OWED, invested CASH, horizon SOON, purpose CUSHION
+  corporate-surplus-operating-company
+    known: purpose, ownership; not known: surplus, business-needs, horizon, debt
+    flags: business-needs-the-cash, short-horizon
+    sent to: tax (CPA), lender (CORPORATE_LAWYER)
+  spent 0.15
+
+Spent 0.55 US dollars.
+
+What it showed, and what was changed for it:
+- A client who is sure of nothing left a case of open questions only, and the reading model takes an open
+  question for nothing: no template was raised. An answer of "not sure" to where the money sits now writes a
+  second sentence beside the open question, as a thing known: that a corporation of the client holds money
+  the client believes the business does not need, and which corporation the case takes it to be.
+- "The corporation owes nothing to a bank or another lender" did not give the fact about the debt, which
+  also asks for rates and for what the loan agreements require. The sentence now says all of it.
+- The amount the client names does not give the fact it belongs to, which also asks for how many years the
+  money has been there. The card of that fact is worded so that it reads true beside an amount.
+
+Then the thin cases of all three topics, with the second sentences in place:
+
+== money: an owner who is sure of nothing
+  corporate-surplus-operating-company | every fact not known | flags: none | sent to: tax (CPA), lender (CORPORATE_LAWYER)
+  spent 0.13
+== money: an owner alone, operating company, invested, no debt (the first case again)
+  corporate-surplus-operating-company | flags: earns-investment-income | debt still not known
+  corporate-surplus-passive-income | flags: none
+  spent 0.15
+== key person: nobody is sure of anything, the number of owners included
+   answers: owners NOT_SURE, dependence NOT_SURE, debt NOT_SURE, insurance NOT_SURE, after NOT_SURE
+   NO ISSUES
+  spent 0.08
+== key person: two owners who are sure of nothing
+   answers: owners 2, split NOT_SURE, who NOT_SURE, dependence NOT_SURE, debt NOT_SURE, insurance NOT_SURE, agreement NOT_SURE
+  key-person-key-shareholder | every fact not known | flags: none | five escalations
+  spent 0.12
+== partners: two owners with half each who are sure of nothing else
+   answers: owners 2, split EQUAL, agreement NOT_SURE, insurance NOT_SURE, value NOT_SURE
+  buy-sell-cross-purchase | ownership known | flags: none | six escalations
+  spent 0.11
+
+Spent 0.60 US dollars. The second sentence of a key person case whose number of owners nobody is sure of
+said what the client came about and not that the case takes one owner: it was reworded, and so was the
+sentence about no debt. Both once more:
+
+== key person: nobody is sure of anything, the number of owners included
+  key-person-sole-owner | every fact not known | flags: none | sent to: underwriting, loss-and-tax, who-acts, lender
+  spent 0.11
+== money: an owner alone, operating company, in the bank, no debt
+   answers: owners 1, where OPERATING, surplus 900000, needs SPARE, debt NONE, invested CASH, horizon NEVER, purpose FAMILY
+  corporate-surplus-operating-company
+    known: business-needs, horizon, purpose, ownership, debt; not known: surplus, and every fact nobody asked for
+    flags: none
+    sent to: tax (CPA), sale (CPA)
+  spent 0.13
+
+Spent 0.25 US dollars. So far: 1.40 US dollars over the eleven readings.
+
+After the review of the change the second sentences were no longer written as what the client said: each
+says what the case takes to be so until it is told, and the case holds it as an assumption, not as a known
+fact. Five thin cases once more, to see that an assumption raises a template as a known fact did:
+
+== partners: nothing settled (the answers of production case 18) | buy-sell-cross-purchase | flags: no-agreement | spent 0.13
+== partners: sure of nothing | buy-sell-cross-purchase | flags: none | spent 0.13
+== key person: sure of nothing, the number of owners included | key-person-sole-owner | flags: none | spent 0.13
+== key person: two owners sure of nothing | key-person-key-shareholder | flags: none | spent 0.13
+== money: sure of nothing | corporate-surplus-operating-company | flags: none | spent 0.15
+
+Spent 0.68 US dollars. With the readings above and those of the partners fix the day cost 2.75 US dollars
+over twenty readings.
+
+What it shows: every topic raises a template whatever the client answers, the client who is sure of nothing
+included. Money in the company that runs the business raises the template of the operating company, and with
+investment income and the small business deduction the template about passive income as well; money in a
+holding company raises the template of the holding company. The template about the refundable tax accounts is
+raised by none of them: it asks for balances and dividends only an accountant gives, and the interview asks
+for neither. The preview reads its three reviewed cases about money as the model read such answers here
+(scripts/preview.ts).

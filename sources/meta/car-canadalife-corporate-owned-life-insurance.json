@@ -1,0 +1,26 @@
+{
+  "id": "car-canadalife-corporate-owned-life-insurance",
+  "url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/articles/corporate-owned/Corporate%20owned%20life%20insurance%20CL%20EN.pdf",
+  "title": "Corporate-owned life insurance",
+  "publisher": "Canada Life (Tax and Estate Planning Group)",
+  "publisher_group": "Canada Life",
+  "authority_level": "C2_CARRIER",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "estate-liquidity",
+    "key-person"
+  ],
+  "currency_note": "current as of September 2021",
+  "covers": "Canada Life article comparing personal and corporate ownership of a policy, with passive income, lifetime capital gains exemption and estate freeze points.",
+  "final_url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/articles/corporate-owned/corporate-owned-life-insurance-cl-en.pdf",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 154317,
+  "sha256": "c66b74f2ef1f4249f9426bb0365ed9579c3df0c94144f0fd796fcb9b38a98861",
+  "retrieved_at": "2026-11-12T19:36:20.225Z",
+  "file": "sources/raw/car-canadalife-corporate-owned-life-insurance.pdf"
+}

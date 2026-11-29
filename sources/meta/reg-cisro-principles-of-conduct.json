@@ -1,0 +1,24 @@
+{
+  "id": "reg-cisro-principles-of-conduct",
+  "url": "https://www.cisro-ocra.com/Documents/View/2471",
+  "title": "CISRO Principles of Conduct for Insurance Intermediaries",
+  "publisher": "Canadian Insurance Services Regulatory Organizations (CISRO)",
+  "publisher_group": "CCIR and CISRO",
+  "authority_level": "B2_REGULATOR",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "currency_note": "April 2022",
+  "covers": "Ten principles for intermediaries: compliance, customer interest first, conflicts of interest, advice, disclosure, promotion, privacy, competence, oversight. FSRA treats compliance with them as relevant to agent licensing suitability. CISRO's page lists this as the April 2022 release; the wording was not compared with the consultation text.",
+  "final_url": "https://www.cisro-ocra.com/Documents/View/2471",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 176113,
+  "sha256": "6bd5c94bac831fd1a1bfeb9fee2c8f307cddfbc20dbd9661274e610cc7d91fad",
+  "retrieved_at": "2026-11-12T19:38:49.417Z",
+  "file": "sources/raw/reg-cisro-principles-of-conduct.pdf"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ca-casl-reg-gic",
+  "url": "https://laws-lois.justice.gc.ca/eng/XML/SOR-2013-221.xml",
+  "title": "Electronic Commerce Protection Regulations, SOR/2013-221",
+  "publisher": "Department of Justice Canada, Justice Laws Website",
+  "publisher_group": "Justice Laws (Canada)",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "currency_note": "lims:current-date=\"2019-06-21\" lims:lastAmendedDate=\"2015-01-15\"",
+  "covers": "Governor in Council regulation under the anti-spam Act: family and personal relationship definitions and exemptions relevant to advisor outreach.",
+  "key_passages": [
+    "Family Relationship and Personal Relationship"
+  ],
+  "must_contain": [
+    "Electronic Commerce Protection Regulations"
+  ],
+  "final_url": "https://laws-lois.justice.gc.ca/eng/XML/SOR-2013-221.xml",
+  "content_type": "text/xml",
+  "last_modified": "Tue, 24 Sep 2019 15:36:25 GMT",
+  "bytes": 33501,
+  "sha256": "6880d4f106eff455ceb3940293e3591cfbcec979f590085e363c1e45af05bffd",
+  "retrieved_at": "2026-11-12T19:33:01.581Z",
+  "file": "sources/raw/ca-casl-reg-gic.xml"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ca-fin-2024-08-notes-technical",
+  "url": "https://fin.canada.ca/drleg-apl/2024/ita-lir-0824-n-3-eng.html",
+  "title": "Explanatory Notes: Legislative Proposals Relating to the Income Tax Act and Regulations (Technical Amendments), August 2024",
+  "publisher": "Department of Finance Canada",
+  "publisher_group": "Finance Canada",
+  "authority_level": "B2_REGULATOR",
+  "status": "PROPOSED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "estate-liquidity",
+    "general-tax"
+  ],
+  "currency_note": "",
+  "covers": "Draft explanatory notes that first proposed extending the subsection 164(6) loss carryback election for graduated rate estates to three years. The same change appears in the Budget 2025 Implementation Act, No. 1 notes (see ca-fin-2025-11-notes-c15).",
+  "key_passages": [
+    "ITA 164(6) and 164(6.1) amendments"
+  ],
+  "must_contain": [
+    "Explanatory Notes to Legislative Proposals"
+  ],
+  "final_url": "https://fin.canada.ca/drleg-apl/2024/ita-lir-0824-n-3-eng.html",
+  "content_type": "text/html",
+  "last_modified": "Wed, 28 Aug 2024 14:28:06 GMT",
+  "bytes": 175913,
+  "sha256": "a61c76a3024740234ca534ff477effcc81d454f2fc2c8b50df064c981df3457e",
+  "retrieved_at": "2026-11-12T19:37:31.888Z",
+  "file": "sources/raw/ca-fin-2024-08-notes-technical.html"
+}

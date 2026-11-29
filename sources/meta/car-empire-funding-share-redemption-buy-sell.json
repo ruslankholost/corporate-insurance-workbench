@@ -1,0 +1,24 @@
+{
+  "id": "car-empire-funding-share-redemption-buy-sell",
+  "url": "https://www.empire.ca/docs/pdf/INS-1848386-FundingShareRedemptionBuySell-EN-web.pdf",
+  "title": "Funding Share Redemption Buy/Sell with Life Insurance",
+  "publisher": "Empire Life",
+  "publisher_group": "Empire Life",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "Empire Life one-page note on corporate share redemption buy-sell funded by life insurance, including a stop-loss point.",
+  "final_url": "https://www.empire.ca/sites/default/files/2025-03/INS-1848386-FundingShareRedemptionBuySell-EN-web.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Tue, 04 Mar 2025 14:37:41 GMT",
+  "bytes": 109003,
+  "sha256": "815fee8b2274d1624723cb8557fdaa26df7a1d983b3988c75ab3fad968d03813",
+  "retrieved_at": "2026-11-12T19:37:41.383Z",
+  "file": "sources/raw/car-empire-funding-share-redemption-buy-sell.pdf"
+}

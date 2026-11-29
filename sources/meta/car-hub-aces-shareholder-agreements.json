@@ -1,0 +1,27 @@
+{
+  "id": "car-hub-aces-shareholder-agreements",
+  "url": "https://www.hubfinancial.com/insights/aces-blog-what-to-look-for-in-shareholders-agreements/",
+  "title": "ACES blog: What to look for in shareholders agreements",
+  "publisher": "HUB Financial",
+  "publisher_group": "HUB Financial",
+  "authority_level": "D1_MGA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "HUB Financial ACES blog post (guest author) listing buy-sell points to check in a shareholder agreement when insurance funds it.",
+  "must_contain": [
+    "Estate Planning with Life Insurance"
+  ],
+  "final_url": "https://www.hubfinancial.com/insights/aces-blog-what-to-look-for-in-shareholders-agreements/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 48976,
+  "sha256": "8fabf0cdecbbb6d9e1877828e6b3a189b2b39f2cb3449599e73315e8b58677b9",
+  "retrieved_at": "2026-11-12T19:37:44.178Z",
+  "file": "sources/raw/car-hub-aces-shareholder-agreements.html"
+}

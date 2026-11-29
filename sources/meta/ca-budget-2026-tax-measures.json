@@ -1,0 +1,37 @@
+{
+  "id": "ca-budget-2026-tax-measures",
+  "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+  "title": "Tax measures: Supplementary information, Budget 2026",
+  "publisher": "Department of Finance Canada (budget.canada.ca)",
+  "publisher_group": "Finance Canada",
+  "authority_level": "B2_REGULATOR",
+  "status": "PROPOSED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "corporate-surplus",
+    "estate-liquidity"
+  ],
+  "currency_note": "Page metadata datePublished 2026-11-05",
+  "covers": "Most recent federal budget tax measures. Proposes a Canada Growth Incentive capital gains exemption (up to $15 million, AMT inclusion rate 30 per cent, interaction with the LCGE), exempts CCPCs from taxable preferred share Part VI.1 tax, removes certified-copy resolution requirements for elections including capital dividend elections, and extends the farm and fishing intergenerational rollover. Contains no passive income, life insurance policy or CDA rate changes.",
+  "key_passages": [
+    "Canada Growth Incentive - Capital Gains Exemption",
+    "Interaction with Other Capital Gains Exemptions",
+    "Taxable Preferred Shares",
+    "Corporate Tax Elections (capital dividend elections)",
+    "Expansion of the Intergenerational Farm and Fishing Property Rollover"
+  ],
+  "must_contain": [
+    "Canada Growth Incentive",
+    "Interaction with Other Capital Gains Exemptions"
+  ],
+  "final_url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+  "content_type": "text/html",
+  "last_modified": "Fri, 06 Nov 2026 15:15:50 GMT",
+  "bytes": 218564,
+  "sha256": "cfb124871b2607d750e298e283e481198d6cbe524685f61bd3c1fb22ab9328d1",
+  "retrieved_at": "2026-11-12T19:37:30.590Z",
+  "file": "sources/raw/ca-budget-2026-tax-measures.html"
+}

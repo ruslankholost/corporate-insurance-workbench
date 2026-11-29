@@ -1,0 +1,24 @@
+{
+  "id": "car-empire-capital-dividend-account",
+  "url": "https://www.empire.ca/sites/default/files/2025-02/INV-1835574-TREP-TheCapitalDividendAccount-EN-web.pdf",
+  "title": "The Capital Dividend Account and Investments",
+  "publisher": "Empire Life",
+  "publisher_group": "Empire Life",
+  "authority_level": "C2_CARRIER",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus"
+  ],
+  "currency_note": "-EN-02/25 © 2025",
+  "covers": "Empire Life TREP newsletter on the capital dividend account, the election and investment-related CDA credits and debits.",
+  "final_url": "https://www.empire.ca/sites/default/files/2025-02/INV-1835574-TREP-TheCapitalDividendAccount-EN-web.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Thu, 27 Feb 2025 22:14:55 GMT",
+  "bytes": 94012,
+  "sha256": "6e2ea3f3767047ad339f58437d2c762778dedd6b6cba6cd315dec1fefeb814e0",
+  "retrieved_at": "2026-11-12T19:36:33.862Z",
+  "file": "sources/raw/car-empire-capital-dividend-account.pdf"
+}

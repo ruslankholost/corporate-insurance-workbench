@@ -1,0 +1,25 @@
+{
+  "id": "cra-t4011-2023",
+  "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4011/t4011-23e.pdf",
+  "title": "T4011 Preparing Returns for Deceased Persons (2023 edition, latest on CRA archive list)",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "ARCHIVED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "estate-liquidity"
+  ],
+  "currency_note": "Listed on the CRA page titled ARCHIVED - Preparing Returns for Deceased Persons as the most recent edition (2023)",
+  "covers": "Guide for the legal representative on final return, rights or things, deemed disposition at death, and elections; edition is the latest the archive page lists.",
+  "key_passages": [],
+  "final_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4011/t4011-23e.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Fri, 09 Feb 2024 20:39:44 GMT",
+  "bytes": 314568,
+  "sha256": "b8a1511cbf362aa3f68c78fea7c0dc3e0a5cc0c03810ef8246be7bbfdd03588b",
+  "retrieved_at": "2026-11-12T19:37:34.668Z",
+  "file": "sources/raw/cra-t4011-2023.pdf"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "on-financial-professionals-title-protection-act",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/19f07b",
+  "title": "Financial Professionals Title Protection Act, 2019, S.O. 2019, c. 7, Sched. 25",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "currency_note": "Consolidation Period: From May 18, 2023 to the e-Laws currency date.",
+  "covers": "Financial Professionals Title Protection Act, 2019: protects the titles financial planner and financial advisor.",
+  "key_passages": [],
+  "must_contain": [
+    "Financial Professionals Title Protection Act",
+    "Title Protection Act, 2019"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/19f07b",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 33491,
+  "sha256": "088a93972914a2f978c9d613673fe922579bab6907e484e426dc4dec4bcde7e8",
+  "retrieved_at": "2026-11-12T19:36:15.614Z",
+  "file": "sources/raw/on-financial-professionals-title-protection-act.json"
+}

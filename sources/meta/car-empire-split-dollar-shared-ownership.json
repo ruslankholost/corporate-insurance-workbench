@@ -1,0 +1,25 @@
+{
+  "id": "car-empire-split-dollar-shared-ownership",
+  "url": "https://www.empire.ca/sites/default/files/2023-11/SplitDollarInsuranceStrategy-EN-web.pdf",
+  "title": "Shared Ownership Life Insurance Strategies",
+  "publisher": "Empire Life",
+  "publisher_group": "Empire Life",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "key-person",
+    "corporate-surplus"
+  ],
+  "currency_note": "",
+  "covers": "Empire Life brochure on shared (split) ownership of a policy between a corporation and key executives or family.",
+  "final_url": "https://www.empire.ca/sites/default/files/2023-11/SplitDollarInsuranceStrategy-EN-web.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Tue, 01 Oct 2024 18:16:07 GMT",
+  "bytes": 377175,
+  "sha256": "9285cdb3a03e0891790f1c8365ac458b475444b2af9ea89492cd6db415ec2d16",
+  "retrieved_at": "2026-11-12T19:36:34.667Z",
+  "file": "sources/raw/car-empire-split-dollar-shared-ownership.pdf"
+}

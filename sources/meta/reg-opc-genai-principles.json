@@ -1,0 +1,27 @@
+{
+  "id": "reg-opc-genai-principles",
+  "url": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/",
+  "title": "OPC: Principles for responsible, trustworthy and privacy-protective generative AI technologies",
+  "publisher": "Office of the Privacy Commissioner of Canada (OPC)",
+  "publisher_group": "OPC",
+  "authority_level": "B2_REGULATOR",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "currency_note": "December 7, 2023 (page: Date modified: 2025-05-06)",
+  "covers": "Joint privacy regulators' principles for organizations that develop, provide or use generative AI with personal information. Relevant to an agent putting client or business-owner data into AI tools.",
+  "must_contain": [
+    "Principles for responsible, trustworthy and privacy-protective generative AI technologies"
+  ],
+  "final_url": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 62516,
+  "sha256": "60b029771071b0148e5c2ec9cbc0be8527b8bcaf645cdfc2fbe29421d486f8d5",
+  "retrieved_at": "2026-11-12T19:40:38.681Z",
+  "file": "sources/raw/reg-opc-genai-principles.html"
+}

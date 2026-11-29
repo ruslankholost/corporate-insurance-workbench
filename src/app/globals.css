@@ -1,0 +1,165 @@
+@import "tailwindcss" source(none);
+@source "../";
+
+/* Look 1 of the samples (docs/ui-samples), as spec #40 names its tokens. There is one light look and no dark
+   variant: what a client sees does not depend on the theme of the laptop, and the browser is told to draw its
+   own controls light too. */
+:root {
+  color-scheme: light;
+  --bg: #f4f5f2;
+  --surface: #ffffff;
+  --ink: #0b0f0d;
+  --muted: #4d5651;
+  --line: #dce0db;
+  --accent: #0b7a55;
+  --on-accent: #ffffff;
+  --selected: #ddefe6;
+  /* A thing the case does not have yet: the dashed line and the words on it. */
+  --missing: #f2c14e;
+  --missing-ink: #8a5d00;
+  /* The dark band a drawing stands on, and on it the colour of money and of "you". */
+  --band: #0a0f0d;
+  --band-ink: #eef2ef;
+  --band-accent: #4cc497;
+  /* A thing drawn on the band: its ground, its outline, the second line of its label, the disc behind a person. */
+  --band-node: #141b18;
+  --band-line: #3a4640;
+  --band-muted: #a3aea8;
+  --band-avatar: #1e2a24;
+  --danger: #a12626;
+  --mark: #f6e7a8;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-selected: var(--selected);
+  --color-missing: var(--missing);
+  --color-missing-ink: var(--missing-ink);
+  --color-band: var(--band);
+  --color-band-ink: var(--band-ink);
+  --color-band-accent: var(--band-accent);
+  --color-band-node: var(--band-node);
+  --color-band-line: var(--band-line);
+  --color-band-muted: var(--band-muted);
+  --color-band-avatar: var(--band-avatar);
+  --color-danger: var(--danger);
+  --color-mark: var(--mark);
+  /* The fonts are bundled at build time (src/app/layout.tsx). Both carry Cyrillic. */
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, Menlo, monospace;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  overflow-wrap: break-word;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* The part of a drawing the last answer added comes in with one short movement, under half a second, and then
+   stays still. For somebody who asked their machine for less motion, nothing moves. */
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+.arrives {
+  animation: arrive 0.4s ease-out both;
+}
+/* The path of the money of an option: each step is drawn in its turn, once, and then the whole path stands
+   still and reads as it is. `--each`: how long one step takes; `--i`: the place of the step among them. An
+   arrow is one shape, shaft and head; one that runs right to left is the same shape turned round. Money the
+   case has no figure for is hatched, and the shares are a thin arrow. */
+@keyframes flow-draw {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+@keyframes flow-draw-back {
+  from {
+    clip-path: inset(0 0 0 100%);
+  }
+}
+@keyframes flow-say {
+  from {
+    opacity: 0;
+  }
+}
+.flow {
+  display: block;
+  height: 18px;
+  animation: flow-draw var(--each) ease-out both;
+  animation-delay: calc(var(--i) * var(--each));
+}
+.flow-back {
+  animation-name: flow-draw-back;
+}
+.flow > i {
+  display: block;
+  height: 100%;
+  background: var(--band-accent);
+  clip-path: polygon(0 28%, calc(100% - 14px) 28%, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, calc(100% - 14px) 72%, 0 72%);
+}
+.flow-back > i {
+  scale: -1 1;
+}
+.flow-gap > i {
+  background: repeating-linear-gradient(135deg, var(--missing) 0 3px, transparent 3px 7px);
+}
+.flow-thin > i {
+  background: var(--band-muted);
+  clip-path: polygon(0 43%, calc(100% - 11px) 43%, calc(100% - 11px) 14%, 100% 50%, calc(100% - 11px) 86%, calc(100% - 11px) 57%, 0 57%);
+}
+.flow-said {
+  animation: flow-say 0.3s ease-out both;
+  animation-delay: calc(var(--i) * var(--each));
+}
+@media (prefers-reduced-motion: reduce) {
+  .arrives,
+  .flow,
+  .flow-said {
+    animation: none;
+  }
+}
+
+/* The pages a client takes away (src/app/cases/[id]/paper.tsx) are printed by the browser itself, on Letter
+   paper. A drawing on such a page stands on white, on the screen as on paper: inside `.on-paper` the colours of
+   the dark band are those of the sheet, and what is missing is drawn in the darker of its two colours. On paper
+   nothing of the app is left around the sheet, no tool is printed, and a colour is printed as it is. */
+.on-paper {
+  --band: #ffffff;
+  --band-ink: var(--ink);
+  --band-accent: var(--accent);
+  --band-node: #ffffff;
+  --band-line: #7d8781;
+  --band-muted: var(--muted);
+  --band-avatar: #e6eae6;
+  --missing: var(--missing-ink);
+}
+@page {
+  size: letter;
+  margin: 10mm;
+}
+@media print {
+  body {
+    background: #ffffff;
+  }
+  [data-tool] {
+    display: none !important;
+  }
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

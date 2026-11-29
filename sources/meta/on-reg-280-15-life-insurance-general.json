@@ -1,0 +1,28 @@
+{
+  "id": "on-reg-280-15-life-insurance-general",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/150280",
+  "title": "O. Reg. 280/15 LIFE INSURANCE - GENERAL",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "insurance-law"
+  ],
+  "currency_note": "Consolidation Period:  From July 1, 2016 to the e-Laws currency date.",
+  "covers": "O. Reg. 280/15 Life Insurance - General: short regulation under the Insurance Act Part V (disclosure for group life/debtor insurance).",
+  "key_passages": [],
+  "must_contain": [
+    "group life insured or debtor insured"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/150280",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 2187,
+  "sha256": "3e3214db721d888bea939eaad90876ec293ad0f4b2f56f25667743099963ae80",
+  "retrieved_at": "2026-11-12T19:35:50.697Z",
+  "file": "sources/raw/on-reg-280-15-life-insurance-general.json"
+}

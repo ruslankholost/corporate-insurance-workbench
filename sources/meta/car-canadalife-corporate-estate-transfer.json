@@ -1,0 +1,25 @@
+{
+  "id": "car-canadalife-corporate-estate-transfer",
+  "url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/concepts/corporate-estate-transfer-concept-sheet-cl-en.pdf",
+  "title": "Corporate estate transfer strategy",
+  "publisher": "Canada Life (Tax and Estate Planning Group)",
+  "publisher_group": "Canada Life",
+  "authority_level": "C2_CARRIER",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "estate-liquidity"
+  ],
+  "currency_note": "knowledge as of the date of publication (May 2022)",
+  "covers": "Canada Life concept sheet for the corporate estate transfer strategy using a corporate-owned permanent policy.",
+  "final_url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/concepts/corporate-estate-transfer-concept-sheet-cl-en.pdf",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 97186,
+  "sha256": "a966c0f606c825f3a017bbbcbe0c7a2be0169d24e75e5cb1c3212617921e6a26",
+  "retrieved_at": "2026-11-12T19:36:26.066Z",
+  "file": "sources/raw/car-canadalife-corporate-estate-transfer.pdf"
+}

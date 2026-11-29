@@ -1,0 +1,33 @@
+{
+  "id": "ca-fin-2023-08-notes-84-1",
+  "url": "https://fin.canada.ca/drleg-apl/2023/ita-lir-0823-n-1-eng.html",
+  "title": "Explanatory Notes to Legislative Proposals Relating to the Income Tax Act and Regulations, August 2023 (includes section 84.1 intergenerational business transfers)",
+  "publisher": "Department of Finance Canada",
+  "publisher_group": "Finance Canada",
+  "authority_level": "B2_REGULATOR",
+  "status": "PROPOSED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "estate-liquidity",
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "Draft notes for the section 84.1 intergenerational business transfer exception: immediate transfer (2.31) and gradual transfer (2.32) tests and conditions, effective for dispositions on or after January 1, 2024. Relevant to pipeline and post-mortem planning on private company shares.",
+  "key_passages": [
+    "84.1(2.3) additional conditions",
+    "84.1(2.31) and (2.32)",
+    "40(1.2) reserve over up to ten years"
+  ],
+  "must_contain": [
+    "Rules for subsections 84.1(2.31) and 84.1(2.32)"
+  ],
+  "final_url": "https://fin.canada.ca/drleg-apl/2023/ita-lir-0823-n-1-eng.html",
+  "content_type": "text/html",
+  "last_modified": "Wed, 15 May 2024 14:50:25 GMT",
+  "bytes": 689086,
+  "sha256": "c63778cbfe04fdf9d301b76353ce02b148416142f5b087ad2240ce6526ce9890",
+  "retrieved_at": "2026-11-12T19:37:54.128Z",
+  "file": "sources/raw/ca-fin-2023-08-notes-84-1.html"
+}

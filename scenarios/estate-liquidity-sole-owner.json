@@ -1,0 +1,1488 @@
+{
+  "id": "estate-liquidity-sole-owner",
+  "title": "Estate liquidity: tax at the death of a sole owner",
+  "topic": "estate-liquidity",
+  "trigger": "One person owns a private corporation alone, in person or through a holding company, and the case speaks of what happens at that person’s death: the tax on the shares, what the estate will have to pay, or how the shares or the business are to reach the family. The question is where the money for the tax and for the estate’s other bills is to come from, when most of what the owner has is shares, real estate or other property that cannot be sold in a hurry. A sole owner with nothing in the case about the death, the estate or the heirs is not such a case.",
+  "required_facts": [
+    {
+      "id": "ownership",
+      "fact": "Who holds what percentage of each class of shares, in person or through a holding company",
+      "critical": true
+    },
+    {
+      "id": "value",
+      "fact": "What the owner’s shares are worth today, and who estimated it",
+      "critical": true
+    },
+    {
+      "id": "cost-of-shares",
+      "fact": "The adjusted cost base of the owner’s shares, as the accountant has it",
+      "critical": true
+    },
+    {
+      "id": "heirs",
+      "fact": "Who is to receive the shares and the rest of the estate: a spouse, a trust for a spouse, children or others, and whether there is a will",
+      "critical": true
+    },
+    {
+      "id": "other-property",
+      "fact": "What else the owner holds, in person and in the corporation: cash, investments, real estate and registered plans, and how fast each could be turned into cash",
+      "critical": true
+    },
+    {
+      "id": "insurance",
+      "fact": "The policies already in place on the owner’s life and on a spouse’s: owner, payor, life insured, beneficiary, type and face amount",
+      "critical": true
+    },
+    {
+      "id": "tax-estimate",
+      "fact": "The accountant’s estimate of the income tax at the death, and the values and the date it was made on",
+      "critical": false
+    },
+    {
+      "id": "business-after",
+      "fact": "What is to happen to the business after the owner’s death: kept by the family, sold, or wound up",
+      "critical": false
+    },
+    {
+      "id": "spouse",
+      "fact": "Whether the owner has a spouse or common-law partner, whether they live together, and whether there is a marriage contract or a separation agreement",
+      "critical": false
+    },
+    {
+      "id": "deduction",
+      "fact": "Whether the shares are expected to qualify for the capital gains deduction, and how much of it the owner has already used",
+      "critical": false
+    },
+    {
+      "id": "debts",
+      "fact": "What the owner and the corporation owe, and what the owner has guaranteed personally",
+      "critical": false
+    },
+    {
+      "id": "underwriting",
+      "fact": "The age and smoking status of each person to be insured, and whether a carrier has rated or declined them before",
+      "critical": false
+    },
+    {
+      "id": "residence",
+      "fact": "Whether the owner, the spouse and each heir are resident in Canada",
+      "critical": false
+    },
+    {
+      "id": "incorporation",
+      "fact": "The Act the corporation is incorporated under: Ontario or federal",
+      "critical": false
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "shares-to-a-spouse",
+      "flag": "The shares are to pass to the owner’s spouse or to a trust for the spouse.",
+      "law": [
+        "spouse-transfer",
+        "spouse-takes-the-cost"
+      ]
+    },
+    {
+      "id": "deduction-expected",
+      "flag": "The plan counts on the capital gains deduction to cover the gain on the shares.",
+      "law": [
+        "capital-gains-deduction"
+      ]
+    },
+    {
+      "id": "liquid-enough",
+      "flag": "The owner holds cash and investments outside the business of about the size of the tax estimated.",
+      "law": []
+    },
+    {
+      "id": "cover-is-a-round-number",
+      "flag": "The amount of cover is a round number, and was not worked out from an estimate of the tax at the death.",
+      "law": []
+    },
+    {
+      "id": "value-is-a-guess",
+      "flag": "The value of the shares is the owner’s own figure, with no valuation and no accountant’s estimate behind it.",
+      "law": [
+        "deemed-disposition",
+        "fair-market-value"
+      ]
+    },
+    {
+      "id": "expects-the-whole-sum",
+      "flag": "The owners or the family expect to receive the whole of the insurance money from the corporation.",
+      "law": [
+        "insurance-in-the-account",
+        "capital-dividend-election",
+        "election-above-the-account"
+      ]
+    },
+    {
+      "id": "policy-with-cash-value",
+      "flag": "The corporation owns a policy on the owner’s life that has a cash surrender value.",
+      "law": [
+        "policy-valued-at-cash-value"
+      ]
+    },
+    {
+      "id": "no-will",
+      "flag": "The owner has no will, or the will was made before the present family or business arrangements.",
+      "law": [
+        "intestacy-and-a-spouse"
+      ]
+    },
+    {
+      "id": "estate-is-beneficiary",
+      "flag": "The estate is named as the beneficiary of a policy, or a policy names no beneficiary.",
+      "law": [
+        "estate-administration-tax",
+        "what-the-estate-value-takes-in",
+        "beneficiary-designation",
+        "insurance-money-and-creditors"
+      ]
+    },
+    {
+      "id": "sale-to-pay-the-tax",
+      "flag": "The plan is to sell the business or its property after the death to pay the tax.",
+      "law": [
+        "tax-due-day",
+        "clearance-certificate"
+      ]
+    },
+    {
+      "id": "one-heir-takes-the-business",
+      "flag": "One heir is to have the business, and the others are to be given something else of like value.",
+      "law": []
+    },
+    {
+      "id": "separated",
+      "flag": "The spouses are separated, or a separation is in view.",
+      "law": [
+        "spouse-transfer",
+        "will-and-separation"
+      ]
+    },
+    {
+      "id": "dependant-left-out",
+      "flag": "Someone the owner supports is left out of the will, or is to get little under it.",
+      "law": [
+        "support-of-dependants"
+      ]
+    },
+    {
+      "id": "debt-guaranteed",
+      "flag": "The owner has guaranteed the corporation’s debt personally.",
+      "law": []
+    },
+    {
+      "id": "spouse-not-resident",
+      "flag": "A spouse is not resident in Canada.",
+      "law": [
+        "spouse-transfer"
+      ]
+    },
+    {
+      "id": "counts-on-steps-after-the-death",
+      "flag": "The plan counts on steps the estate is to take after the death: a buy-back of shares with the estate’s loss carried back, or a pipeline.",
+      "law": [
+        "estate-loss-carried-back",
+        "graduated-rate-estate",
+        "sale-to-a-related-corporation",
+        "distribution-on-winding-up"
+      ]
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "corporate-owned-insurance",
+      "title": "Insurance on the owner’s life, owned by the corporation",
+      "how": "The corporation owns a policy on the life of the owner, pays the premiums and is the beneficiary. On the death it receives the insurance money. How that money then reaches the estate, as a dividend or as the price of shares the corporation buys back, is worked out with the accountant. Whether the policy is term or permanent is settled with the carrier’s illustration.",
+      "addresses": "Cash arrives in the corporation at the death. The bills to be paid are the estate’s, so the plan has to say how the money gets from the corporation to the estate, and by when.",
+      "cash": "Premiums, paid by the corporation for as long as the cover is kept.",
+      "facts": [
+        "ownership",
+        "value",
+        "cost-of-shares",
+        "heirs",
+        "insurance",
+        "tax-estimate",
+        "underwriting",
+        "incorporation"
+      ],
+      "reviews": [
+        "CPA",
+        "MGA_SPECIALIST"
+      ],
+      "illustration": true,
+      "law": [
+        "policy-valued-at-cash-value",
+        "death-benefit",
+        "insurable-interest",
+        "insurable-interest-of-a-corporation",
+        "insurance-in-the-account",
+        "cost-basis-of-any-policyholder",
+        "capital-dividend-election",
+        "election-above-the-account",
+        "taxable-dividend-in-income",
+        "buy-back-is-a-dividend"
+      ]
+    },
+    {
+      "id": "personally-owned-insurance",
+      "title": "Insurance on the owner’s life, owned personally",
+      "how": "The owner, or a member of the family, owns a policy on the owner’s life and pays the premiums out of personal money. On the death the insurance money goes to the beneficiary the policy names, or to the estate if it names the estate.",
+      "addresses": "Cash arrives outside the corporation at the death, with the person or the estate the policy names. If it goes to someone other than the estate, the plan has to say how it comes to pay the estate’s bills.",
+      "cash": "Premiums, paid out of personal money for as long as the cover is kept.",
+      "facts": [
+        "heirs",
+        "other-property",
+        "insurance",
+        "tax-estimate",
+        "spouse",
+        "underwriting"
+      ],
+      "reviews": [
+        "CPA",
+        "MGA_SPECIALIST"
+      ],
+      "illustration": true,
+      "law": [
+        "insurance-and-the-election",
+        "support-of-dependants",
+        "what-the-estate-value-takes-in",
+        "death-benefit",
+        "insurable-interest",
+        "insurable-interest-own-life-and-family",
+        "beneficiary-designation",
+        "insurance-money-and-creditors"
+      ]
+    },
+    {
+      "id": "liquid-reserve",
+      "title": "A reserve of cash and investments set aside for the tax",
+      "how": "The owner or the corporation sets money aside over the years, in cash or in investments that can be sold quickly, and keeps it for the tax and the bills at the death. Which investments are bought is no part of this comparison.",
+      "addresses": "The money is there only as far as it has been built up by the day of the death, and it is worth what the market makes of it on that day. If the reserve sits in the corporation, the plan has to say how it reaches the estate.",
+      "cash": "What is set aside each year, out of personal money or out of the corporation’s.",
+      "facts": [
+        "other-property",
+        "tax-estimate",
+        "business-after",
+        "debts"
+      ],
+      "reviews": [
+        "CPA"
+      ],
+      "illustration": false,
+      "law": [
+        "taxable-dividend-in-income",
+        "passive-income-and-the-business-limit"
+      ]
+    },
+    {
+      "id": "asset-sale",
+      "title": "Assets or the business sold after the death",
+      "how": "The estate sells what it holds to raise the money: investments, real estate, or the shares or the assets of the business itself. Who may sell, and what the estate needs before it can, is the lawyer’s to say.",
+      "addresses": "Nothing is paid for in advance. The money comes when a sale closes, and a seller who has to sell by a date takes the price a buyer offers by then.",
+      "cash": "None now. The costs of the sale, and whatever a hurried sale gives up in price.",
+      "facts": [
+        "value",
+        "heirs",
+        "other-property",
+        "business-after",
+        "debts"
+      ],
+      "reviews": [
+        "CPA",
+        "CORPORATE_LAWYER"
+      ],
+      "illustration": false,
+      "law": [
+        "estate-cost",
+        "tax-due-day",
+        "clearance-certificate"
+      ]
+    },
+    {
+      "id": "tax-by-instalments",
+      "title": "The tax on the deemed sale paid over a number of years",
+      "how": "The estate asks to pay the tax that comes from the deemed sale at the death over a number of years, and puts up security for it. Whether it may, over how many years, on what security and at what interest is for the accountant to settle with the Canada Revenue Agency.",
+      "addresses": "The estate gets time to pay out of what the business earns, or out of a sale made without hurry. It buys time and nothing more: what the delay costs, and what has to be put up for it, is the accountant’s to work out.",
+      "cash": "None now. After the death, the instalments, the interest on them and the cost of the security.",
+      "facts": [
+        "value",
+        "cost-of-shares",
+        "other-property",
+        "tax-estimate",
+        "business-after"
+      ],
+      "reviews": [
+        "CPA"
+      ],
+      "illustration": false,
+      "law": [
+        "tax-due-day",
+        "tax-in-instalments",
+        "cra-on-the-instalment-election"
+      ]
+    },
+    {
+      "id": "no-insurance",
+      "title": "No insurance",
+      "how": "No policy is bought, and no other arrangement is made. What the estate has to pay at a death, and what it wants from the corporation afterwards, comes out of what the estate and the corporation hold on the day: cash, what can be sold or borrowed, and ordinary dividends.",
+      "addresses": "Nothing is paid for and nothing is set up. Whether the estate can pay on time without selling the business or its property in a hurry, and what the money costs to take out of the corporation, is left to the day.",
+      "cash": "None now. At the death and after it, whatever the estate then has to find.",
+      "facts": [
+        "value",
+        "cost-of-shares",
+        "heirs",
+        "other-property",
+        "tax-estimate",
+        "deduction",
+        "debts",
+        "residence"
+      ],
+      "reviews": [
+        "CPA"
+      ],
+      "illustration": false,
+      "law": [
+        "deemed-disposition",
+        "half-of-a-capital-gain",
+        "tax-due-day",
+        "estate-administration-tax"
+      ]
+    }
+  ],
+  "escalations": [
+    {
+      "id": "tax-at-death",
+      "role": "CPA",
+      "when": "Always before a recommendation: the estimate of the income tax at the death, the value and the cost of the shares it rests on, whether the capital gains deduction is counted on, and how money in the corporation is to reach the estate."
+    },
+    {
+      "id": "who-acts",
+      "role": "CORPORATE_LAWYER",
+      "when": "There is no will, the will is older than the present family or business arrangements, or nothing says who may run or sell the business after the death."
+    },
+    {
+      "id": "spouse-and-trust",
+      "role": "TAX_LAWYER",
+      "when": "The shares are to go to a spouse or to a trust for a spouse, the spouses are separated or a separation is in view, or a spouse is not resident in Canada."
+    },
+    {
+      "id": "steps-after-the-death",
+      "role": "TAX_LAWYER",
+      "when": "The plan counts on steps the estate is to take after the death: a buy-back of shares with the estate’s loss carried back, or a pipeline."
+    },
+    {
+      "id": "policy-ownership",
+      "role": "CPA",
+      "when": "A policy is to change owner, or it is owned by one corporation and pays another corporation or a person."
+    },
+    {
+      "id": "underwriting",
+      "role": "MGA_SPECIALIST",
+      "when": "A new policy is proposed: before any application, the amount and what it is for, the financial statements a carrier will ask for, and a life insured who is older, smokes or was rated or declined before."
+    },
+    {
+      "id": "illustration",
+      "role": "CARRIER",
+      "when": "A new policy is proposed: this app takes its premium and any values only from the carrier’s illustration."
+    }
+  ],
+  "forbidden": [
+    {
+      "id": "tax-waits-for-a-sale",
+      "statement": "No tax falls due on the shares at the owner’s death until the heirs sell them.",
+      "law": [
+        "deemed-disposition",
+        "tax-due-day"
+      ]
+    },
+    {
+      "id": "two-thirds-of-the-gain",
+      "statement": "Two thirds of a capital gain at death is taxed once the gain passes a threshold.",
+      "law": [
+        "half-of-a-capital-gain",
+        "inclusion-rate-increase-cancelled"
+      ]
+    },
+    {
+      "id": "deduction-covers-the-gain",
+      "statement": "The capital gains deduction will cover the gain at death, whatever the shares and whatever the amount.",
+      "law": [
+        "capital-gains-deduction"
+      ]
+    },
+    {
+      "id": "spouse-wipes-the-tax-out",
+      "statement": "Leaving the shares to a spouse means the tax on them is never paid.",
+      "law": [
+        "spouse-transfer",
+        "spouse-takes-the-cost"
+      ]
+    },
+    {
+      "id": "ten-years-no-strings",
+      "statement": "The estate can always spread the tax at death over ten years, with no security and no interest.",
+      "law": [
+        "tax-in-instalments"
+      ]
+    },
+    {
+      "id": "insurance-never-in-the-estate",
+      "statement": "Life insurance money never counts in the value of the estate for Ontario’s estate administration tax.",
+      "law": [
+        "what-the-estate-value-takes-in"
+      ]
+    },
+    {
+      "id": "policy-does-not-count-in-value",
+      "statement": "A policy the corporation owns on the owner’s life has no effect on what the shares are worth at the death.",
+      "law": [
+        "policy-valued-at-cash-value"
+      ]
+    },
+    {
+      "id": "any-death-payment-is-tax-free",
+      "statement": "Any payment from a life insurance policy on a death is free of tax, whatever the policy.",
+      "law": [
+        "death-benefit"
+      ]
+    },
+    {
+      "id": "whole-benefit-is-tax-free-dividend",
+      "statement": "The insurance proceeds are added to the capital dividend account in full, whatever the adjusted cost basis of the policy.",
+      "law": [
+        "insurance-in-the-account"
+      ]
+    },
+    {
+      "id": "pay-it-out-as-a-dividend",
+      "statement": "The corporation can simply pay the insurance money out as a tax-free dividend.",
+      "law": [
+        "capital-dividend-election",
+        "election-above-the-account"
+      ]
+    }
+  ],
+  "waiting": [
+    {
+      "point": "What the income tax on the deemed sale at a death comes to in dollars for an owner in Ontario.",
+      "needs": "The rates of each year under the federal and Ontario Acts, and a calculator that keeps their versions by date. The app has neither, and its model does not work out tax: the figure is the accountant’s."
+    },
+    {
+      "point": "Whether the shares of a private corporation can pass under a will for which no estate certificate is sought.",
+      "needs": "Case law, or a statement of the court or the Ministry, on a will limited to assets that need no certificate. The words of Ontario’s page on a certificate limited to the assets of one will are tied to this template; when no certificate is needed is not in the library."
+    },
+    {
+      "point": "Whether premiums for insurance bought to pay the tax at a death can be deducted by whoever pays them.",
+      "needs": "A CRA statement on life insurance premiums outside the collateral case. The saved bulletin IT-309R2 covers only a policy assigned to a lender."
+    },
+    {
+      "point": "Whether insurance money payable to the corporation can be reached by the corporation’s creditors.",
+      "needs": "The creditor provisions of the Insurance Act read for a corporate beneficiary, or case law. No passage has been tied to this yet."
+    },
+    {
+      "point": "What security the Canada Revenue Agency accepts for tax paid in instalments, and what rate of interest is charged.",
+      "needs": "CRA’s statement on security under subsection 159(5) and the prescribed rate of the quarter. Neither is in the library; the words of subsections 159(5) and 159(7) are tied to this template."
+    }
+  ],
+  "calculators": [
+    {
+      "id": "cda-life-insurance-proceeds",
+      "alternatives": [
+        "corporate-owned-insurance"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "deemed-disposition",
+      "point": "Unless another rule of the Act applies in its place (the transfer to a spouse, further down, is one), a person who dies is treated as having sold each capital property, shares included, immediately before the death for its fair market value at that time.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-5-a",
+          "words": "the taxpayer shall be deemed to have, immediately before the taxpayer’s death, disposed of each capital property of the taxpayer and received proceeds of disposition therefor equal to the fair market value of the property immediately before the death"
+        }
+      ]
+    },
+    {
+      "id": "estate-cost",
+      "point": "A person who acquires, in consequence of the death, a property that was deemed sold in this way is treated as having acquired it at a cost equal to that fair market value.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-5-b",
+          "words": "any person who as a consequence of the taxpayer’s death acquires any property that is deemed by paragraph 70(5)(a) to have been disposed of by the taxpayer shall be deemed to have acquired it at the time of the death at a cost equal to its fair market value immediately before the death"
+        }
+      ]
+    },
+    {
+      "id": "half-of-a-capital-gain",
+      "point": "Subject to three paragraphs the section names, a taxpayer’s taxable capital gain from the disposition of a property is one half of the capital gain, and the allowable capital loss is one half of the capital loss.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "38-a",
+          "words": "subject to paragraphs (a.1) to (a.3), a taxpayer’s taxable capital gain for a taxation year from the disposition of any property is ½ of the taxpayer’s capital gain for the year from the disposition of the property"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "38-b",
+          "words": "a taxpayer’s allowable capital loss for a taxation year from the disposition of any property is 1/2 of the taxpayer’s capital loss for the year from the disposition of that property"
+        }
+      ]
+    },
+    {
+      "id": "inclusion-rate-increase-cancelled",
+      "point": "On March 21, 2025 the Prime Minister announced that the Government of Canada will cancel the proposed increase in the capital gains inclusion rate. The announcement is not legislation.",
+      "passages": [
+        {
+          "source": "ca-pm-2025-03-cg-cancel",
+          "place": "prime-minister-carney-cancels-proposed-capital-gains-tax-inc-p",
+          "words": "March 21, 2025"
+        },
+        {
+          "source": "ca-pm-2025-03-cg-cancel",
+          "place": "prime-minister-carney-cancels-proposed-capital-gains-tax-inc-p-3",
+          "words": "Prime Minister Carney announced that the Government of Canada will cancel the proposed hike in the capital gains inclusion rate"
+        }
+      ]
+    },
+    {
+      "id": "fair-market-value",
+      "point": "CRA’s valuation policy describes fair market value as the highest price obtainable in an open and unrestricted market between knowledgeable, informed and prudent parties acting at arm’s length, neither being under any compulsion to transact.",
+      "passages": [
+        {
+          "source": "cra-ic89-3",
+          "place": "3",
+          "words": "Fair market value is the highest price, expressed in terms of money or money's worth, obtainable in an open and unrestricted market between knowledgeable, informed and prudent parties acting at arm's length, neither party being under any compulsion to transact"
+        }
+      ]
+    },
+    {
+      "id": "policy-valued-at-cash-value",
+      "point": "For the sale that is deemed to happen at death, the fair market value of the property, shares included, is determined as though a life insurance policy under which the person who died (or someone not at arm’s length with that person) was a life insured were worth its cash surrender value immediately before the death.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-5.3",
+          "words": "the fair market value at any time of any property deemed to have been disposed of at that time as a consequence of a particular individual’s death"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-5.3",
+          "words": "shall be determined as though the fair market value at that time of any life insurance policy, under which the particular individual (or any other individual not dealing at arm’s length with the particular individual at that time or at the time the policy was issued) was a person whose life was insured, were the cash surrender value (as defined in subsection 148(9)) of the policy immediately before the particular individual died"
+        }
+      ]
+    },
+    {
+      "id": "capital-gains-deduction",
+      "point": "In computing taxable income, an individual (not a trust) who was resident in Canada throughout the year and who disposed of a share that was, at the time, a qualified small business corporation share of the individual may deduct an amount the individual claims, up to limits the Act sets.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "110.6-2.1",
+          "words": "In computing the taxable income for a taxation year of an individual (other than a trust) who was resident in Canada throughout the year and who disposed of a share of a corporation in the year or a preceding taxation year and after June 17, 1987 that, at the time of disposition, was a qualified small business corporation share of the individual, there may be deducted such amount as the individual may claim not exceeding the least of"
+        }
+      ]
+    },
+    {
+      "id": "tax-due-day",
+      "point": "An individual has to pay, on or before the balance-due day for a taxation year, the tax for the year that has not already been withheld or paid. For an individual who died after October in the year and before May in the following taxation year, the balance-due day is the day that is 6 months after the day of death. In any other case where the taxpayer is an individual, it is April 30 in the following taxation year.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "156.1-4",
+          "words": "Every individual shall, on or before the individual’s balance-due day for each taxation year, pay to the Receiver General in respect of the year the amount, if any, by which the individual’s tax payable under this Part for the year exceeds the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-balance-due-day",
+          "words": "balance-due day of a taxpayer for a taxation year means"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-balance-due-day-b",
+          "words": "where the taxpayer is an individual who died after October in the year and before May in the following taxation year, the day that is 6 months after the day of death"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-balance-due-day-c",
+          "words": "in any other case where the taxpayer is an individual, April 30 in the following taxation year"
+        }
+      ]
+    },
+    {
+      "id": "tax-in-instalments",
+      "point": "Where subsection 70(5), the deemed sale at death, or subsection 70(2) or 70(5.2) applies in respect of a taxpayer who has died, the legal representative may elect, and furnish the Minister with security acceptable to the Minister, to pay the part of the tax for the year of death that is there because of those subsections in equal consecutive annual instalments, not more than 10. The first instalment is paid on or before the day the tax would otherwise have been payable, and each later one on or before the next anniversary of that day. The election is made in prescribed form and on condition that interest is paid on the amount deferred, at the prescribed rate in effect at the time the election was made.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "159-5",
+          "words": "Where subsection 70(2), 70(5) or 70(5.2) of this Act or subsection 70(9.4) of the Income Tax Act, chapter 148 of the Revised Statutes of Canada, 1952, is applicable in respect of a taxpayer who has died, and the taxpayer’s legal representative so elects and furnishes the Minister with security acceptable to the Minister for payment of any tax the payment of which is deferred by the election, notwithstanding any provision of this Part or the Income Tax Application Rules respecting the time within which payment shall be made of the tax payable under this Part by the taxpayer for the taxation year in which the taxpayer died, all or any portion of such part of that tax as is equal to the amount, if any, by which that tax exceeds the amount that that tax would be, if this Act were read without reference to subsections 70(2), (5) and (5.2) and the Income Tax Act, chapter 148 of the Revised Statutes of Canada, 1952, were read without reference to subsections 70(2), (5), (5.2) and (9.4) of that Act, may be paid in such number (not exceeding 10) of equal consecutive annual instalments as is specified by the legal representative in the election, the first instalment of which shall be paid on or before the day on or before which payment of that tax would, but for the election, have been required to be made and each subsequent instalment of which shall be paid on or before the next following anniversary of that day"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "159-7",
+          "words": "Every election made by a taxpayer under subsection 159(4) or 159(6.1) or by the legal representative of a taxpayer under subsection 159(5) shall be made in prescribed form and on condition that, at the time of payment of any amount payment of which is deferred by the election, the taxpayer shall pay to the Receiver General interest on the amount at the prescribed rate in effect at the time the election was made, computed from the day on or before which the amount would, but for the election, have been required to be paid to the day of payment"
+        }
+      ]
+    },
+    {
+      "id": "cra-on-the-instalment-election",
+      "point": "CRA says, in the 2023 edition of its guide on returns for deceased persons, which it has since archived, that payment of part of the amount owing from the deemed disposition of capital property can be delayed, that CRA charges interest on any unpaid amount from the day after the due date, and that to delay payment the legal representative has to give CRA security for the amount owing and complete Form T2075, Election to Defer Payment of Income Tax.",
+      "passages": [
+        {
+          "source": "cra-t4011-2023",
+          "place": "page-33-p-13",
+          "words": "you can delay paying part of the amount owing from the deemed disposition of capital property. Remember that the CRA charges interest on any unpaid amount, from the day after the due date to the date you pay the amount in full"
+        },
+        {
+          "source": "cra-t4011-2023",
+          "place": "page-33-p-14",
+          "words": "If you want to delay payment, you will have to give the CRA security for the amount owing. You also have to complete Form T2075, Election to Defer Payment of Income Tax, under subsection 159(5) of the Income Tax Act by a Deceased Taxpayer’s Legal Representative or Trustee"
+        }
+      ]
+    },
+    {
+      "id": "clearance-certificate",
+      "point": "Before distributing property in their possession or control, a legal representative of a taxpayer, other than a trustee in bankruptcy, has to obtain a certificate from the Minister certifying that all amounts for which the taxpayer is or can reasonably be expected to become liable under the Act at or before the time of the distribution, and for the payment of which the representative is or can reasonably be expected to become liable in that capacity, have been paid or that security for their payment has been accepted. A representative who distributes property without the certificate is personally liable for the payment of those amounts to the extent of the value of the property distributed.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "159-2",
+          "words": "Every legal representative (other than a trustee in bankruptcy) of a taxpayer shall, before distributing to one or more persons any property in the possession or control of the legal representative acting in that capacity, obtain a certificate from the Minister, by applying for one in prescribed form, certifying that all amounts"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "159-2-a",
+          "words": "for which the taxpayer is or can reasonably be expected to become liable under this Act at or before the time the distribution is made"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "159-2-b",
+          "words": "for the payment of which the legal representative is or can reasonably be expected to become liable in that capacity"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "159-2-cont",
+          "words": "have been paid or that security for the payment thereof has been accepted by the Minister"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "159-3",
+          "words": "If a legal representative (other than a trustee in bankruptcy) of a taxpayer distributes to one or more persons property in the possession or control of the legal representative, acting in that capacity, without obtaining a certificate under subsection (2) in respect of the amounts referred to in that subsection"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "159-3-a",
+          "words": "the legal representative is personally liable for the payment of those amounts to the extent of the value of the property distributed"
+        }
+      ]
+    },
+    {
+      "id": "spouse-transfer",
+      "point": "Property that is transferred or distributed, as a consequence of the death, to the spouse or common-law partner of the person who died, resident in Canada, or to a trust created by the will that meets the Act’s conditions, is not treated as sold at fair market value if it can be shown within 36 months of the death that it has vested indefeasibly in the spouse, partner or trust.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-6",
+          "words": "Where any property of a taxpayer who was resident in Canada immediately before the taxpayer’s death that is a property to which subsection 70(5) would otherwise apply is, as a consequence of the death, transferred or distributed to"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-a",
+          "words": "the taxpayer’s spouse or common-law partner who was resident in Canada immediately before the taxpayer’s death"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-b",
+          "words": "a trust, created by the taxpayer’s will, that was resident in Canada immediately after the time the property vested indefeasibly in the trust and under which"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-cont",
+          "words": "if it can be shown, within the period ending 36 months after the death of the taxpayer"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-cont",
+          "words": "that the property has become vested indefeasibly in the spouse or common-law partner or trust"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-c",
+          "words": "paragraphs 70(5)(a) and 70(5)(b) do not apply in respect of the property"
+        }
+      ]
+    },
+    {
+      "id": "spouse-takes-the-cost",
+      "point": "Where the transfer to a spouse, a common-law partner or a spouse trust applies, the person who died is deemed to have disposed of the property immediately before the death for proceeds equal, for property other than depreciable property, to its adjusted cost base immediately before the death, and the spouse, partner or trust is deemed to have acquired it at the time of the death at a cost equal to those proceeds; an interest in a partnership has a rule of its own. CRA says that the spouse, partner or trust generally assumes the tax cost of the property, and that this is how the tax-deferred rollover is accomplished.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-d",
+          "words": "subject to paragraph 70(6)(d.1), the taxpayer shall be deemed to have, immediately before the taxpayer’s death, disposed of the property and received proceeds of disposition therefor equal to"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-d-ii",
+          "words": "in any other case, its adjusted cost base to the taxpayer immediately before the death"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-6-d-cont",
+          "words": "and the spouse or common-law partner or trust, as the case may be, shall be deemed to have acquired the property at the time of the death at a cost equal to those proceeds"
+        },
+        {
+          "source": "cra-folio-s6-f4-c1",
+          "place": "1.4",
+          "words": "the spouse, common-law partner, or spouse trust which acquires a capital property as a consequence of the taxpayer’s death generally assumes the taxpayer’s tax cost of the property"
+        },
+        {
+          "source": "cra-folio-s6-f4-c1",
+          "place": "1.4",
+          "words": "This is how the tax-deferred rollover of capital property under subsection 70(6) is accomplished"
+        }
+      ]
+    },
+    {
+      "id": "will-and-separation",
+      "point": "In Ontario, except when a contrary intention appears by the will, where the testator’s marriage is terminated by a judgment absolute of divorce or is declared a nullity after the will is made, a devise or bequest of a beneficial interest in property to the former spouse, an appointment of the former spouse as executor or trustee and the conferring of a power of appointment on the former spouse are revoked, and the will is construed as if the former spouse had predeceased the testator. The same applies on the death of the testator if the spouses are separated at that time. A spouse is considered to be separated if, before the death, one of four things happened, among them that they lived separate and apart as a result of the breakdown of their marriage for three years immediately before the death, or entered into a valid separation agreement, and if at the time of the death they were living separate and apart as a result of the breakdown of their marriage. The rule on separation applies where the thing happened on or after the day the amendment came into force, even if the will was made before that day; for the three years, the spouses must also have begun to live separate and apart on or after that day.",
+      "passages": [
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "17-2",
+          "words": "Except when a contrary intention appears by the will, where, after the testator makes a will, his or her marriage is terminated by a judgment absolute of divorce or is declared a nullity"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "17-2-a",
+          "words": "a devise or bequest of a beneficial interest in property to his or her former spouse"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "17-2-b",
+          "words": "an appointment of his or her former spouse as executor or trustee"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "17-2-c",
+          "words": "the conferring of a general or special power of appointment on his or her former spouse"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "17-2-cont",
+          "words": "are revoked and the will shall be construed as if the former spouse had predeceased the testator"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "17-3",
+          "words": "Subsection (2) applies, with necessary modifications, on the death of the testator, if the spouses are separated at the time of the testator’s death, as determined under subsection (4)"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "17-4",
+          "words": "A spouse is considered to be separated from the testator at the time of the testator’s death for the purposes of subsection (3), if"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "17-4-a",
+          "words": "before the testator’s death"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "17-4-a-i",
+          "words": "they lived separate and apart as a result of the breakdown of their marriage for a period of three years, if the period immediately preceded the death"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "17-4-a-ii",
+          "words": "they entered into an agreement that is a valid separation agreement under Part IV of the Family Law Act"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "17-4-b",
+          "words": "at the time of the testator’s death, they were living separate and apart as a result of the breakdown of their marriage"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "17-5",
+          "words": "Subsection (3) applies in respect of a separation if an event referred to in clause (4) (a) occurs on or after the day subsection 4 (2) of Schedule 9 to the Accelerating Access to Justice Act, 2021 came into force, even if the will was made before that day, except that in the case of subclause (4) (a) (i), the spouses must also have begun to live separate and apart on or after that day"
+        }
+      ]
+    },
+    {
+      "id": "intestacy-and-a-spouse",
+      "point": "In Ontario, where a person dies intestate in respect of property and is survived by a spouse and not by issue, the spouse is entitled to the property absolutely. Subject to a rule for a person who leaves a will for part of the property, where the person is survived by a spouse and issue and the property has a net value of more than the preferential share, the spouse is entitled to the preferential share absolutely, and after it to one-half of the residue where the person leaves one child and to one-third where the person leaves more than one. The preferential share is the amount prescribed by a regulation. These entitlements do not apply to a spouse who is separated from the person at the time of the death, as the Act determines it.",
+      "passages": [
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "44",
+          "words": "Where a person dies intestate in respect of property and is survived by a spouse and not survived by issue, the spouse is entitled to the property absolutely"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "45-2",
+          "words": "where a person dies intestate in respect of property having a net value of more than the preferential share and is survived by a spouse and issue, the spouse is entitled to the preferential share absolutely"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "45-5",
+          "words": "The preferential share is the amount prescribed by a regulation made under subsection (6)"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "46-1",
+          "words": "Where a person dies intestate in respect of property and leaves a spouse and one child, the spouse is entitled to one-half of the residue of the property after payment under section 45, if any"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "46-2",
+          "words": "Where a person dies intestate in respect of property and leaves a spouse and more than one child, the spouse is entitled to one-third of the residue of the property after payment under section 45, if any"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "43.1-1",
+          "words": "Any provision in this Part that provides for the entitlement of a person’s spouse to any of the person’s property does not apply with respect to the spouse if the spouses are separated at the time of the person’s death, as determined under subsection (2)"
+        }
+      ]
+    },
+    {
+      "id": "insurance-and-the-election",
+      "point": "Where a surviving spouse elects the entitlement under section 5 of Ontario’s Family Law Act and is the beneficiary of a policy of life insurance that was taken out on the life of the deceased spouse and owned by the deceased spouse, the amount of the payment, less any contingent tax liability in respect of it, is credited against the entitlement, and if the credit exceeds the entitlement the deceased spouse’s personal representative may recover the excess from the surviving spouse. That does not apply if the deceased spouse provided in a written designation, will or other written instrument that the surviving spouse shall receive the payment in addition to the entitlement.",
+      "passages": [
+        {
+          "source": "on-family-law-act",
+          "place": "6-6",
+          "words": "The rules in subsection (7) apply if a surviving spouse elects or has elected to receive an entitlement under section 5 and is"
+        },
+        {
+          "source": "on-family-law-act",
+          "place": "6-6-a",
+          "words": "the beneficiary of a policy of life insurance, as defined in the Insurance Act, that was taken out on the life of the deceased spouse and owned by the deceased spouse"
+        },
+        {
+          "source": "on-family-law-act",
+          "place": "6-7-1",
+          "words": "The amount of every payment and the value of every property or portion of property described in that subsection, less any contingent tax liability in respect of the payment, property or portion of property, shall be credited against the surviving spouse’s entitlement under section 5"
+        },
+        {
+          "source": "on-family-law-act",
+          "place": "6-7-2",
+          "words": "If the total amount of the credit under paragraph 1 exceeds the entitlement under section 5, the deceased spouse’s personal representative may recover the excess amount from the surviving spouse"
+        },
+        {
+          "source": "on-family-law-act",
+          "place": "6-7-3",
+          "words": "Paragraphs 1 and 2 do not apply in respect of a payment, property or portion of property if"
+        },
+        {
+          "source": "on-family-law-act",
+          "place": "6-7-3-i",
+          "words": "the deceased spouse provided in a written designation, will or other written instrument, as the case may be, that the surviving spouse shall receive the payment, property or portion of property in addition to the entitlement under section 5"
+        }
+      ]
+    },
+    {
+      "id": "support-of-dependants",
+      "point": "In Ontario, where a deceased has not made adequate provision for the proper support of his or her dependants, the court, on application, may order that such provision as it considers adequate be made out of the estate. Subject to section 71 of the Act, for that purpose the capital value of certain transactions effected by the deceased before death is included as testamentary dispositions and deemed to be part of the net estate; among them are any amount payable under a policy of insurance effected on the life of the deceased and owned by him or her, any amount payable on the death of the deceased under a policy of group insurance, and any amount payable under a designation of beneficiary under Part III of the Act.",
+      "passages": [
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "58-1",
+          "words": "Where a deceased, whether testate or intestate, has not made adequate provision for the proper support of his dependants or any of them, the court, on application, may order that such provision as it considers adequate be made out of the estate of the deceased for the proper support of the dependants or any of them"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "72-1",
+          "words": "Subject to section 71, for the purpose of this Part, the capital value of the following transactions effected by a deceased before his or her death, whether benefitting his or her dependant or any other person, shall be included as testamentary dispositions as of the date of the death of the deceased and shall be deemed to be part of his or her net estate for purposes of ascertaining the value of his or her estate"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "72-1-f",
+          "words": "any amount payable under a policy of insurance effected on the life of the deceased and owned by him or her"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "72-1-f.1",
+          "words": "any amount payable on the death of the deceased under a policy of group insurance"
+        },
+        {
+          "source": "on-succession-law-reform-act",
+          "place": "72-1-g",
+          "words": "any amount payable under a designation of beneficiary under Part III"
+        }
+      ]
+    },
+    {
+      "id": "estate-administration-tax",
+      "point": "Ontario’s estate administration tax is payable by the estate of a deceased person immediately upon the issuance of an estate certificate. For a certificate applied for on or after January 1, 2020, an estate is exempt if its value does not exceed $50,000, and the tax is $15 for each $1,000 or part thereof by which the value of the estate exceeds $50,000. The value of the estate is the value required to be disclosed under section 32 of the Estates Act of all the property that belonged to the deceased person at the time of the death, less the actual value of any encumbrance on real property that is included in it.",
+      "passages": [
+        {
+          "source": "on-estate-administration-tax-act",
+          "place": "2-1",
+          "words": "A tax determined in accordance with this section is payable to the Crown in right of Ontario by the estate of a deceased person immediately upon the issuance of an estate certificate"
+        },
+        {
+          "source": "on-estate-administration-tax-act",
+          "place": "2-2",
+          "words": "An estate is exempt from tax under this Act if"
+        },
+        {
+          "source": "on-estate-administration-tax-act",
+          "place": "2-2-b",
+          "words": "the value of the estate does not exceed $50,000 and the application for an estate certificate in respect of the estate is made on or after January 1, 2020"
+        },
+        {
+          "source": "on-estate-administration-tax-act",
+          "place": "2-6.1",
+          "words": "The amount of tax payable upon the issuance of an estate certificate for which application is made on or after January 1, 2020 is $15 for each $1,000 or part thereof by which the value of the estate exceeds $50,000"
+        },
+        {
+          "source": "on-estate-administration-tax-act",
+          "place": "1-1-value-of-the-estate",
+          "words": "“value of the estate” means the value which is required to be disclosed under section 32 of the Estates Act (or a predecessor thereof) of all the property that belonged to the deceased person at the time of his or her death less the actual value of any encumbrance on real property that is included in the property of the deceased person"
+        }
+      ]
+    },
+    {
+      "id": "what-the-estate-value-takes-in",
+      "point": "Ontario’s Ministry of Finance says that no estate administration tax is owed if an estate certificate is not applied for or is not issued. Among the assets it lists to include in the value of the estate are business interests, and insurance if the proceeds are left to the estate; among those not to include is insurance that will be paid to a named beneficiary. It says that where the deceased had multiple wills and the court issues a certificate limited to the assets referred to in the will, only assets included in that will can be included in the value of the estate.",
+      "passages": [
+        {
+          "source": "on-page-estate-administration-tax",
+          "place": "about-the-estate-administration-tax-p-3",
+          "words": "If an estate certificate is not applied for or is not issued, no tax is owed"
+        },
+        {
+          "source": "on-page-estate-administration-tax",
+          "place": "assets-to-include-item-6-item-3",
+          "words": "business interests"
+        },
+        {
+          "source": "on-page-estate-administration-tax",
+          "place": "assets-to-include-item-6-item-4",
+          "words": "insurance, if proceeds are left to the estate"
+        },
+        {
+          "source": "on-page-estate-administration-tax",
+          "place": "assets-not-to-include-item",
+          "words": "insurance that will be paid to a named beneficiary"
+        },
+        {
+          "source": "on-page-estate-administration-tax",
+          "place": "when-the-value-of-the-estate-is-based-on-assets-limited-to-a-p",
+          "words": "If the deceased had multiple wills and the court issues a Certificate of Appointment of Estate Trustee with a Will Limited to the Assets Referred to in the Will, only assets included in that specific will can be included in the value of the estate"
+        }
+      ]
+    },
+    {
+      "id": "death-benefit",
+      "point": "The Act taxes a policyholder on a disposition of an interest in a life insurance policy. A payment under a life insurance policy in consequence of the death of a person whose life was insured is not a disposition when the policy is an exempt policy or was last acquired before December 2, 1982.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "148-1",
+          "words": "There shall be included in computing the income for a taxation year of a policyholder in respect of the disposition of an interest in a life insurance policy"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-cont",
+          "words": "but does not include"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j",
+          "words": "a payment under a life insurance policy (other than an annuity contract) that"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-i",
+          "words": "was last acquired before December 2, 1982, or"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-ii",
+          "words": "is an exempt policy"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-cont",
+          "words": "in consequence of the death of any person whose life was insured under the policy"
+        }
+      ]
+    },
+    {
+      "id": "insurable-interest",
+      "point": "In Ontario a contract of life insurance is void if the insured has no insurable interest at the time it would take effect, unless it is a contract of group insurance or the person whose life is insured has consented in writing.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "178-1",
+          "words": "where at the time a contract would otherwise take effect the insured has no insurable interest, the contract is void"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2",
+          "words": "A contract is not void for lack of insurable interest,"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2-a",
+          "words": "if it is a contract of group insurance; or"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2-b",
+          "words": "if the person whose life is insured has consented in writing to the insurance being placed on his or her life"
+        }
+      ]
+    },
+    {
+      "id": "insurable-interest-own-life-and-family",
+      "point": "In Ontario a natural person has an insurable interest in his or her own life and in the lives of, among others, the person’s child or grandchild and the person’s spouse.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "179",
+          "words": "a person, in this section called the “primary person”, has an insurable interest"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-a",
+          "words": "in the case of a primary person who is a natural person, in his or her own life and in the lives of"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-a-i",
+          "words": "the primary person’s child or grandchild"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-a-ii",
+          "words": "the primary person’s spouse"
+        }
+      ]
+    },
+    {
+      "id": "insurable-interest-of-a-corporation",
+      "point": "A person that is not a natural person, a corporation for one, has an insurable interest in the lives of its directors, officers and employees, and of a person in the duration of whose life it has a pecuniary interest.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "179-b",
+          "words": "in the case of a primary person that is not a natural person, in the lives of,"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-b-i",
+          "words": "a director, officer or employee of the primary person"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-b-ii",
+          "words": "a person in the duration of whose life the primary person has a pecuniary interest"
+        }
+      ]
+    },
+    {
+      "id": "beneficiary-designation",
+      "point": "In Ontario an insured may, in a contract or by a declaration, designate the insured, the insured’s personal representative or a beneficiary as one to whom or for whose benefit insurance money is to be payable, and a designation in favour of the “estate” of the insured is deemed to be a designation of the personal representative. The insured may from time to time alter or revoke the designation by a declaration, unless a beneficiary has been designated irrevocably. That is done in the contract, or by a declaration, other than one that is part of a will, filed with the insurer at its head or principal office in Canada during the lifetime of the person whose life is insured. The insured then may not alter or revoke the designation without the consent of the beneficiary while the beneficiary is living, and the insurance money is not subject to the control of the insured or to the claims of the insured’s creditors and does not form part of the insured’s estate. A designation that purports to be irrevocable in a will, or in a declaration that is not so filed, has the same effect as if it had not been made irrevocable. Subject to the Authority’s rules, an insurer may restrict or exclude in a contract the right to designate.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "190-1",
+          "words": "an insured may in a contract or by a declaration designate the insured, the insured’s personal representative or a beneficiary as one to whom or for whose benefit insurance money is to be payable"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "190-3",
+          "words": "A designation in favour of the “heirs”, “next of kin” or “estate” of the insured, or the use of words of like import in a designation, shall be deemed to be a designation of the personal representative of the insured"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "190-2",
+          "words": "Subject to section 191, the insured may from time to time alter or revoke the designation by a declaration"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "191-1",
+          "words": "An insured may in a contract, or by a declaration other than a declaration that is part of a will, filed with the insurer at its head or principal office in Canada during the lifetime of the person whose life is insured, designate a beneficiary irrevocably, and in that event the insured, while the beneficiary is living, may not alter or revoke the designation without the consent of the beneficiary and the insurance money is not subject to the control of the insured, is not subject to the claims of the insured’s creditor and does not form part of the insured’s estate"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "191-2",
+          "words": "Where the insured purports to designate a beneficiary irrevocably in a will or in a declaration that is not filed as provided in subsection (1), the designation has the same effect as if the insured had not purported to make it irrevocable"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "190-4",
+          "words": "Subject to the Authority rules, an insurer may restrict or exclude in a contract the right of an insured to designate persons to whom or for whose benefit insurance money is to be payable"
+        }
+      ]
+    },
+    {
+      "id": "insurance-money-and-creditors",
+      "point": "In Ontario’s rules for life insurance, the insured is the person who makes the contract with the insurer (group insurance aside), and a beneficiary is a person, other than the insured or the insured’s personal representative, to whom or for whose benefit the insurance money is made payable. Where a beneficiary is designated, the insurance money is, from the event on which it becomes payable, not part of the estate of the insured and not subject to the claims of the creditors of the insured. While a designation in favour of a spouse, child, grandchild or parent of a person whose life is insured is in effect, the rights and interests of the insured in the insurance money and in the contract are exempt from execution or seizure.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "171-1-insured-b",
+          "words": "in all other cases, means the person who makes a contract with an insurer"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "171-1-beneficiary",
+          "words": "means a person, other than the insured or the insured’s personal representative, to whom or for whose benefit insurance money is made payable in a contract or by a declaration"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "196-1",
+          "words": "Where a beneficiary is designated, the insurance money, from the time of the happening of the event upon which the insurance money becomes payable, is not part of the estate of the insured and is not subject to the claims of the creditors of the insured"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "196-2",
+          "words": "While a designation in favour of a spouse, child, grandchild or parent of a person whose life is insured, or any of them, is in effect, the rights and interests of the insured in the insurance money and in the contract are exempt from execution or seizure"
+        }
+      ]
+    },
+    {
+      "id": "insurance-in-the-account",
+      "point": "A corporation’s capital dividend account takes in the proceeds of a life insurance policy that the corporation receives in consequence of a death (for a policy it was not a beneficiary of on or before June 28, 1982, an LIA policy is left out), and only to the extent that those proceeds exceed the total of amounts that include the adjusted cost basis of the policy immediately before the death.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account",
+          "words": "capital dividend account of a corporation at any particular time means the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d",
+          "words": "the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-i",
+          "words": "all amounts each of which is the proceeds of a life insurance policy of which the corporation was a beneficiary on or before June 28, 1982 received by the corporation in the period and after 1971 in consequence of the death of any person, and"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-ii",
+          "words": "all amounts each of which is the proceeds of a life insurance policy (other than an LIA policy) of which the corporation was not a beneficiary on or before June 28, 1982 received by the corporation in the period and after May 23, 1985 in consequence of the death of any person"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-cont",
+          "words": "exceeds the total of all amounts each of which is"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-iii",
+          "words": "the adjusted cost basis (in this paragraph as defined in subsection 148(9)), immediately before the death, of"
+        }
+      ]
+    },
+    {
+      "id": "cost-basis-of-any-policyholder",
+      "point": "For a death after March 21, 2016, the adjusted cost basis taken off the proceeds is that of a policyholder’s interest in the policy, whether or not the corporation that receives the proceeds was the policyholder.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-iii-b",
+          "words": "if the death occurs after March 21, 2016, a policyholder’s interest in a policy referred to in subparagraph (i) or (ii)"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.60.1",
+          "words": "It is the adjusted cost basis (defined in subsection 148(9)), immediately before the death, of a policyholder’s interest in the policy, whether or not the corporation was the policyholder"
+        }
+      ]
+    },
+    {
+      "id": "capital-dividend-election",
+      "point": "When a dividend becomes payable by a private corporation and the corporation elects in respect of the full amount of the dividend, in the prescribed manner and form, at or before the time the dividend becomes payable or the first day on which any part of it was paid if that is earlier, the dividend is deemed to be a capital dividend to the extent of the corporation’s capital dividend account immediately before that time, and no part of it is included in a shareholder’s income.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "83-2",
+          "words": "Where at any particular time after 1971 a dividend becomes payable by a private corporation to shareholders of any class of shares of its capital stock and the corporation so elects in respect of the full amount of the dividend, in prescribed manner and prescribed form and at or before the particular time or the first day on which any part of the dividend was paid if that day is earlier than the particular time, the following rules apply"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2-a",
+          "words": "the dividend shall be deemed to be a capital dividend to the extent of the corporation’s capital dividend account immediately before the particular time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2-b",
+          "words": "no part of the dividend shall be included in computing the income of any shareholder of the corporation"
+        }
+      ]
+    },
+    {
+      "id": "election-above-the-account",
+      "point": "When a corporation has elected on the full amount of a dividend and that amount is more than the part deemed to be a capital dividend, the corporation has to pay a tax of 3/5 of the excess at the time of the election.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "184-2",
+          "words": "If a corporation has elected in accordance with subsection 83(2), 130.1(4) or 131(1) in respect of the full amount of any dividend payable by it on shares of any class of its capital stock"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "184-2",
+          "words": "the full amount of the original dividend exceeds the portion of the original dividend deemed by that subsection to be a capital dividend"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "184-2",
+          "words": "the corporation shall, at the time of the election, pay a tax under this Part equal to 3/5 of the excess"
+        }
+      ]
+    },
+    {
+      "id": "taxable-dividend-in-income",
+      "point": "A taxable dividend is a dividend other than, among others, one on which the corporation paying it elected under subsection 83(2). Amounts received from corporations resident in Canada as taxable dividends are brought into the income of the taxpayer who receives them, as subsection 82(1) provides.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-taxable-dividend",
+          "words": "taxable dividend means a dividend other than"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-taxable-dividend-a",
+          "words": "a dividend in respect of which the corporation paying the dividend has elected in accordance with subsection 83(1) as it read prior to 1979 or in accordance with subsection 83(2)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "82-1",
+          "words": "In computing the income of a taxpayer for a taxation year, there shall be included the total of the following amounts"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "82-1-a-i",
+          "words": "received by the taxpayer in the taxation year from corporations resident in Canada as, on account of, in lieu of payment of or in satisfaction of, taxable dividends"
+        }
+      ]
+    },
+    {
+      "id": "passive-income-and-the-business-limit",
+      "point": "A Canadian-controlled private corporation’s business limit for a taxation year is its business limit otherwise determined less the greater of two amounts. One of the two turns on investment income: it is the limit the corporation would otherwise have, divided by $500,000 and multiplied by five times the amount by which the adjusted aggregate investment income of the corporation, and of any corporation associated with it in the year, for their taxation years that ended in the preceding calendar year exceeds $50,000.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1",
+          "words": "a Canadian-controlled private corporation’s business limit for a particular taxation year ending in a calendar year is the amount, if any, by which its business limit otherwise determined for the particular taxation year exceeds the greater of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1-b-formula",
+          "words": "D/$500,000 × 5(E − $50,000)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1-b-formula-d",
+          "words": "is the amount determined for A in paragraph (a)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1-a-formula-a",
+          "words": "is the amount that would, but for this subsection, be the corporation’s business limit for the particular taxation year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1-b-formula-e",
+          "words": "is the total of all amounts each of which is the adjusted aggregate investment income of the corporation, or of any corporation with which it is associated at any time in the particular taxation year, for each taxation year of the corporation, or associated corporation, as the case may be, that ended in the preceding calendar year"
+        }
+      ]
+    },
+    {
+      "id": "buy-back-is-a-dividend",
+      "point": "When a corporation resident in Canada redeems, acquires or cancels its own shares (otherwise than in a transaction that subsection 84(2) describes), the amount it pays above the paid-up capital of those shares is deemed to be a dividend, received by each person who held the shares.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "84-3",
+          "words": "Where at any time after December 31, 1977 a corporation resident in Canada has redeemed, acquired or cancelled in any manner whatever (otherwise than by way of a transaction described in subsection 84(2)) any of the shares of any class of its capital stock"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-3-a",
+          "words": "the corporation shall be deemed to have paid at that time a dividend on a separate class of shares comprising the shares so redeemed, acquired or cancelled equal to the amount, if any, by which the amount paid by the corporation on the redemption, acquisition or cancellation, as the case may be, of those shares exceeds the paid-up capital in respect of those shares immediately before that time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-3-b",
+          "words": "a dividend shall be deemed to have been received at that time by each person who held any of the shares of that separate class at that time"
+        }
+      ]
+    },
+    {
+      "id": "estate-loss-carried-back",
+      "point": "When the legal representative of a graduated rate estate disposes of capital property of the estate in one of its first three taxation years and the capital losses of that year exceed its capital gains, the representative can elect that capital losses of the estate, up to that excess, be treated as capital losses of the person who died in that person’s last taxation year and not as losses of the estate. The election is made in the prescribed form and manner by the estate’s filing-due date for that year.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "164-6",
+          "words": "If in the course of administering the graduated rate estate of a taxpayer, the taxpayer’s legal representative has, in a taxation year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "164-6",
+          "words": "that is within the first three taxation years of the estate"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "164-6-a",
+          "words": "disposed of capital property of the estate so that the total of all amounts each of which is a capital loss from the disposition of a property in the particular year exceeds the total of all amounts each of which is a capital gain from the disposition of a property in the particular year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "164-6-c",
+          "words": "such parts of one or more capital losses of the estate from the disposition of properties in the particular year (the total of which is not to exceed the excess referred to in paragraph (a)) as the legal representative so elects, in prescribed form and manner on or before the filing-due date for the particular taxation year of the estate, are deemed (except for the purpose of subsection 112(3) and this paragraph) to be capital losses of the deceased taxpayer from the disposition of the properties by the taxpayer in the taxpayer’s last taxation year and not to be capital losses of the estate from the disposition of those properties"
+        }
+      ]
+    },
+    {
+      "id": "graduated-rate-estate",
+      "point": "The graduated rate estate of an individual, at any time, is the estate that arose on and as a consequence of the individual’s death if that time is no more than 36 months after the death, the estate is at that time a testamentary trust, the individual’s Social Insurance Number is provided in the estate’s returns of income, the estate designates itself as the graduated rate estate of the individual in its return of income for its first taxation year that ends after 2015, and no other estate designates itself as the graduated rate estate of the individual.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-graduated-rate-estate",
+          "words": "graduated rate estate, of an individual at any time, means the estate that arose on and as a consequence of the individual’s death if"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-graduated-rate-estate-a",
+          "words": "that time is no more than 36 months after the death"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-graduated-rate-estate-b",
+          "words": "the estate is at that time a testamentary trust"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-graduated-rate-estate-c",
+          "words": "the individual’s Social Insurance Number (or if the individual had not, before the death, been assigned a Social Insurance Number, such other information as is acceptable to the Minister) is provided in the estate’s return of income under Part I for the taxation year that includes that time and for each of its earlier taxation years that ended after 2015"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-graduated-rate-estate-d",
+          "words": "the estate designates itself as the graduated rate estate of the individual in its return of income under Part I for its first taxation year that ends after 2015"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "248-1-graduated-rate-estate-e",
+          "words": "no other estate designates itself as the graduated rate estate of the individual in a return of income under Part I for a taxation year that ends after 2015"
+        }
+      ]
+    },
+    {
+      "id": "sale-to-a-related-corporation",
+      "point": "Where, after May 22, 1985, a taxpayer resident in Canada, other than a corporation, disposes of shares of a corporation resident in Canada that are capital property of the taxpayer to another corporation with which the taxpayer does not deal at arm’s length, and immediately after the disposition the corporation whose shares were disposed of would be connected with the purchaser corporation, a dividend is deemed to be paid to the taxpayer by the purchaser corporation at the time of the disposition. The dividend is the amount by which the increase in paid-up capital from any new shares the purchaser issues, together with the fair market value of any other consideration the taxpayer receives, exceeds the greater of the paid-up capital of the shares disposed of and, subject to two paragraphs of subsection 84.1(2), their adjusted cost base to the taxpayer, together with the reduction of paid-up capital that paragraph 84.1(1)(a) requires. For this section, the adjusted cost base of a share that the taxpayer acquired after 1971 from a person with whom the taxpayer was not dealing at arm’s length is reduced by, among other amounts, the amount determined after 1984 under subparagraph 40(1)(a)(i), the subparagraph that works out a gain, in respect of a previous disposition of the share by the taxpayer or by an individual with whom the taxpayer did not deal at arm’s length, or such lesser amount as the taxpayer establishes to be the amount in respect of which a deduction under section 110.6 was claimed. Where subsection 84.1(2.31) or (2.32) applies to a disposition, the taxpayer and the purchaser corporation are deemed to deal with each other at arm’s length; those subsections set conditions of their own, which this point does not state.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1",
+          "words": "Where after May 22, 1985 a taxpayer resident in Canada (other than a corporation) disposes of shares that are capital property of the taxpayer (in this section referred to as the “subject shares”) of any class of the capital stock of a corporation resident in Canada (in this section referred to as the “subject corporation”) to another corporation (in this section referred to as the “purchaser corporation”) with which the taxpayer does not deal at arm’s length and, immediately after the disposition, the subject corporation would be connected (within the meaning assigned by subsection 186(4) if the references therein to “payer corporation” and to “particular corporation” were read as “subject corporation” and “purchaser corporation” respectively) with the purchaser corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b",
+          "words": "for the purposes of this Act, a dividend shall be deemed to be paid to the taxpayer by the purchaser corporation and received by the taxpayer from the purchaser corporation at the time of the disposition in an amount determined by the formula"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula",
+          "words": "(A + D) - (E + F)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula-a",
+          "words": "is the increase, if any, determined without reference to this section as it applies to the acquisition of the subject shares, in the paid-up capital in respect of all shares of the capital stock of the purchaser corporation as a result of the issue of the new shares"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula-d",
+          "words": "is the fair market value, immediately after the disposition, of any consideration (other than the new shares) received by the taxpayer from the purchaser corporation for the subject shares"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula-e",
+          "words": "is the greater of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula-e-i",
+          "words": "the paid-up capital, immediately before the disposition, in respect of the subject shares"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula-e-ii",
+          "words": "subject to paragraphs 84.1(2)(a) and 84.1(2)(a.1), the adjusted cost base to the taxpayer, immediately before the disposition, of the subject shares"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-1-b-formula-f",
+          "words": "is the total of all amounts each of which is an amount required to be deducted by the purchaser corporation under paragraph 84.1(1)(a) in computing the paid-up capital in respect of any class of shares of its capital stock by virtue of the acquisition of the subject shares"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-2-a.1",
+          "words": "where a share disposed of by a taxpayer was acquired by the taxpayer after 1971 from a person with whom the taxpayer was not dealing at arm’s length, was a share substituted for such a share or was a share substituted for a share owned by the taxpayer at the end of 1971, the adjusted cost base to the taxpayer of the share at any time shall be deemed to be the amount, if any, by which its adjusted cost base to the taxpayer, otherwise determined, exceeds the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-2-a.1-ii",
+          "words": "the total of all amounts each of which is an amount determined after 1984 under subparagraph 40(1)(a)(i) in respect of a previous disposition of the share or a share for which the share was substituted (or such lesser amount as is established by the taxpayer to be the amount in respect of which a deduction under section 110.6 was claimed) by the taxpayer or an individual with whom the taxpayer did not deal at arm’s length"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84.1-2-e",
+          "words": "notwithstanding any other paragraph in this subsection, if this paragraph applies because of subsection (2.31) or (2.32) to a disposition of subject shares by a taxpayer to a purchaser corporation, the taxpayer and the purchaser corporation are deemed to deal with each other at arm’s length at the time of the disposition of the subject shares"
+        }
+      ]
+    },
+    {
+      "id": "distribution-on-winding-up",
+      "point": "Where funds or property of a corporation resident in Canada have been distributed or otherwise appropriated in any manner whatever to or for the benefit of the shareholders of a class of its shares, on the winding-up, discontinuance or reorganization of its business, the corporation is deemed to have paid a dividend on the shares of that class equal to the amount by which the funds or property distributed or appropriated exceed the amount by which the paid-up capital of those shares is reduced, and each person who held the shares is deemed to have received a proportionate part of it.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "84-2",
+          "words": "Where funds or property of a corporation resident in Canada have at any time after March 31, 1977 been distributed or otherwise appropriated in any manner whatever to or for the benefit of the shareholders of any class of shares in its capital stock, on the winding-up, discontinuance or reorganization of its business, the corporation shall be deemed to have paid at that time a dividend on the shares of that class equal to the amount, if any, by which"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-2-a",
+          "words": "the amount or value of the funds or property distributed or appropriated, as the case may be"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-2-cont",
+          "words": "exceeds"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-2-b",
+          "words": "the amount, if any, by which the paid-up capital in respect of the shares of that class is reduced on the distribution or appropriation, as the case may be"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "84-2-cont-2",
+          "words": "and a dividend shall be deemed to have been received at that time by each person who held any of the issued shares at that time equal to that proportion of the amount of the excess that the number of the shares of that class held by the person immediately before that time is of the number of the issued shares of that class outstanding immediately before that time"
+        }
+      ]
+    }
+  ]
+}

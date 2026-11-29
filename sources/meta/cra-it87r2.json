@@ -1,0 +1,30 @@
+{
+  "id": "cra-it87r2",
+  "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it87r2/archived-policyholders-income-life-insurance-policies.html",
+  "title": "IT-87R2 Policyholders' Income from Life Insurance Policies",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "ARCHIVED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "general-tax"
+  ],
+  "currency_note": "We have archived this page and will not be updating it. You can use it for research or reference.",
+  "covers": "Archived bulletin on how policyholders report income from life insurance policies (accrual rules, dispositions, policy loans, exempt policies). Relevant to corporate-owned policies and policy gains.",
+  "key_passages": [],
+  "must_contain": [
+    "We have archived this page and will not be updating it",
+    "Policyholders"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it87r2/archived-policyholders-income-life-insurance-policies.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 19:05:32 GMT",
+  "bytes": 56783,
+  "sha256": "a702b764ee84b0479830b5a113719fff107caf05486a21424a5fc590f2c2ddc7",
+  "retrieved_at": "2026-11-12T19:34:35.211Z",
+  "file": "sources/raw/cra-it87r2.html"
+}

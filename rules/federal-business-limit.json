@@ -1,0 +1,25 @@
+{
+  "id": "federal-business-limit",
+  "versions": [
+    {
+      "id": "from-2009",
+      "status": "ENACTED",
+      "effective_from": "2009-01-01",
+      "effective_to": null,
+      "figures": { "limit": "500000" },
+      "claim": {
+        "statement": "A corporation’s business limit for a taxation year is $500,000, unless it is associated in the year with one or more other Canadian-controlled private corporations (Income Tax Act, s. 125(2)). The $500,000 applies to the 2009 and subsequent taxation years; for a 2009 or 2010 taxation year that began before 2009 it is read as a blend of $400,000 and $500,000 by the days of the year before 2009 and after 2008 (S.C. 2009, c. 2, s. 39(1) and (5)).",
+        "type": "TAX",
+        "topics": ["general-tax", "corporate-surplus"],
+        "as_of": "2026-11-14",
+        "passages": [
+          { "source": "ca-ita-full", "place": "125-2", "words": "a corporation’s business limit for a taxation year is $500,000 unless the corporation is associated in the taxation year with one or more other Canadian-controlled private corporations" },
+          { "source": "ca-sc-2009-c2", "place": "r.s.-c.-1-5th-supp.-income-tax-act-item-117", "words": "Subsection 125(2) of the Act is replaced by the following:" },
+          { "source": "ca-sc-2009-c2", "place": "r.s.-c.-1-5th-supp.-income-tax-act-item-121", "words": "Subsection (1) applies to the 2009 and subsequent taxation years except that, for a 2009 or 2010 taxation year that began before 2009, the reference in subsection 125(2) of the Act, as enacted by subsection (1), to “$500,000” shall be read as a reference to the total of" },
+          { "source": "ca-sc-2009-c2", "place": "r.s.-c.-1-5th-supp.-income-tax-act-item-121-item", "words": "that proportion of $400,000 that the number of days in the taxation year that are before 2009 is of the number of days in the taxation year" },
+          { "source": "ca-sc-2009-c2", "place": "r.s.-c.-1-5th-supp.-income-tax-act-item-121-item-2", "words": "that proportion of $500,000 that the number of days in the taxation year that are after 2008 is of the number of days in the taxation year" }
+        ]
+      }
+    }
+  ]
+}

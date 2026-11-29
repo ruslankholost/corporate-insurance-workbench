@@ -1,0 +1,31 @@
+{
+  "id": "ca-budget-2025-annex1",
+  "url": "https://budget.canada.ca/2025/report-rapport/anx1-en.html",
+  "title": "Annex 1: Details of economic and fiscal projections, Budget 2025",
+  "publisher": "Department of Finance Canada (budget.canada.ca)",
+  "publisher_group": "Finance Canada",
+  "authority_level": "B2_REGULATOR",
+  "status": "PROPOSED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "corporate-surplus"
+  ],
+  "currency_note": "",
+  "covers": "Budget 2025 fiscal table footnote stating that the cancellation of the capital gains tax increase includes cancellation of the Canadian Entrepreneurs' Incentive and of the AMT resource expense proposal. The only Budget 2025 page found that names the Incentive cancellation.",
+  "key_passages": [
+    "footnote 3 to the measures table: cancelling the proposed capital gains tax increase includes the Canadian Entrepreneurs' Incentive"
+  ],
+  "must_contain": [
+    "cancellation of the proposed increase in the capital gains inclusion rate"
+  ],
+  "final_url": "https://budget.canada.ca/2025/report-rapport/anx1-en.html",
+  "content_type": "text/html",
+  "last_modified": "Mon, 04 May 2026 15:50:48 GMT",
+  "bytes": 323165,
+  "sha256": "3615150ea7ad99283a848baf4904dd5d6e4bc2d9aa72f0a24329d5621d491126",
+  "retrieved_at": "2026-11-12T19:36:59.355Z",
+  "file": "sources/raw/ca-budget-2025-annex1.html"
+}

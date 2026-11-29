@@ -1,0 +1,28 @@
+{
+  "publisher": "Financial Services Regulatory Authority of Ontario (FSRA)",
+  "publisher_group": "FSRA",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "id": "reg-fsra-ftc-guidance",
+  "url": "https://www.fsrao.ca/regulation/guidance/fair-treatment-customers-insurance",
+  "title": "Fair Treatment of Customers in Insurance (Approach No. GR0008APP)",
+  "status": "CURRENT",
+  "currency_note": "Approach No. GR0008APP Active. Effective date: January 1, 2021",
+  "covers": "FSRA's approach confirming it uses the CCIR/CISRO fair treatment of customers guidance to supervise insurers and intermediaries.",
+  "must_contain": [
+    "This Approach confirms that"
+  ],
+  "final_url": "https://www.fsrao.ca/regulation/guidance/fair-treatment-customers-insurance",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 71398,
+  "sha256": "769d8f5cbfee0b76c422a61f9610112fa4ee80f57da6efda140d6d1df0bb15c5",
+  "retrieved_at": "2026-11-12T20:44:14.662Z",
+  "file": "sources/raw/reg-fsra-ftc-guidance.html"
+}

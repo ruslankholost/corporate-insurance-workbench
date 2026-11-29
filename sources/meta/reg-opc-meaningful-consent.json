@@ -1,0 +1,27 @@
+{
+  "id": "reg-opc-meaningful-consent",
+  "url": "https://www.priv.gc.ca/en/privacy-topics/collecting-personal-information/consent/gl_omc_201805/",
+  "title": "OPC: Guidelines for obtaining meaningful consent",
+  "publisher": "Office of the Privacy Commissioner of Canada (OPC)",
+  "publisher_group": "OPC",
+  "authority_level": "B2_REGULATOR",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "currency_note": "Date modified: 2025-08-11",
+  "covers": "OPC guidelines on obtaining meaningful consent under PIPEDA, including express versus implied consent and sensitive information. Applies to how an agent collects client and prospect data.",
+  "must_contain": [
+    "Guidelines for obtaining meaningful consent"
+  ],
+  "final_url": "https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/appropriate-handling-of-personal-information/collecting-personal-information-and-consent/consent/gl_omc_201805/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 65398,
+  "sha256": "fe463a15e95bd70ef8527bbffa2ca902bdfa1fc8e3edea1e5261a87639a48fc4",
+  "retrieved_at": "2026-11-12T19:40:52.020Z",
+  "file": "sources/raw/reg-opc-meaningful-consent.html"
+}

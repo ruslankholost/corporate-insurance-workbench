@@ -1,0 +1,27 @@
+{
+  "id": "reg-opc-pipeda-in-brief",
+  "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_brief/",
+  "title": "OPC: PIPEDA requirements in brief",
+  "publisher": "Office of the Privacy Commissioner of Canada (OPC)",
+  "publisher_group": "OPC",
+  "authority_level": "B2_REGULATOR",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "currency_note": "Date modified: 2024-05-01",
+  "covers": "One-page summary of PIPEDA responsibilities, who it applies to, provincial laws and information that crosses borders.",
+  "must_contain": [
+    "PIPEDA requirements in brief"
+  ],
+  "final_url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_brief/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 29890,
+  "sha256": "54473a133f4396184c3f830bc3b1fdc28697c47cfe4dbf0366551d82476b823f",
+  "retrieved_at": "2026-11-12T19:40:39.964Z",
+  "file": "sources/raw/reg-opc-pipeda-in-brief.html"
+}

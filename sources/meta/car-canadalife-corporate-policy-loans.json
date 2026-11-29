@@ -1,0 +1,24 @@
+{
+  "id": "car-canadalife-corporate-policy-loans",
+  "url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/articles/cash-value/corporate-policy-loans-cl-en.pdf",
+  "title": "Accessing cash value from a corporate-owned life insurance policy using policy loans",
+  "publisher": "Canada Life (Tax and Estate Planning Group)",
+  "publisher_group": "Canada Life",
+  "authority_level": "C2_CARRIER",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus"
+  ],
+  "currency_note": "current as of October 2021",
+  "covers": "Canada Life article on policy loan tax treatment for a corporate-owned policy.",
+  "final_url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/articles/cash-value/corporate-policy-loans-cl-en.pdf",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 162083,
+  "sha256": "ab4252935dd79ebe7e4cb98d170d0d80729f952ae8204d79d0921e0f84a33ef3",
+  "retrieved_at": "2026-11-12T19:36:21.571Z",
+  "file": "sources/raw/car-canadalife-corporate-policy-loans.pdf"
+}

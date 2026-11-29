@@ -1,0 +1,27 @@
+{
+  "id": "reg-opc-ai-privacy-business",
+  "url": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/ai_business/",
+  "title": "OPC: AI, privacy, and your business",
+  "publisher": "Office of the Privacy Commissioner of Canada (OPC)",
+  "publisher_group": "OPC",
+  "authority_level": "B2_REGULATOR",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "currency_note": "Date modified: 2025-05-06",
+  "covers": "OPC overview for businesses using generative AI, pointing to the key privacy principles and risks.",
+  "must_contain": [
+    "privacy, and your business"
+  ],
+  "final_url": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/ai_business/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 19839,
+  "sha256": "d07bf2abcb49375e1d7b12f306517ac4e56b0ca91f7f1bb667d971cb2509d779",
+  "retrieved_at": "2026-11-12T19:40:40.361Z",
+  "file": "sources/raw/reg-opc-ai-privacy-business.html"
+}

@@ -1,0 +1,28 @@
+{
+  "publisher": "Financial Services Regulatory Authority of Ontario (FSRA)",
+  "publisher_group": "FSRA",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "id": "reg-fsra-insurer-mga-observations-report",
+  "url": "https://www.fsrao.ca/industry/life-and-health-insurance/publications/insurer-mga-distribution-and-business-practices-observations-report",
+  "title": "Insurer-MGA distribution and business practices observations report",
+  "status": "UNKNOWN",
+  "currency_note": "Includes \"Life agent examination findings (2025-26)\". \"FSRA will publish the full Life Agent Supervision Report 2025-26 by the end of this year.\"",
+  "covers": "FSRA's observations from reviewing insurers and MGAs, with findings from 50 life agent examinations on needs assessment, documentation and disclosure.",
+  "must_contain": [
+    "FSRA conducted 50 life agent examinations"
+  ],
+  "final_url": "https://www.fsrao.ca/industry/life-and-health-insurance/publications/insurer-mga-distribution-and-business-practices-observations-report",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 127744,
+  "sha256": "7bb278692bcac2c5343d02ff2227bd67194ca6ce5261f64b9a713ac369d04568",
+  "retrieved_at": "2026-11-12T20:44:14.714Z",
+  "file": "sources/raw/reg-fsra-insurer-mga-observations-report.html"
+}

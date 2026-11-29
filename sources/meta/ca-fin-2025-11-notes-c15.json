@@ -1,0 +1,36 @@
+{
+  "id": "ca-fin-2025-11-notes-c15",
+  "url": "https://fin.canada.ca/drleg-apl/2025/nwmm-amvm-1-n-2-1125-eng.html",
+  "title": "Explanatory Notes Relating to the Income Tax Act and Other Legislation (Budget 2025 Implementation Act, No. 1)",
+  "publisher": "Department of Finance Canada",
+  "publisher_group": "Finance Canada",
+  "authority_level": "B2_REGULATOR",
+  "status": "PROPOSED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "estate-liquidity",
+    "buy-sell",
+    "corporate-surplus",
+    "general-tax"
+  ],
+  "currency_note": "",
+  "covers": "Clause-by-clause notes for the legislation that became Bill C-15. Covers the 164(6) three-year carryback for graduated rate estates, the 84.1(2.31)/(2.32) clarification, the LCGE limit of $1,250,000 indexed from 2026, and the capital dividend account changes. Notes are Finance commentary; enactment is shown in ca-parl-c15-royal-assent.",
+  "key_passages": [
+    "ITA164(6) extended to first three taxation years of the GRE, deaths on or after August 12, 2024",
+    "110.6(2)(a) LCGE limit $1,250,000 for 2025, CPI-indexed from 2026",
+    "84.1(2.31)(g) and (2.32)(h) clarification",
+    "capital dividend account definition, paragraph (h)"
+  ],
+  "must_contain": [
+    "Subsection 164(6) is amended in two ways"
+  ],
+  "final_url": "https://fin.canada.ca/drleg-apl/2025/nwmm-amvm-1-n-2-1125-eng.html",
+  "content_type": "text/html",
+  "last_modified": "Wed, 10 Dec 2025 20:57:53 GMT",
+  "bytes": 888258,
+  "sha256": "54f42b2412ff55a24f0e8cb34de41e5257d39cd5a40e387f672ac9ba4c4904b4",
+  "retrieved_at": "2026-11-12T19:37:32.449Z",
+  "file": "sources/raw/ca-fin-2025-11-notes-c15.html"
+}

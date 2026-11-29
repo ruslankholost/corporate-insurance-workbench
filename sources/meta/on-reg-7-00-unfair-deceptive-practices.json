@@ -1,0 +1,29 @@
+{
+  "id": "on-reg-7-00-unfair-deceptive-practices",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/000007",
+  "title": "O. Reg. 7/00 UNFAIR OR DECEPTIVE ACTS OR PRACTICES",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "REPEALED",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct",
+    "insurance-law"
+  ],
+  "currency_note": "Note: This Regulation was revoked on April 1, 2022. (See: O. Reg 208/22, s. 1)",
+  "covers": "O. Reg. 7/00 Unfair or Deceptive Acts or Practices, kept as the historical text: the e-Laws page states it was revoked.",
+  "key_passages": [],
+  "must_contain": [
+    "declination grounds"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/000007",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 22408,
+  "sha256": "2347a3aa06351d3c44d709c0e7e7b5345872dc38d62e2b552b6fa96fb612f6ce",
+  "retrieved_at": "2026-11-12T19:35:55.522Z",
+  "file": "sources/raw/on-reg-7-00-unfair-deceptive-practices.json"
+}

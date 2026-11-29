@@ -1,0 +1,28 @@
+{
+  "publisher": "Canadian Radio-television and Telecommunications Commission (CRTC)",
+  "publisher_group": "CRTC",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "status": "UNKNOWN",
+  "id": "reg-crtc-casl-implied-consent-guidance",
+  "url": "https://crtc.gc.ca/eng/com500/guide.htm",
+  "title": "Canada's Anti-Spam Legislation (CASL) Guidance on Implied Consent",
+  "covers": "CRTC guidance on when consent to send commercial messages can be implied and who must prove it.",
+  "must_contain": [
+    "Guidance on Implied Consent"
+  ],
+  "currency_note": "",
+  "final_url": "https://crtc.gc.ca/eng/com500/guide.htm",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 34358,
+  "sha256": "71762f9485678e80d978c3031731961cfef0e411fcebb8660bda6806d585192b",
+  "retrieved_at": "2026-11-12T20:46:20.128Z",
+  "file": "sources/raw/reg-crtc-casl-implied-consent-guidance.html"
+}

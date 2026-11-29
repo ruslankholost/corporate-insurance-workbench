@@ -1,0 +1,25 @@
+{
+  "id": "car-canadalife-capital-dividend-account",
+  "url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/articles/corporate-owned/Capital%20dividend%20account%20(detailed)%20CL%20En.pdf",
+  "title": "The capital dividend account",
+  "publisher": "Canada Life (Tax and Estate Planning Group)",
+  "publisher_group": "Canada Life",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "estate-liquidity"
+  ],
+  "currency_note": "",
+  "covers": "Canada Life's detailed article on the capital dividend account and how a life insurance death benefit credits it; Canada Life's view.",
+  "final_url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/articles/corporate-owned/capital-dividend-account-detailed-cl-en.pdf",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 197888,
+  "sha256": "fcfaf91f0c647d2a3ae5f732a792d42dfd1d99887d5484a199c65abbe9e4f5ec",
+  "retrieved_at": "2026-11-12T19:36:19.223Z",
+  "file": "sources/raw/car-canadalife-capital-dividend-account.pdf"
+}

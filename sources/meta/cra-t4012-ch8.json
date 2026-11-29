@@ -1,0 +1,30 @@
+{
+  "id": "cra-t4012-ch8",
+  "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html",
+  "title": "T2 Corporation - Income Tax Guide (T4012, 2025), Chapter 8 - Page 9 of the T2 return",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA",
+    "ON"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "buy-sell"
+  ],
+  "currency_note": "Page details 2026-05-28 (on the guide's index page; guide titled T2 Corporation - Income Tax Guide - 2025)",
+  "covers": "Summary of tax and credits: federal tax including Part IV tax, provincial tax including the Ontario small business deduction, and a capital dividend account reference.",
+  "key_passages": [],
+  "must_contain": [
+    "Ontario small business deduction"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-8-page-9-t2-return.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 18:31:08 GMT",
+  "bytes": 444759,
+  "sha256": "a6ff0f2186f6760c459d4b16780b59a78329849e26c6ab2cd7c1d3c8cc911ecf",
+  "retrieved_at": "2026-11-12T19:35:53.007Z",
+  "file": "sources/raw/cra-t4012-ch8.html"
+}

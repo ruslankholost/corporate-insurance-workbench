@@ -1,0 +1,29 @@
+{
+  "id": "cra-ontario-corp-tax",
+  "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/ontario-provincial-corporation-tax.html",
+  "title": "Ontario - Provincial corporation tax",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA",
+    "ON"
+  ],
+  "topics": [
+    "corporate-surplus"
+  ],
+  "currency_note": "Page details 2026-10-20",
+  "covers": "Ontario basic rate 11.5% and lower rate 2.2% effective July 1, 2026 (previously 3.2%), with links to Ontario schedules.",
+  "key_passages": [],
+  "must_contain": [
+    "The Ontario basic income tax rate is"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/ontario-provincial-corporation-tax.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 18:10:45 GMT",
+  "bytes": 29831,
+  "sha256": "117f108f4ebdad49aca5488cc0f5437752e151665fe9be6ba4bcbd0880e953d5",
+  "retrieved_at": "2026-11-12T19:37:25.059Z",
+  "file": "sources/raw/cra-ontario-corp-tax.html"
+}

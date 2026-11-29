@@ -1,0 +1,29 @@
+{
+  "id": "cra-special-elections",
+  "url": "https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-businesses/corporation-internet-filing/special-elections.html",
+  "title": "Special elections and returns",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "buy-sell",
+    "corporate-surplus"
+  ],
+  "currency_note": "Page details 2026-10-05",
+  "covers": "CRA page listing T2054 capital dividend election and T2SCH89 CDA balance verification request and how to file them.",
+  "key_passages": [],
+  "must_contain": [
+    "Election for a Capital Dividend Under Subsection 83(2)"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-businesses/corporation-internet-filing/special-elections.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 19:15:29 GMT",
+  "bytes": 42014,
+  "sha256": "9a658dca6de2f840fde5f55285db1df8992fe6ee38dcf16214a2feaebecee59b",
+  "retrieved_at": "2026-11-12T19:37:25.336Z",
+  "file": "sources/raw/cra-special-elections.html"
+}

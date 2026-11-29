@@ -1,0 +1,25 @@
+{
+  "publisher": "Financial Services Regulatory Authority of Ontario (FSRA)",
+  "publisher_group": "FSRA",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "id": "reg-fsra-title-protection-rule",
+  "url": "https://www.fsrao.ca/media/5566/download",
+  "title": "Financial Professionals Title Protection (FPTP) Rule",
+  "status": "CURRENT",
+  "currency_note": "FSRA rule page: \"The FPTP Rule, and related guidance, came into effect when the Financial Professionals Title Protection Act, 2019 and related amendments to the Financial Services Regulatory Authority of Ontario Act, 2016 were proclaimed into force on March 28, 2022.\"",
+  "covers": "The rule behind the protected titles Financial Planner and Financial Advisor in Ontario: who may use them and what a credential must meet.",
+  "final_url": "https://www.fsrao.ca/media/5566/download",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 173866,
+  "sha256": "c491e288dd4df8839333dec365233d29e529f8b054746937de6db6e9c5b85294",
+  "retrieved_at": "2026-11-12T20:44:14.559Z",
+  "file": "sources/raw/reg-fsra-title-protection-rule.pdf"
+}

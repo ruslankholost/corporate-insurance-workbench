@@ -1,0 +1,34 @@
+{
+  "id": "ca-pm-2025-03-cg-cancel",
+  "url": "https://www.pm.gc.ca/en/news/news-releases/2025/03/21/prime-minister-mark-carney-cancels-proposed-capital-gains-tax-increase",
+  "title": "Prime Minister Carney cancels proposed capital gains tax increase (March 21, 2025)",
+  "publisher": "Prime Minister of Canada (Government of Canada)",
+  "publisher_group": "Prime Minister of Canada",
+  "authority_level": "B2_REGULATOR",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "corporate-surplus",
+    "estate-liquidity",
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "Official announcement that the proposed capital gains inclusion rate increase is cancelled and the LCGE increase to $1,250,000 is kept. An announcement, not legislation; the cancellation is confirmed in Budget 2025 documents.",
+  "key_passages": [
+    "cancellation of the inclusion rate increase",
+    "LCGE $1,250,000 maintained"
+  ],
+  "must_contain": [
+    "cancels proposed capital gains tax increase"
+  ],
+  "final_url": "https://www.pm.gc.ca/en/news/news-releases/2025/03/21/prime-minister-mark-carney-cancels-proposed-capital-gains-tax-increase",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 07:12:48 GMT",
+  "bytes": 42946,
+  "sha256": "fb0d789915e819952ad8568b50697fff583867b2b2001088bd48afe5151ddedb",
+  "retrieved_at": "2026-11-12T19:36:58.716Z",
+  "file": "sources/raw/ca-pm-2025-03-cg-cancel.html"
+}

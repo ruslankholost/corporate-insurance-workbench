@@ -1,0 +1,34 @@
+{
+  "id": "on-business-corporations-act",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/90b16",
+  "title": "Business Corporations Act, R.S.O. 1990, c. B.16",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "buy-sell",
+    "corporate-surplus"
+  ],
+  "currency_note": "Consolidation Period: From October 1, 2025 to the e-Laws currency date.",
+  "covers": "Ontario Business Corporations Act: share purchase and redemption solvency tests, corporate capacity and powers, shareholder rights. Governs corporate buyouts of a deceased shareholder.",
+  "key_passages": [
+    "s. 30-32 purchase and redemption of own shares",
+    "s. 38 dividends solvency test",
+    "s. 248 oppression"
+  ],
+  "must_contain": [
+    "Business Corporations Act",
+    "Corporate powers"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/90b16",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 884689,
+  "sha256": "64934cade6df82f85d5060974a8b8995dba02336e174a4d493d8e940fe23defe",
+  "retrieved_at": "2026-11-12T19:35:56.544Z",
+  "file": "sources/raw/on-business-corporations-act.json"
+}

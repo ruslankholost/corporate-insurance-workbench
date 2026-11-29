@@ -1,0 +1,42 @@
+{
+  "buy-sell-two-shareholders": {
+    "case": 7,
+    "filed": "237f5c8624358e33c3b2d21c51ccaf2a39f6047c948e42bf8fcae7f1c489d2ba",
+    "state": "acc4a156c2d8c651c2492c9748ec8c41f64795b23284230a7ef804ba3bf864fd"
+  },
+  "buy-sell-nothing-settled": {
+    "case": 8,
+    "filed": "b75e7fc6f2e1945bbdf0bdb7853a20dafd3970aee9aa3ec5b664db36851697f2",
+    "state": "7dd342e3a1e43e8b525ab875154711d7ba33ac946ddabaec340954f84f504527"
+  },
+  "key-person-sole-owner": {
+    "case": 9,
+    "filed": "58335cf66c12dad6ae1b04c7c3fc58a0304b6ee76f26f75804a383d88b973cc8",
+    "state": "98ee70425bd50a3109794cb69b34a43037aeb3099649c5f6ba0b6db4e501cd3e"
+  },
+  "key-person-three-owners": {
+    "case": 10,
+    "filed": "a9d989941cc0afe84a9115a400c663af31b8f46e1be0bafbfd2065a485a2afe7",
+    "state": "9988201e703cae3ed46cbc1d5b4b55c67d6e93448eca86e1193cd2f15d40f31d"
+  },
+  "surplus-operating-company": {
+    "case": 11,
+    "filed": "20e7658488ecf079a1e8bcadc7b2af13c2532aae096819a9255e1c145bec2690",
+    "state": "1e792a43d923df0a0044839bd0ffbfdea86f40af057b338a4d113f80430ae5c8"
+  },
+  "surplus-holding-company": {
+    "case": 12,
+    "filed": "26c0953aee52a75d1ac4e3030809b1dd7faa93a11820522c42200e6c996a4ed2",
+    "state": "5e7b875d31970a4e8f1bd919b39dba1d47b73d473df9ac63f4fb9c7cd8c14c64"
+  },
+  "estate-owner-with-spouse": {
+    "case": 13,
+    "filed": "a9592bc040ad995362d88402751eb549cf69ace2ac7bc2dbb919540f5df0071a",
+    "state": "20e0a6ec15885adc9bb268ae8c591110a4836bb0ed82b24cd6fa4797f7a3d9a6"
+  },
+  "estate-after-the-death": {
+    "case": 14,
+    "filed": "4f3c48c9c9f4cb05f10bede89a57190b74280837f83e17f27ed91e8423725e66",
+    "state": "27714c8974034baf42517a6caa3024de65037c1c942af5aed5e07f10c2bf99b2"
+  }
+}

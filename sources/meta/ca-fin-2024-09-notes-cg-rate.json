@@ -1,0 +1,29 @@
+{
+  "id": "ca-fin-2024-09-notes-cg-rate",
+  "url": "https://fin.canada.ca/drleg-apl/2024/nwmm-amvm-0924-n-1-eng.html",
+  "title": "Explanatory Notes to Legislative Proposals Relating to the Income Tax Act and Regulations (September 2024 Notice of Ways and Means Motion)",
+  "publisher": "Department of Finance Canada",
+  "publisher_group": "Finance Canada",
+  "authority_level": "B2_REGULATOR",
+  "status": "PROPOSED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "corporate-surplus",
+    "estate-liquidity"
+  ],
+  "currency_note": "",
+  "covers": "Draft legislation notes for the capital gains inclusion rate increase and the LCGE increase proposed in 2024. The inclusion rate part was later cancelled; this is the record of what was drafted.",
+  "must_contain": [
+    "Explanatory Notes to Legislative Proposals"
+  ],
+  "final_url": "https://fin.canada.ca/drleg-apl/2024/nwmm-amvm-0924-n-1-eng.html",
+  "content_type": "text/html",
+  "last_modified": "Mon, 23 Sep 2024 19:57:46 GMT",
+  "bytes": 262999,
+  "sha256": "9697d7867999240d36db36305f0bee7a2a9c6a80e8c1afde12160e98587a1e9e",
+  "retrieved_at": "2026-11-12T19:37:37.770Z",
+  "file": "sources/raw/ca-fin-2024-09-notes-cg-rate.html"
+}

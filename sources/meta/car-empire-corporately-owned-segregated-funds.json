@@ -1,0 +1,24 @@
+{
+  "id": "car-empire-corporately-owned-segregated-funds",
+  "url": "https://www.empire.ca/sites/default/files/2025-05/INV-3067-StepUp-CorporatelyOwnedSegregatedFunds-EN-web.pdf",
+  "title": "Corporately owned segregated funds",
+  "publisher": "Empire Life",
+  "publisher_group": "Empire Life",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus"
+  ],
+  "currency_note": "",
+  "covers": "Empire Life TREP newsletter on segregated funds owned by a corporation.",
+  "final_url": "https://www.empire.ca/sites/default/files/2025-05/INV-3067-StepUp-CorporatelyOwnedSegregatedFunds-EN-web.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Fri, 30 May 2025 17:27:11 GMT",
+  "bytes": 107363,
+  "sha256": "d3a9e1b8cc672ec05aca3400b1cdc6c2818faeb5baef64edece5d0092521c0cb",
+  "retrieved_at": "2026-11-12T19:36:34.384Z",
+  "file": "sources/raw/car-empire-corporately-owned-segregated-funds.pdf"
+}

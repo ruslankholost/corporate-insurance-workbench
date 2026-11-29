@@ -1,0 +1,24 @@
+{
+  "id": "car-empire-corporate-insured-annuity",
+  "url": "https://www.empire.ca/sites/default/files/documents/CorporateInsuredAnnuity-EN-web.pdf",
+  "title": "Corporate Insured Annuity",
+  "publisher": "Empire Life",
+  "publisher_group": "Empire Life",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus"
+  ],
+  "currency_note": "",
+  "covers": "Empire Life brochure on the corporate insured annuity concept for surplus cash.",
+  "final_url": "https://www.empire.ca/sites/default/files/documents/CorporateInsuredAnnuity-EN-web.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Tue, 01 Oct 2024 18:17:33 GMT",
+  "bytes": 434863,
+  "sha256": "ae7017e71a3c9ec03967465b6e3a4e20850a719670802430cbf22f25ab6eb590",
+  "retrieved_at": "2026-11-12T19:36:35.197Z",
+  "file": "sources/raw/car-empire-corporate-insured-annuity.pdf"
+}

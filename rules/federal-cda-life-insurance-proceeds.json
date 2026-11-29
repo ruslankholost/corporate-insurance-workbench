@@ -1,0 +1,35 @@
+{
+  "id": "federal-cda-life-insurance-proceeds",
+  "versions": [
+    {
+      "id": "from-2016-03-22",
+      "status": "ENACTED",
+      "effective_from": "2016-03-22",
+      "effective_to": null,
+      "figures": {},
+      "claim": {
+        "statement": "Paragraph (d) of the definition of the capital dividend account in subsection 89(1) of the Income Tax Act counts the amount, if any, by which the proceeds of life insurance policies that the corporation received in the period in consequence of the death of any person exceed the total of the amounts the paragraph lists. For a death after March 21, 2016 the first of those amounts is the adjusted cost basis, as defined in subsection 148(9), immediately before the death, of a policyholder’s interest in the policy, whether or not the corporation was the policyholder; for a death before March 22, 2016 it was the adjusted cost basis of the policy to the corporation. The other amounts are the borrowing outstanding on a 10/8 policy where the death occurs after 2013, and two amounts where an interest in the policy was disposed of after 1999 and before March 22, 2016 by a policyholder other than a taxable Canadian corporation and subsection 148(7) applied to the disposition. Where the corporation was not a beneficiary of the policy on or before June 28, 1982, the proceeds of an LIA policy are not counted. The CRA calls the excess the net proceeds (Income Tax Folio S3-F2-C1, paragraph 1.60).",
+        "type": "TAX",
+        "topics": ["general-tax", "buy-sell", "key-person", "corporate-surplus", "estate-liquidity"],
+        "as_of": "2026-11-14",
+        "passages": [
+          { "source": "ca-ita-full", "place": "89-1-capital-dividend-account", "words": "capital dividend account of a corporation at any particular time means the amount, if any, by which the total of" },
+          { "source": "ca-ita-full", "place": "89-1-capital-dividend-account-a-i-a", "words": "in the period beginning at the beginning of its first taxation year that began after the corporation last became a private corporation and that ended after 1971 and ending immediately before the particular time (in this definition referred to as the period)" },
+          { "source": "ca-ita-full", "place": "89-1-capital-dividend-account-d", "words": "the amount, if any, by which the total of" },
+          { "source": "ca-ita-full", "place": "89-1-capital-dividend-account-d-i", "words": "all amounts each of which is the proceeds of a life insurance policy of which the corporation was a beneficiary on or before June 28, 1982 received by the corporation in the period and after 1971 in consequence of the death of any person" },
+          { "source": "ca-ita-full", "place": "89-1-capital-dividend-account-d-ii", "words": "all amounts each of which is the proceeds of a life insurance policy (other than an LIA policy) of which the corporation was not a beneficiary on or before June 28, 1982 received by the corporation in the period and after May 23, 1985 in consequence of the death of any person" },
+          { "source": "ca-ita-full", "place": "89-1-capital-dividend-account-d-cont", "words": "exceeds the total of all amounts each of which is" },
+          { "source": "ca-ita-full", "place": "89-1-capital-dividend-account-d-iii", "words": "the adjusted cost basis (in this paragraph as defined in subsection 148(9)), immediately before the death, of" },
+          { "source": "ca-ita-full", "place": "89-1-capital-dividend-account-d-iii-a", "words": "if the death occurs before March 22, 2016, a policy referred to in subparagraph (i) or (ii) to the corporation" },
+          { "source": "ca-ita-full", "place": "89-1-capital-dividend-account-d-iii-b", "words": "if the death occurs after March 21, 2016, a policyholder’s interest in a policy referred to in subparagraph (i) or (ii)" },
+          { "source": "ca-ita-full", "place": "89-1-capital-dividend-account-d-iv", "words": "if the policy is a 10/8 policy immediately before the death and the death occurs after 2013, the amount outstanding, immediately before the death, of the borrowing" },
+          { "source": "ca-ita-full", "place": "89-1-capital-dividend-account-d-v", "words": "if the death occurs after March 21, 2016, an interest in the policy was disposed of by a policyholder (other than a taxable Canadian corporation) after 1999 and before March 22, 2016 and subsection 148(7) applied to the disposition, the total of" },
+          { "source": "ca-ita-full", "place": "89-1-capital-dividend-account-d-vi", "words": "if the death occurs after March 21, 2016, an interest in the policy was disposed of by a policyholder (other than a taxable Canadian corporation) after 1999 and before March 22, 2016 and subsection 148(7) applied to the disposition, the amount, if any, determined by the formula" },
+          { "source": "ca-ita-full", "place": "148-9-adjusted-cost-basis", "words": "adjusted cost basis, at any time to a policyholder of the policyholder’s interest in a life insurance policy, means the amount determined by the formula" },
+          { "source": "cra-folio-s3-f2-c1", "place": "1.60", "words": "The amount included in the CDA is the amount by which the total of the amounts described in A and B exceeds C (the excess amount is referred to in this Chapter as the net proceeds)" },
+          { "source": "cra-folio-s3-f2-c1", "place": "1.60.1", "words": "It is the adjusted cost basis (defined in subsection 148(9)), immediately before the death, of a policyholder’s interest in the policy, whether or not the corporation was the policyholder. If the death occurred prior to March 22, 2016, the amount is the adjusted cost basis of the policy to the corporation." }
+        ]
+      }
+    }
+  ]
+}

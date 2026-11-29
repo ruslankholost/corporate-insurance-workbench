@@ -1,0 +1,73 @@
+Cases about a key person entered by the interview, read by the real reading model (2026-11-16).
+A one-off look while ticket #51 was built: three cases answered through the operation the screens call, on a
+throwaway database in memory holding the templates of the repo and the sources they quote. Production was not
+touched and no case was kept. One analysis each, as the second step of a case makes it.
+
+== an owner alone: about 0.18 US dollars
+   answers: owners 1, dependence SALES, debt GUARANTEED, insurance NONE
+  key-person-sole-owner
+    facts: loss=UNKNOWN, debt=UNKNOWN, after-the-death=UNKNOWN, reserves=UNKNOWN, stand-in=UNKNOWN, heirs=UNKNOWN, underwriting=UNKNOWN, collateral=UNKNOWN, owner-and-beneficiary=UNKNOWN, incorporation=UNKNOWN, ownership=KNOWN, dependence=KNOWN, insurance=KNOWN
+    flags: debt-guaranteed
+    sent to: underwriting (MGA_SPECIALIST), loss-and-tax (CPA), who-acts (CORPORATE_LAWYER), lender (CORPORATE_LAWYER)
+  spent 0.12
+
+== an owner alone who is not sure of anything: about 0.18 US dollars
+   answers: owners 1, dependence NOT_SURE, debt NOT_SURE, insurance NOT_SURE
+  key-person-sole-owner
+    facts: dependence=UNKNOWN, loss=UNKNOWN, debt=UNKNOWN, after-the-death=UNKNOWN, insurance=UNKNOWN, reserves=UNKNOWN, stand-in=UNKNOWN, heirs=UNKNOWN, underwriting=UNKNOWN, collateral=UNKNOWN, owner-and-beneficiary=UNKNOWN, incorporation=UNKNOWN, ownership=KNOWN
+    flags: none
+    sent to: underwriting (MGA_SPECIALIST), loss-and-tax (CPA), who-acts (CORPORATE_LAWYER), lender (CORPORATE_LAWYER), policy-ownership (CPA), illustration (CARRIER)
+  spent 0.11
+
+== three owners: about 0.18 US dollars
+   answers: owners 3, split UNEQUAL, who ME, dependence SKILL, debt OWED, insurance COMPANY, amount 1500000, agreement OLDER
+  key-person-key-shareholder
+    facts: ownership=UNKNOWN, loss=UNKNOWN, purpose=UNKNOWN, agreement=UNKNOWN, debt=UNKNOWN, insurance=UNKNOWN, reserves=UNKNOWN, others=UNKNOWN, price-and-the-insurance=UNKNOWN, underwriting=UNKNOWN, collateral=UNKNOWN, owner-and-beneficiary=UNKNOWN, dependence=KNOWN
+    flags: creditors
+    sent to: agreement (CORPORATE_LAWYER), loss-and-tax (CPA), underwriting (MGA_SPECIALIST), lender (CORPORATE_LAWYER), policy-ownership (CPA), illustration (CARRIER)
+  buy-sell-corporate-redemption
+    facts: ownership=UNKNOWN, agreement=UNKNOWN, price=UNKNOWN, value=UNKNOWN, insurance=UNKNOWN, incorporation=UNKNOWN, finances=UNKNOWN, shares=UNKNOWN, cost-of-shares=UNKNOWN, related=UNKNOWN, heirs=UNKNOWN, collateral=UNKNOWN, underwriting=UNKNOWN
+    flags: none
+    sent to: agreement-and-articles (CORPORATE_LAWYER), solvency (CORPORATE_LAWYER), tax-of-the-buy-back (CPA), after-the-death (TAX_LAWYER), underwriting (MGA_SPECIALIST), illustration (CARRIER)
+  spent 0.15
+
+Spent 0.38 US dollars in all.
+
+Later the same day two questions were added after the review of the change: what is to happen to the business
+of an owner alone, and what the money of a policy is for among several owners. Two more cases with them:
+
+== an owner alone whose business would close: about 0.18 US dollars
+   answers: owners 1, dependence SALES, debt GUARANTEED, insurance NONE, after CLOSED
+  key-person-sole-owner
+    facts: loss=UNKNOWN, debt=UNKNOWN, reserves=UNKNOWN, stand-in=UNKNOWN, heirs=UNKNOWN, underwriting=UNKNOWN, collateral=UNKNOWN, owner-and-beneficiary=UNKNOWN, incorporation=UNKNOWN, ownership=KNOWN, dependence=KNOWN, after-the-death=KNOWN, insurance=KNOWN
+    flags: business-ends-with-the-owner, debt-guaranteed
+    sent to: underwriting (MGA_SPECIALIST), loss-and-tax (CPA), who-acts (CORPORATE_LAWYER), lender (CORPORATE_LAWYER)
+  spent 0.13
+
+== three owners, one policy for two jobs: about 0.18 US dollars
+   answers: owners 3, split UNEQUAL, who ME, dependence SKILL, debt OWED, insurance COMPANY, amount 1500000, purpose BOTH, agreement OLDER
+  key-person-key-shareholder
+    facts: ownership=UNKNOWN, loss=UNKNOWN, agreement=UNKNOWN, debt=UNKNOWN, insurance=UNKNOWN, reserves=UNKNOWN, others=UNKNOWN, price-and-the-insurance=UNKNOWN, underwriting=UNKNOWN, collateral=UNKNOWN, owner-and-beneficiary=UNKNOWN, dependence=KNOWN, purpose=KNOWN
+    flags: creditors
+    sent to: agreement (CORPORATE_LAWYER), loss-and-tax (CPA), underwriting (MGA_SPECIALIST), lender (CORPORATE_LAWYER), policy-ownership (CPA), illustration (CARRIER)
+  buy-sell-corporate-redemption
+    facts: all thirteen UNKNOWN
+    flags: none
+    sent to: solvency (CORPORATE_LAWYER), tax-of-the-buy-back (CPA), after-the-death (TAX_LAWYER), underwriting (MGA_SPECIALIST), illustration (CARRIER)
+  spent 0.16
+
+The answer "both" was written as a known fact then, and the model took what the money is for as known: the
+card about one policy with two jobs would not have shown. The sentence was rewritten as the open question it
+leaves (how the money is split between the two), and the same case was read once more:
+
+  key-person-key-shareholder | purpose: UNKNOWN | flags: creditors
+  buy-sell-corporate-redemption | flags: none
+  spent 0.31
+
+Spent 0.98 US dollars over the six readings.
+
+What it shows: the fixed sentences of the interview bring up the template of the topic in every case, the
+one where the client is sure of nothing included. A business that is to be wound up matches the red flag
+about a business that ends with its owner. Three owners with an agreement and a policy of the company call
+for the buy-back by the company as well, as the reference case of three owners does. The preview reads its
+two reviewed cases about a key person as the model read such answers here (scripts/preview.ts).

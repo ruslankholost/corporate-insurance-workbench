@@ -1,0 +1,28 @@
+{
+  "publisher": "Financial Services Regulatory Authority of Ontario (FSRA)",
+  "publisher_group": "FSRA",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "id": "reg-fsra-udap-rule-page",
+  "url": "https://www.fsrao.ca/regulation/rules/unfair-or-deceptive-acts-or-practices-rule",
+  "title": "Unfair or Deceptive Acts or Practices Rule (FSRA rule page with amendment history)",
+  "status": "CURRENT",
+  "currency_note": "The Unfair or Deceptive Acts or Practices (UDAP) Rule took effect on April 1, 2022 and was amended on June 1, 2023 and again on February 14, 2024.",
+  "covers": "FSRA's page for the UDAP Rule: which version is current, when it took effect and each amendment.",
+  "must_contain": [
+    "took effect on April 1, 2022"
+  ],
+  "final_url": "https://www.fsrao.ca/regulation/rules/unfair-or-deceptive-acts-or-practices-rule",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 90855,
+  "sha256": "45e19dc94b20e56baec349715ef93322080b55b6f7ab0787ede0f23d32dd7fcc",
+  "retrieved_at": "2026-11-12T20:44:14.534Z",
+  "file": "sources/raw/reg-fsra-udap-rule-page.html"
+}

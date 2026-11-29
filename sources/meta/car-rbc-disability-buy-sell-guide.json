@@ -1,0 +1,24 @@
+{
+  "id": "car-rbc-disability-buy-sell-guide",
+  "url": "https://rbcinsurance.com/files/00105/file-105643.pdf",
+  "title": "Disability Buy Sell Insurance advisor guide",
+  "publisher": "RBC Insurance",
+  "publisher_group": "RBC Insurance",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "RBC Insurance advisor guide for disability buy-sell cover: ownership structures and claim conditions. Product guide, not a tax article.",
+  "final_url": "https://assets.rbcinsurance.com/m/d345717172ef6179/original/Disability-Buy-Sell-Insurance-advisor-guide.pdf",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 151265,
+  "sha256": "570b9bee1d7b5835f54afa46ab9789b4e234660843c2dfba3496634ca59d1920",
+  "retrieved_at": "2026-11-12T19:36:37.850Z",
+  "file": "sources/raw/car-rbc-disability-buy-sell-guide.pdf"
+}

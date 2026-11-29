@@ -1,0 +1,32 @@
+{
+  "id": "ca-ita-full",
+  "url": "https://laws-lois.justice.gc.ca/eng/XML/I-3.3.xml",
+  "title": "Income Tax Act (R.S.C., 1985, c. 1 (5th Supp.)), full consolidated text",
+  "publisher": "Justice Laws Website, Department of Justice Canada",
+  "publisher_group": "Justice Laws (Canada)",
+  "covers": "The whole federal Income Tax Act in the official XML consolidation.",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "buy-sell",
+    "key-person",
+    "corporate-surplus",
+    "estate-liquidity"
+  ],
+  "currency_note": "Root element of the XML: lims:current-date=\"2026-06-21\" lims:lastAmendedDate=\"2026-06-18\" in-force=\"yes\". The HTML pages of the same Act may be consolidated to a later date.",
+  "must_contain": [
+    "capital dividend account",
+    "adjusted cost basis"
+  ],
+  "final_url": "https://laws-lois.justice.gc.ca/eng/XML/I-3.3.xml",
+  "content_type": "text/xml",
+  "last_modified": "Thu, 20 Aug 2026 14:10:06 GMT",
+  "bytes": 14082767,
+  "sha256": "77aeb72fe5a25070ee9a17cb812be7c0ea6b7950d00519a50965f4e9c17c0e8d",
+  "retrieved_at": "2026-11-12T19:30:34.889Z",
+  "file": "sources/raw/ca-ita-full.xml"
+}

@@ -1,0 +1,28 @@
+{
+  "publisher": "Financial Services Regulatory Authority of Ontario (FSRA)",
+  "publisher_group": "FSRA",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "id": "reg-fsra-life-agent-reporting-guidance",
+  "url": "https://www.fsrao.ca/industry/life-and-health-insurance/regulatory-framework/guidance-life-and-health-insurance-and-property-and-casualty-and-general-insurance/life-agent-reporting-requirements-and-related-insurer-obligations-0",
+  "title": "Life agent reporting requirements and related insurer obligations (No. PC0043INT)",
+  "status": "CURRENT",
+  "currency_note": "No. PC0043INT Active. Effective date : February 25, 2022",
+  "covers": "FSRA's interpretation of what a life agent must report to FSRA under O. Reg. 347/04 and what insurers must do in turn.",
+  "must_contain": [
+    "This Guidance provides"
+  ],
+  "final_url": "https://www.fsrao.ca/industry/life-and-health-insurance/regulatory-framework/guidance-life-and-health-insurance-and-property-and-casualty-and-general-insurance/life-agent-reporting-requirements-and-related-insurer-obligations-0",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 96907,
+  "sha256": "dc33b5656dfbde8c0218ddda925187c1f18d032729effa1b0c5aa771688d7432",
+  "retrieved_at": "2026-11-12T20:44:14.688Z",
+  "file": "sources/raw/reg-fsra-life-agent-reporting-guidance.html"
+}

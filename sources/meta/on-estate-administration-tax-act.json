@@ -1,0 +1,31 @@
+{
+  "id": "on-estate-administration-tax-act",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/98e34",
+  "title": "Estate Administration Tax Act, 1998, S.O. 1998, c. 34, Sched.",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "estate-liquidity"
+  ],
+  "currency_note": "Consolidation Period: From May 16, 2024 to\nthe e-Laws currency date.",
+  "covers": "Estate Administration Tax Act, 1998: probate tax on the value of the estate, filing of estate information return.",
+  "key_passages": [
+    "tax rates and calculation"
+  ],
+  "must_contain": [
+    "Estate Administration Tax Act",
+    "certificate of estate trustee"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/98e34",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 33522,
+  "sha256": "4029228a8c5b6fa58fbd6ff54b54d982ec95c8852ba6c0d53cbba3b1be88d576",
+  "retrieved_at": "2026-11-12T19:36:00.724Z",
+  "file": "sources/raw/on-estate-administration-tax-act.json"
+}

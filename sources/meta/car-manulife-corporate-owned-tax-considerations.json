@@ -1,0 +1,27 @@
+{
+  "id": "car-manulife-corporate-owned-tax-considerations",
+  "url": "https://advisor.manulife.ca/advisors/insurance/tax-retirement-and-estate-planning/technical-planning-support/corporate-owned-life-insurance-tax-considerations.html",
+  "title": "Corporate-owned life insurance: tax considerations",
+  "publisher": "Manulife (Tax, Retirement and Estate Planning Services)",
+  "publisher_group": "Manulife",
+  "authority_level": "C2_CARRIER",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus"
+  ],
+  "currency_note": "Last updated: July 2026",
+  "covers": "Manulife technical article on tax treatment of corporate-owned exempt policies: withdrawals, transfers, shareholder benefit, small business deduction effects.",
+  "must_contain": [
+    "Corporate owned life insurance offers benefits such as tax-deferred growth"
+  ],
+  "final_url": "https://advisor.manulife.ca/advisors/insurance/tax-retirement-and-estate-planning/technical-planning-support/corporate-owned-life-insurance-tax-considerations.html",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 405919,
+  "sha256": "a4e15c15b8eeabede8fd4cae930a207a06fa03b613b2b05255745ad80e296877",
+  "retrieved_at": "2026-11-12T19:39:13.364Z",
+  "file": "sources/raw/car-manulife-corporate-owned-tax-considerations.html"
+}

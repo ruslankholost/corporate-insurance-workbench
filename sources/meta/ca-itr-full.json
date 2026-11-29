@@ -1,0 +1,35 @@
+{
+  "id": "ca-itr-full",
+  "url": "https://laws-lois.justice.gc.ca/eng/XML/C.R.C.,_c._945.xml",
+  "title": "Income Tax Regulations (C.R.C., c. 945), whole document",
+  "publisher": "Department of Justice Canada, Justice Laws Website",
+  "publisher_group": "Justice Laws (Canada)",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "corporate-surplus",
+    "buy-sell",
+    "estate-liquidity"
+  ],
+  "currency_note": "lims:current-date=\"2026-06-21\" lims:lastAmendedDate=\"2026-06-18\"",
+  "covers": "Whole Income Tax Regulations. Includes the rules for the adjusted cost basis and net cost of pure insurance of life insurance policies and policy loan and exempt policy tests, which drive corporate-owned insurance planning.",
+  "key_passages": [
+    "s. 307 net cost of pure insurance",
+    "s. 306 exempt policy",
+    "s. 308 prescribed insurance interest values"
+  ],
+  "must_contain": [
+    "Income Tax Regulations"
+  ],
+  "final_url": "https://laws-lois.justice.gc.ca/eng/XML/C.R.C.,_c._945.xml",
+  "content_type": "text/xml",
+  "last_modified": "Thu, 20 Aug 2026 14:10:12 GMT",
+  "bytes": 5696292,
+  "sha256": "bead5a75e99eb4f2e87eecce63e1364b28a74328b18263b3a14fe7d407d27815",
+  "retrieved_at": "2026-11-12T19:32:59.531Z",
+  "file": "sources/raw/ca-itr-full.xml"
+}

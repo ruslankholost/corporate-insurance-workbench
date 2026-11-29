@@ -1,0 +1,30 @@
+{
+  "id": "ca-sc-2018-c12",
+  "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2018_12/FullText.html",
+  "title": "Budget Implementation Act, 2018, No. 1 (S.C. 2018, c. 12), as enacted",
+  "publisher": "Justice Laws Website, Department of Justice Canada",
+  "publisher_group": "Justice Laws (Canada)",
+  "covers": "The amending Act as assented to on 2018-06-21. Section 20 enacts the passive income reduction of the business limit (Income Tax Act s. 125(5.1)(b)) and says which taxation years it applies to. The consolidated Income Tax Act leaves application provisions out.",
+  "authority_level": "A1_STATUTE",
+  "status": "ARCHIVED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "corporate-surplus"
+  ],
+  "currency_note": "The page says: \"This Web page has been archived on the Web.\" Assented to 2018-06-21. Annual statute as enacted: later amendments to the Acts it amends are not in it. Page details: date modified 2026-11-02.",
+  "must_contain": [
+    "Budget Implementation Act, 2018, No. 1",
+    "apply to taxation years that begin after 2018"
+  ],
+  "final_url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2018_12/FullText.html",
+  "content_type": "text/html",
+  "last_modified": null,
+  "retrieved_via": "script",
+  "bytes": 1829976,
+  "sha256": "e3b487a0b65f2c0f2ee0a50ff942a9dd431e91efba5dcc760d88d6f72cb3823a",
+  "retrieved_at": "2026-11-14T20:19:14.919Z",
+  "file": "sources/raw/ca-sc-2018-c12.html"
+}

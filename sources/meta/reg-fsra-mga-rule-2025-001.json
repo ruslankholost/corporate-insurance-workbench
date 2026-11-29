@@ -1,0 +1,28 @@
+{
+  "id": "reg-fsra-mga-rule-2025-001",
+  "url": "https://www.fsrao.ca/sites/default/files/2026-01/2.%20MGA%20RULE_CLEAN-v1_EN_aoda.pdf",
+  "title": "FSRA Rule 2025-001: Life & Health Insurance - Insurance Managing General Agents (clean version)",
+  "publisher": "Financial Services Regulatory Authority of Ontario (FSRA)",
+  "publisher_group": "FSRA",
+  "authority_level": "B2_REGULATOR",
+  "status": "PROPOSED",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "currency_note": "19(1) This Rule will come into force on the later of the date Part XIV.1 of the Act comes into force and 15 days after the Rule is approved by the Minister.",
+  "covers": "Text of the proposed L&H MGA rule: MGA licensing and suitability, tiers, compliance representatives, insurer and MGA screening, training and agent oversight duties, agents' obligations. The PDF does not say whether it is the proposed or approved text. A search result quoting FSRA's rule page says FSRA is pausing work to finalize the rule; status PROPOSED is on that basis and needs a human check because FSRA pages block automated fetch.",
+  "key_passages": [
+    "Section 14 Agents' Obligations",
+    "Section 19 Coming into Force"
+  ],
+  "final_url": "https://www.fsrao.ca/sites/default/files/2026-01/2.%20MGA%20RULE_CLEAN-v1_EN_aoda.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Wed, 21 Jan 2026 13:49:52 GMT",
+  "bytes": 269011,
+  "sha256": "734499b4e7221b7f3d95d5869c87692e2aeab65a618c881fa044de261bba55de",
+  "retrieved_at": "2026-11-12T19:41:38.929Z",
+  "file": "sources/raw/reg-fsra-mga-rule-2025-001.pdf"
+}

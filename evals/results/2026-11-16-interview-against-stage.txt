@@ -1,0 +1,21 @@
+This run will cost about 0.18 US dollars: one analysis by claude-opus-5-5 with the law brought by claude-sonnet-5-5.
+
+Issues (the templates the case calls for)
+   entered the old way (case 7): buy-sell-capital-dividend-account, buy-sell-corporate-redemption
+   entered by the interview (case 17): buy-sell-corporate-redemption
+   Only the old way: buy-sell-capital-dividend-account. Only the interview: none.
+
+Problems the second step shows
+   entered the old way (case 7): price-not-checked, company-can-pay, money-out-of-the-company
+   entered by the interview (case 17): agreement-not-read, price-not-checked, company-can-pay, policy-details-missing
+   Only the old way: money-out-of-the-company. Only the interview: agreement-not-read, policy-details-missing.
+
+Counters
+   the old way: 3 problems, 6 open questions, 5 specialists
+   the interview: 4 problems, 7 open questions, 4 specialists
+
+Red flags the interview case matched: none
+What the checks dropped of what the model named: 0
+
+The interview does not raise the same issues as the case entered by hand. Reading analysis-3; the analysis of the old way was made under analysis-3 on 2026-11-15.
+Spent 0.16 US dollars in 36 seconds.

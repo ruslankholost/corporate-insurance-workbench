@@ -1,0 +1,25 @@
+{
+  "id": "car-bmo-corporate-asset-transfer-plan",
+  "url": "https://www.bmo.com/advisor/PDFs/corporate-asset-transfer-plan-advisor-guide-799e.pdf",
+  "title": "The Corporate Asset Transfer Plan advisor guide",
+  "publisher": "BMO Insurance",
+  "publisher_group": "BMO Insurance",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "BMO Insurance advisor material on corporate-owned insurance planning. Product-concept document.",
+  "final_url": "https://www.bmo.com/advisor/PDFs/corporate-asset-transfer-plan-advisor-guide-799e.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Fri, 11 Apr 2025 20:00:58 GMT",
+  "bytes": 4550075,
+  "sha256": "c398d7d5e5d10fbf480374c376806e8c40cd9fcc7770cdbb29d702032447a430",
+  "retrieved_at": "2026-11-12T19:36:39.469Z",
+  "file": "sources/raw/car-bmo-corporate-asset-transfer-plan.pdf"
+}

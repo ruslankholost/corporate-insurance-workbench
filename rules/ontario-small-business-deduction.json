@@ -1,0 +1,70 @@
+{
+  "id": "ontario-small-business-deduction",
+  "versions": [
+    {
+      "id": "from-2018-06",
+      "status": "ENACTED",
+      "effective_from": "2018-06-21",
+      "effective_to": null,
+      "figures": {},
+      "federal": [
+        {
+          "provision": "Paragraph 125(1)(a)",
+          "taken": true,
+          "how": "The first of the three amounts of which the federal deduction takes the least: the corporation’s income from an active business carried on in Canada, as that paragraph works it out. Ontario small business income starts from the least of this amount, the next one and the Ontario business limit.",
+          "by": { "source": "on-taxation-act-2007", "place": "31-3-a-formula-c-a" },
+          "at": { "source": "ca-ita-full", "place": "125-1-a" }
+        },
+        {
+          "provision": "Paragraph 125(1)(b)",
+          "taken": true,
+          "how": "The second of the three amounts: the corporation’s taxable income for the year, less what that paragraph takes off it.",
+          "by": { "source": "on-taxation-act-2007", "place": "31-3-a-formula-c-b" },
+          "at": { "source": "ca-ita-full", "place": "125-1-b" }
+        },
+        {
+          "provision": "Paragraph 125(1)(c)",
+          "taken": false,
+          "how": "The third of the three amounts, the federal business limit for the year. Ontario puts the corporation’s Ontario business limit in its place.",
+          "by": { "source": "on-taxation-act-2007", "place": "31-3-a-formula-c-c" },
+          "at": { "source": "ca-ita-full", "place": "125-1-c" }
+        },
+        {
+          "provision": "Subsection 125(5.1)",
+          "taken": false,
+          "how": "The reduction of the federal business limit for taxable capital and for passive income. A corporation that would have had the federal deduction with its limit determined without this subsection may deduct the Ontario small business deduction.",
+          "by": { "source": "on-taxation-act-2007", "place": "31-1-b" },
+          "at": { "source": "ca-ita-full", "place": "125-5.1" }
+        }
+      ],
+      "claim": {
+        "statement": "A corporation may deduct the Ontario small business deduction for a taxation year if it made a deduction under section 125 of the federal Income Tax Act for the year, or would have been entitled to one had its federal business limit been determined without reference to subsection 125(5.1) of that Act, which reduces the federal limit for taxable capital and for passive income (Taxation Act, 2007, s. 31(1); paragraph (b) in force June 21, 2018). The deduction is its Ontario small business income for the year multiplied by its small business deduction rate for the year (s. 31(2)). Its Ontario small business income is the least of the amounts under paragraphs 125(1)(a) and (b) of the federal Act and its Ontario business limit, multiplied by its Ontario domestic factor, and never more than its Ontario taxable income (s. 31(3)). The Ontario business limit is not subject to the federal reduction for passive income.",
+        "type": "TAX",
+        "topics": ["general-tax", "corporate-surplus"],
+        "as_of": "2026-11-14",
+        "passages": [
+          { "source": "on-taxation-act-2007", "place": "31-1", "words": "A corporation may, in computing the amount of its tax payable under this Division for a taxation year, deduct an Ontario small business deduction if" },
+          { "source": "on-taxation-act-2007", "place": "31-1-a", "words": "the corporation has made a deduction under section 125 of the Federal Act for the year" },
+          { "source": "on-taxation-act-2007", "place": "31-1-b", "words": "the corporation would have been entitled to a deduction under section 125 of the Federal Act if its business limit for the year under paragraph 125 (1) (c) of that Act had been determined without reference to subsection 125 (5.1) of that Act" },
+          { "source": "on-taxation-act-2007", "place": "31-history-4", "words": "2018, c. 17, Sched. 42, s. 7 - 21/06/2018" },
+          { "source": "on-taxation-act-2007", "place": "31-2", "words": "A corporation’s Ontario small business deduction for a taxation year is the amount determined by multiplying its Ontario small business income for the year by its small business deduction rate for the year" },
+          { "source": "on-taxation-act-2007", "place": "31-3", "words": "A corporation’s Ontario small business income for a taxation year is the lesser of “A” and “B” where" },
+          { "source": "on-taxation-act-2007", "place": "31-3-a-formula-c", "words": "is the least of" },
+          { "source": "on-taxation-act-2007", "place": "31-3-a-formula-c-a", "words": "the amount determined under paragraph 125 (1) (a) of the Federal Act in respect of the corporation for the year" },
+          { "source": "on-taxation-act-2007", "place": "31-3-a-formula-c-b", "words": "the amount determined under paragraph 125 (1) (b) of the Federal Act in respect of the corporation for the year" },
+          { "source": "on-taxation-act-2007", "place": "31-3-a-formula-c-c", "words": "the corporation’s Ontario business limit for the year" },
+          { "source": "on-taxation-act-2007", "place": "31-3-a-formula-d", "words": "is the corporation’s Ontario domestic factor for the year" },
+          { "source": "on-taxation-act-2007", "place": "31-3-b", "words": "is the corporation’s Ontario taxable income for the year" },
+          { "source": "ca-ita-full", "place": "125-1", "words": "an amount equal to the corporation’s small business deduction rate for the taxation year multiplied by the least of" },
+          { "source": "ca-ita-full", "place": "125-1-a", "words": "the amount, if any, by which the total of" },
+          { "source": "ca-ita-full", "place": "125-1-a-i", "words": "the total of all amounts each of which is the amount of income of the corporation for the year from an active business carried on in Canada" },
+          { "source": "ca-ita-full", "place": "125-1-b", "words": "the amount, if any, by which the corporation’s taxable income for the year exceeds the total of" },
+          { "source": "ca-ita-full", "place": "125-1-c", "words": "the corporation’s business limit for the year" },
+          { "source": "ca-ita-full", "place": "125-5.1", "words": "a Canadian-controlled private corporation’s business limit for a particular taxation year ending in a calendar year is the amount, if any, by which its business limit otherwise determined for the particular taxation year exceeds the greater of" },
+          { "source": "cra-ontario-sbd", "place": "ontario-small-business-deduction-p-5", "words": "The Ontario small business limit is not subject to the federal passive income business limit reduction." },
+          { "source": "on-page-corporate-income-tax-rates", "place": "small-business-deduction-p-4", "words": "Ontario does not parallel the federal government measure that phases out the $500,000 small business limit for corporations earning between $50,000 and $150,000 of passive investment income in a taxation year." }
+        ]
+      }
+    }
+  ]
+}

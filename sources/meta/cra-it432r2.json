@@ -1,0 +1,30 @@
+{
+  "id": "cra-it432r2",
+  "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/it432r2/it432r2-e.txt",
+  "title": "IT-432R2 Benefits Conferred on Shareholders (text version)",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "ARCHIVED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "buy-sell"
+  ],
+  "currency_note": "The CRA landing page for IT432R2 is titled ARCHIVED and says: We have archived this page and will not be updating it. The text file itself carries only DATE: February 10, 1995.",
+  "covers": "Archived bulletin on subsection 15(1) shareholder benefits; the landing page is archived, and S3-F1-C1 mentions it. Relevant to corporate-paid premiums or assets used by shareholders.",
+  "key_passages": [],
+  "must_contain": [
+    "Benefits Conferred on Shareholders",
+    "INTERPRETATION BULLETIN"
+  ],
+  "final_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/it432r2/it432r2-e.txt",
+  "content_type": "text/plain",
+  "last_modified": "Sat, 05 May 2018 03:28:23 GMT",
+  "bytes": 32875,
+  "sha256": "1bf1deec56988354e383c4caf1eeff62a817c70e40dc8a632c518e77b1ee507b",
+  "retrieved_at": "2026-11-12T19:35:12.669Z",
+  "file": "sources/raw/cra-it432r2.txt"
+}

@@ -1,0 +1,28 @@
+{
+  "publisher": "Canadian Radio-television and Telecommunications Commission (CRTC)",
+  "publisher_group": "CRTC",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "status": "UNKNOWN",
+  "id": "reg-crtc-bulletin-2012-548",
+  "url": "https://crtc.gc.ca/eng/archive/2012/2012-548.htm",
+  "title": "Compliance and Enforcement Information Bulletin CRTC 2012-548",
+  "covers": "CRTC bulletin interpreting the Electronic Commerce Protection Regulations (CRTC): sender identification, unsubscribe mechanism and how to request express consent.",
+  "must_contain": [
+    "Information Bulletin CRTC 2012-548"
+  ],
+  "currency_note": "Ottawa, 10 October 2012",
+  "final_url": "https://crtc.gc.ca/eng/archive/2012/2012-548.htm",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 30613,
+  "sha256": "68ff8e7936917c9627b3daf2510912c58476d74ed375487f0128d1be2dc627f9",
+  "retrieved_at": "2026-11-12T20:46:20.153Z",
+  "file": "sources/raw/reg-crtc-bulletin-2012-548.html"
+}

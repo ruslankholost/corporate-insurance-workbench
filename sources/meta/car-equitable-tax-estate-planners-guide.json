@@ -1,0 +1,30 @@
+{
+  "id": "car-equitable-tax-estate-planners-guide",
+  "url": "https://cdn.equitable.ca/forms/unsecured/insurance/1569.pdf",
+  "title": "Tax and Estate Planners' Guide to Corporate Life Insurance",
+  "publisher": "The Equitable Life Insurance Company of Canada",
+  "publisher_group": "Equitable",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "estate-liquidity",
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "Equitable's guide to corporate life insurance covering ACB, NCPI, CDA, 148(7), policy loans, collateral loans, 164(6), pipeline and stop-loss. Equitable's view; sales-oriented.",
+  "key_passages": [
+    "pp.9-13 and 15: NCPI/ACB, policy loans, collateral deduction",
+    "pp.11-12: 164(6), pipeline, stop-loss, grandfathering"
+  ],
+  "final_url": "https://cdn.equitable.ca/forms/unsecured/insurance/1569.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Wed, 10 Jun 2020 12:40:37 GMT",
+  "bytes": 1631214,
+  "sha256": "95b8e0f56bb11635dbf57429612192ce46c8b2132ceae48558b3b091bdf53e1b",
+  "retrieved_at": "2026-11-12T19:36:28.381Z",
+  "file": "sources/raw/car-equitable-tax-estate-planners-guide.pdf"
+}

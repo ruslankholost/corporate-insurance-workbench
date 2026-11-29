@@ -1,0 +1,31 @@
+{
+  "id": "ca-casl-act",
+  "url": "https://laws-lois.justice.gc.ca/eng/XML/E-1.6.xml",
+  "title": "Canada's anti-spam legislation (S.C. 2010, c. 23), whole document",
+  "publisher": "Department of Justice Canada, Justice Laws Website",
+  "publisher_group": "Justice Laws (Canada)",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "currency_note": "lims:current-date=\"2026-03-02\" lims:lastAmendedDate=\"2026-01-01\"",
+  "covers": "The Act on commercial electronic messages: consent, identification and unsubscribe requirements for advisor email and text marketing.",
+  "key_passages": [
+    "s. 6 requirements for sending",
+    "s. 10 consent and form"
+  ],
+  "must_contain": [
+    "commercial electronic message"
+  ],
+  "final_url": "https://laws-lois.justice.gc.ca/eng/XML/E-1.6.xml",
+  "content_type": "text/xml",
+  "last_modified": "Wed, 18 Mar 2026 15:59:48 GMT",
+  "bytes": 166215,
+  "sha256": "2c001e6e198c88e80e3ae62ae486bc7f94683152e2605a8877d8a019b1af2c87",
+  "retrieved_at": "2026-11-12T19:33:01.260Z",
+  "file": "sources/raw/ca-casl-act.xml"
+}

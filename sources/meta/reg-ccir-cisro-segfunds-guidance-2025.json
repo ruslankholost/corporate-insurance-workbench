@@ -1,0 +1,29 @@
+{
+  "id": "reg-ccir-cisro-segfunds-guidance-2025",
+  "url": "https://www.ccir-ccrra.org/Documents/View/4001",
+  "title": "CCIR/CISRO Segregated Funds Guidance, November 2025",
+  "publisher": "Canadian Council of Insurance Regulators (CCIR) and Canadian Insurance Services Regulatory Organizations (CISRO)",
+  "publisher_group": "CCIR and CISRO",
+  "authority_level": "B2_REGULATOR",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "licensing-conduct",
+    "corporate-surplus"
+  ],
+  "currency_note": "November 2025",
+  "covers": "Consolidated national expectations for design, sale and servicing of individual variable insurance contracts: Information Folder, Fund Facts, MER and cost reporting, advertising, intermediary disclosure, deferred sales charges. Key if a business owner holds segregated funds inside a corporate structure.",
+  "key_passages": [
+    "Fund Facts requirements",
+    "management expense ratio"
+  ],
+  "final_url": "https://www.ccir-ccrra.org/Documents/View/4001",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 1834475,
+  "sha256": "952c59866d25ed4e54d73ec1cbc64d98da56743ba85738971f19a6b1f3607999",
+  "retrieved_at": "2026-11-12T19:37:28.704Z",
+  "file": "sources/raw/reg-ccir-cisro-segfunds-guidance-2025.pdf"
+}

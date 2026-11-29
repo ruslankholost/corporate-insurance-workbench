@@ -1,0 +1,26 @@
+{
+  "id": "cra-t2sch89-form",
+  "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2sch89/t2sch89-26e.pdf",
+  "title": "Schedule 89 Request for Capital Dividend Account Balance Verification (PDF)",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "buy-sell",
+    "corporate-surplus"
+  ],
+  "currency_note": "Form landing page shows Page details 2026-11-03; PDF file name t2sch89-26e",
+  "covers": "Form to request CRA verification of the CDA balance.",
+  "key_passages": [],
+  "final_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2sch89/t2sch89-26e.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Thu, 05 Nov 2026 16:38:43 GMT",
+  "bytes": 63378,
+  "sha256": "273b1415bd5f0b29dd0da89c24ff59db66fafa7f82b00b9d695276195e6c504c",
+  "retrieved_at": "2026-11-12T19:37:34.362Z",
+  "file": "sources/raw/cra-t2sch89-form.pdf"
+}

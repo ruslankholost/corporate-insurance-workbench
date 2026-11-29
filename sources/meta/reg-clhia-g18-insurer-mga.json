@@ -1,0 +1,24 @@
+{
+  "id": "reg-clhia-g18-insurer-mga",
+  "url": "https://edge.sitecorecloud.io/canadianlif6db0-clhiae7ca-prodc652-d83e/media/Project/CLHIA/CLHIA/Documents/Public/Guidelines/en/G18.pdf",
+  "title": "CLHIA Guideline G18: Insurer-MGA Relationships",
+  "publisher": "Canadian Life and Health Insurance Association (CLHIA)",
+  "publisher_group": "CLHIA",
+  "authority_level": "C1_INDUSTRY",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "currency_note": "Adopted December 9, 2013, effective January 1, 2015",
+  "covers": "Clarifies roles and accountabilities between insurers and MGAs, including that the insurer keeps ultimate responsibility for screening, monitoring and reporting delegated to an MGA. Directly relevant to moving to independent practice through an MGA.",
+  "final_url": "https://edge.sitecorecloud.io/canadianlif6db0-clhiae7ca-prodc652-d83e/media/Project/CLHIA/CLHIA/Documents/Public/Guidelines/en/G18.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Wed, 21 Oct 2026 16:17:03 GMT",
+  "bytes": 226841,
+  "sha256": "6635d1129e47b1cb71ef028c6b3e718932e88e916a3d6a6952ea1f477133715f",
+  "retrieved_at": "2026-11-12T19:35:22.475Z",
+  "file": "sources/raw/reg-clhia-g18-insurer-mga.pdf"
+}

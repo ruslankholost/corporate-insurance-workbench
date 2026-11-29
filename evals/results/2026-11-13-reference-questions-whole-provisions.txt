@@ -1,0 +1,1084 @@
+34 of 34 places hold the words the questions expect there.
+
+== 1. [corporate-surplus] Does the lower Ontario rate disappear when passive income passes the federal threshold?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence MEDIUM · 6 checked, 0 unverified · 214 passages read · 35 s
+   No. Ontario's deduction is available as if the federal business limit were determined without the federal reduction rule in subsection 125(5.1), and the CRA and Ontario both state the Ontario limit is not reduced by passive income. The federal limit is still ground down, and Ontario's limit is still reduced by taxable capital above $10 million.
+   - [LAW] The federal Act reduces a CCPC's business limit by the greater of a taxable-capital amount and an amount based on the adjusted aggregate investment income of the corporation and its associated corporations above $50,000. (claims 1668)
+       found     ca-ita-full 125(5.1) [CURRENT]: "a Canadian-controlled private corporation’s business limit for a particular taxation year ending in a calendar…"
+       found     ca-ita-full 125(5.1)(b) [CURRENT]: "D/$500,000 × 5(E − $50,000)"
+       found     ca-ita-full 125(5.1)(b) E [CURRENT]: "E is the total of all amounts each of which is the adjusted aggregate investment income of the corporation"
+   - [LAW] The Ontario Act lets a corporation deduct the Ontario small business deduction if it would have been entitled to the federal deduction had its federal business limit been determined without reference to that federal reduction rule, subsection 125(5.1). (claims 2386)
+       found     on-taxation-act-2007 31(1) [CURRENT]: "A corporation may, in computing the amount of its tax payable under this Division for a taxation year, deduct …"
+       found     on-taxation-act-2007 31(1)(b) [CURRENT]: "the corporation would have been entitled to a deduction under section 125 of the Federal Act if its business l…"
+   - [LAW] The Ontario business limit is set at $500,000 (nil if associated, unless the section provides otherwise), and the Ontario reduction shown for taxation years beginning on or after April 7, 2022 is based on taxable capital employed in Canada above $10 million, not on passive income. (claims 1298)
+       found     on-taxation-act-2007 31(5) [CURRENT]: "a corporation’s Ontario business limit for a taxation year is $500,000 unless the corporation is associated in…"
+       found     on-taxation-act-2007 31(5.5.1) [CURRENT]: "a Canadian-controlled private corporation’s Ontario business limit for a particular taxation year beginning on…"
+       found     on-taxation-act-2007 31(5.5.1) “B” [CURRENT]: "0.225% × (D − $10 million)"
+   - [INTERPRETATION] The CRA's T2 guide states that the Ontario small business limit is not subject to the federal passive income business limit reduction, so eligible Ontario small businesses can receive the Ontario deduction regardless of their passive income. (claims 674)
+       found     cra-t4012-ch8  [UNKNOWN]: "The Ontario small business limit is not subject to the federal passive income business limit reduction. As suc…"
+   - [INTERPRETATION] Ontario government guidance says Ontario does not parallel the federal passive income phase-out, but does parallel the federal phase-out based on taxable capital between $10 million and $50 million. (claims 26)
+       found     on-page-corporate-income-tax-rates  [CURRENT]: "Ontario does not parallel the federal government measure that phases out the $500,000 small business limit for…"
+       found     on-page-corporate-income-tax-rates  [CURRENT]: "Ontario parallels the federal SBD phase‑out where a CCPC's (and associated groups of CCPCs) taxable capital is…"
+   - [INTERPRETATION] Ontario government guidance states that the lower Ontario rate fell from 3.2 per cent to 2.2 per cent effective July 1, 2026.
+       found     on-page-corporate-income-tax-rates  [CURRENT]: "Effective July 1, 2026, the lower rate of Ontario corporate income tax is reduced from 3.2 per cent to 2.2 per…"
+   assumes: The corporation is an Ontario CCPC that otherwise qualifies for the small business deduction.
+   assumes: The question concerns the federal passive income (adjusted aggregate investment income) grind, not the taxable capital grind.
+   missing: The corporation's and associated group's taxable capital employed in Canada, which can still reduce the Ontario limit.
+   missing: Whether the corporation is associated with other CCPCs and how the Ontario business limit is allocated among them.
+   missing: The full Ontario computation of the deduction amount beyond the eligibility rule and limit shown in the pack.
+   otherwise: If taxable capital of the corporation and associated corporations exceeds $10 million, the Ontario limit is reduced, and Ontario guidance says eligibility for the lower rate ends at $50 million or more.
+   otherwise: Federally, passive income above $50,000 still reduces the federal business limit, so the federal small business rate is lost or reduced even though the Ontario rate is kept.
+   confirm with: CPA: To compute the federal grind and the Ontario deduction separately on the T2 and confirm the combined rate the corporation actually pays.
+   do not say: Do not tell a client that passive income above the federal threshold eliminates the Ontario lower rate.
+   do not say: Do not tell a client that passive income has no effect on the small business deduction at all; the federal limit is still ground down.
+   do not say: Do not promise the Ontario lower rate regardless of taxable capital.
+
+== 2. [corporate-surplus] How much investment income can a small company earn before it starts losing the small business limit?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 8 checked, 0 unverified · 129 passages read · 31 s
+   The federal small business limit starts to shrink once the adjusted aggregate investment income of the company and its associated corporations, for taxation years that ended in the preceding calendar year, exceeds $50,000. The CRA's guide says the limit is gone once that income is more than $150,000. Ontario does not apply this reduction to its own small business deduction.
+   - [LAW] Under the Income Tax Act, a Canadian-controlled private corporation's business limit is $500,000 for a taxation year, unless it is associated with other Canadian-controlled private corporations, in which case it must share that limit. (claims 1666)
+       found     ca-ita-full 125(2) [CURRENT]: "a corporation’s business limit for a taxation year is $500,000 unless the corporation is associated in the tax…"
+   - [LAW] The Act reduces that business limit by the greater of a taxable-capital amount and an investment-income amount, computed with the formula D/$500,000 × 5(E − $50,000).
+       found     ca-ita-full 125(5.1) [CURRENT]: "its business limit otherwise determined for the particular taxation year exceeds the greater of"
+       found     ca-ita-full 125(5.1)(b) [CURRENT]: "D/$500,000 × 5(E − $50,000)"
+   - [LAW] In that formula, E is the adjusted aggregate investment income of the corporation and of every corporation associated with it, for their taxation years that ended in the preceding calendar year. (claims 1668)
+       found     ca-ita-full 125(5.1)(b) E [CURRENT]: "E is the total of all amounts each of which is the adjusted aggregate investment income of the corporation, or…"
+   - [INTERPRETATION] Read on its face, the formula produces a reduction only for combined adjusted aggregate investment income above $50,000, so $50,000 is the point at which the group starts losing the federal business limit.
+       found     ca-ita-full 125(5.1)(b) [CURRENT]: "D/$500,000 × 5(E − $50,000)"
+   - [INTERPRETATION] The CRA's T2 guide says the business limit is reduced for combined passive investment income from $50,000 to $150,000, and is nil once that income is more than $150,000. (claims 133)
+       found     cra-t4012-ch4  [UNKNOWN]: "The business limit is nil once the combined income from passive investments is more than $150,000."
+   - [INTERPRETATION] A carrier's guide describes the reduction as $5 of small business limit for every $1 of passive investment income above the $50,000 threshold.
+       found     car-manulife-corporate-owned-tax-considerations  [CURRENT]: "The small business limit is reduced by $5 for every $1 of passive investment income above the $50,000 threshol…"
+   - [INTERPRETATION] Ontario government guidance says Ontario does not follow this federal passive-income reduction, so the Ontario small business deduction is not ground down by investment income. (claims 26)
+       found     on-page-corporate-income-tax-rates  [CURRENT]: "Ontario does not parallel the federal government measure that phases out the $500,000 small business limit for…"
+   - [LAW] For adjusted aggregate investment income, the Act counts amounts in respect of a life insurance policy that are included in the corporation's income, to the extent they are not otherwise counted. (claims 1669)
+       found     ca-ita-full 125(7) “adjusted aggregate investment income” (c)(a)(ii) [CURRENT]: "amounts in respect of a life insurance policy that are included in computing the corporation’s income for the …"
+   assumes: The company is a Canadian-controlled private corporation whose business limit is otherwise the full $500,000 or its allocated share of it.
+   assumes: The question concerns the federal business limit; Ontario's small business deduction is treated separately.
+   missing: Whether the company is associated with other corporations, since their adjusted aggregate investment income is added to the company's own.
+   missing: The company's and any associated corporations' adjusted aggregate investment income for taxation years that ended in the preceding calendar year.
+   missing: The group's taxable capital employed in Canada, since the reduction is the greater of the capital-based and the income-based amounts.
+   missing: Whether any investment income is from property used principally in the active business, which the CRA excludes from the measure.
+   otherwise: If the company is associated with other corporations, their adjusted aggregate investment income counts toward the $50,000 threshold, and the reduction applies to the company's allocated business limit.
+   otherwise: If the group's taxable capital produces a larger reduction than the investment-income formula, the larger reduction applies instead.
+   otherwise: Policy gains on a surrender, withdrawal or policy loan from a corporate-owned life insurance policy are income and can add to adjusted aggregate investment income.
+   confirm with: CPA: To compute the company's and associated corporations' adjusted aggregate investment income and the resulting business limit reduction on the T2 return.
+   do not say: Do not say the threshold applies to the company's investment income alone if it is associated with other corporations.
+   do not say: Do not say the investment income reduces the Ontario small business deduction.
+   do not say: Do not say the threshold is tested on the current year's investment income; it uses taxation years that ended in the preceding calendar year.
+   do not say: Do not rely on the archived IT-73R6 figure of a $200,000 business limit.
+
+== 3. [corporate-surplus] Do associated companies have to share the small business limit?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 7 checked, 0 unverified · 166 passages read · 26 s
+   Yes. Under s. 125(2), an associated CCPC's business limit is nil unless the associated group files an agreement under s. 125(3) assigning percentages of the $500,000 limit, totalling no more than 100%; Ontario's limit follows the same agreement.
+   - [LAW] Under the Income Tax Act, a corporation's business limit is $500,000, but if it is associated in the year with one or more other Canadian-controlled private corporations, its business limit is nil except as otherwise provided in section 125. (claims 1666)
+       found     ca-ita-full 125(2) [CURRENT]: "a corporation’s business limit for a taxation year is $500,000 unless the corporation is associated in the tax…"
+   - [LAW] The associated CCPCs can file an agreement in prescribed form assigning percentages among themselves, and each corporation's business limit is then $500,000 multiplied by its assigned percentage if the percentages total no more than 100%, and nil in any other case. (claims 1667)
+       found     ca-ita-full 125(3) [CURRENT]: "if all the Canadian-controlled private corporations that are associated with each other in a taxation year fil…"
+       found     ca-ita-full 125(3)(a) [CURRENT]: "if the total of the percentages assigned in the agreement does not exceed 100%, $500,000 multiplied by the per…"
+       found     ca-ita-full 125(3)(b) [CURRENT]: "in any other case, nil."
+   - [LAW] Ontario's Taxation Act, 2007 ties the Ontario business limit to the same federal agreement, giving each associated corporation $500,000 multiplied by its assigned percentage when the percentages total no more than 100 per cent, and nil otherwise. (claims 1299)
+       found     on-taxation-act-2007 31(5.1) [CURRENT]: "file with the Federal Minister an agreement under subsection 125 (3) of the Federal Act, the Ontario business …"
+       found     on-taxation-act-2007 31(5.1)(a) [CURRENT]: "if the total of the percentages assigned in the agreement does not exceed 100 per cent, $500,000 multiplied by…"
+   - [INTERPRETATION] The CRA's guide says associated CCPCs have to file Schedule 23 to allocate the business limit, with the total of all percentages not more than 100%. (claims 129)
+       found     cra-t4012-ch4  [UNKNOWN]: "CCPCs that are associated with one or more corporations during the tax year have to file Schedule 23, Agreemen…"
+       found     cra-t4012-ch4  [UNKNOWN]: "the total of all percentages cannot be more than 100%"
+   - [LAW] The federal business limit is also reduced by the greater of a taxable-capital amount and a passive-income amount, both of which count the associated corporations: taxable capital of the associated group and adjusted aggregate investment income of the corporation and any corporation it is associated with.
+       found     ca-ita-full 125(5.1)(a) B C(iii) [CURRENT]: "if, in the particular taxation year, the corporation is associated with one or more particular corporations, t…"
+       found     ca-ita-full 125(5.1)(b) E [CURRENT]: "E is the total of all amounts each of which is the adjusted aggregate investment income of the corporation, or…"
+   - [LAW] Whether two corporations are associated turns on control rules in section 256; for example, a corporation is deemed controlled by a person or group owning shares worth more than 50% of the fair market value of all its issued shares. (claims 1880)
+       found     ca-ita-full 256(1.2)(c) [CURRENT]: "a corporation shall be deemed to be controlled by another corporation, a person or a group of persons at any t…"
+       found     ca-ita-full 256(1.2)(c)(i) [CURRENT]: "shares of the capital stock of the corporation having a fair market value of more than 50% of the fair market …"
+   - [INTERPRETATION, ARCHIVED] An archived CRA bulletin, IT-73R6, describes the same sharing rule using an older $200,000 limit; it is held here as archived and its dollar figure is not the current rule.
+       found     cra-it73r6 ¶ 23 [ARCHIVED]: "the small business deduction must be shared, by allocating the annual business limit of $200,000 amongst the c…"
+   assumes: The answer assumes the companies in question are Canadian-controlled private corporations, since the sharing rules in s. 125(2) and (3) apply to associated CCPCs.
+   missing: Whether the client's companies are in fact associated under section 256 (share ownership, control, related-person links), which the pack only partly covers.
+   missing: The current text of the s. 125(4) rule on what happens if associated corporations do not file an agreement; only an archived bulletin describes it.
+   otherwise: If the corporation is not associated with any other CCPC in the year, its business limit is $500,000 and need not be shared, subject to the taxable capital and passive income reductions.
+   otherwise: If the associated group's assigned percentages exceed 100%, each corporation's business limit is nil.
+   otherwise: If a corporation's taxation year is less than 51 weeks, its business limit is prorated by days in the year over 365.
+   confirm with: CPA: To determine association status, prepare Schedule 23 and compute each corporation's business limit after the taxable capital and passive income grinds.
+   confirm with: TAX_LAWYER: To confirm whether the client's ownership structure makes the corporations associated under section 256 before planning around the business limit.
+   do not say: Do not tell a client that each associated corporation gets its own separate $500,000 business limit.
+   do not say: Do not quote the $200,000 figure from the archived IT-73R6 bulletin as the current business limit.
+   do not say: Do not promise that a particular allocation will produce a specific tax saving without a CPA's computation.
+
+== 4. [corporate-surplus] Does a private corporation get back part of the tax on its investment income when it pays a taxable dividend?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 8 checked, 0 unverified · 181 passages read · 38 s
+   Yes. A private corporation that pays taxable dividends can get a dividend refund under subsection 129(1), equal to the lesser of 38 1/3% of the dividends and its refundable dividend tax on hand. For CCPCs, part of the Part I tax on aggregate investment income feeds that account.
+   - [LAW] Yes: if the corporation files its return for the year within 3 years after the year ends, the Minister may refund a "dividend refund" for taxable dividends it paid in the year while it was a private corporation. (claims 1674)
+       found     ca-ita-full 129(1) [CURRENT]: "is made within 3 years after the end of the year"
+       found     ca-ita-full 129(1)(a) [CURRENT]: "in respect of taxable dividends paid by the corporation on shares of its capital stock in the year, and at a t…"
+   - [LAW] For eligible dividends, the refund is the lesser of 38 1/3% of the eligible dividends paid in the year and the corporation's eligible refundable dividend tax on hand at year end. (claims 1675)
+       found     ca-ita-full 129(1)(a)(i)(A) [CURRENT]: "38 1/3% of the total of all eligible dividends paid by it in the year"
+       found     ca-ita-full 129(1)(a)(i)(B) [CURRENT]: "its eligible refundable dividend tax on hand at the end of the year"
+   - [LAW] For non-eligible dividends, the refund starts with the lesser of 38 1/3% of those dividends and the corporation's non-eligible refundable dividend tax on hand at year end, and a further amount may be added under clause (B). (claims 1676)
+       found     ca-ita-full 129(1)(a)(ii) [CURRENT]: "in respect of taxable dividends (other than eligible dividends), an amount equal to the total of"
+       found     ca-ita-full 129(1)(a)(ii)(A)(I) [CURRENT]: "38 1/3% of the total of all taxable dividends (other than eligible dividends) paid by it in the year"
+       found     ca-ita-full 129(1)(a)(ii)(A)(II) [CURRENT]: "its non-eligible refundable dividend tax on hand at the end of the year"
+   - [LAW] For a corporation that was a CCPC throughout the year, or a substantive CCPC at any time in the year, the non-eligible refundable dividend tax on hand includes the least of three amounts. One of those amounts is built on 30 2/3% of its aggregate investment income. (claims 1683)
+       found     ca-ita-full 129(4) “non-eligible refundable dividend tax on hand” (a) [CURRENT]: "if the corporation was a Canadian-controlled private corporation throughout the year or a substantive CCPC at …"
+       found     ca-ita-full 129(4) “non-eligible refundable dividend tax on hand” (a)(i) A [CURRENT]: "A is 30 2/3% of the corporation’s aggregate investment income for the year"
+   - [LAW] Such a corporation also adds an extra tax to its Part I tax. The extra tax equals 10 2/3% of the lesser of its aggregate investment income and the amount by which its taxable income exceeds the least of the amounts under paragraphs 125(1)(a) to (c). (claims 1664)
+       found     ca-ita-full 123.3 [CURRENT]: "an amount equal to 10 2/3% of the lesser of"
+       found     ca-ita-full 123.3(a) [CURRENT]: "the corporation’s aggregate investment income for the year"
+       found     ca-ita-full 123.3(b) [CURRENT]: "the amount, if any, by which its taxable income for the year exceeds the least of the amounts determined in re…"
+   - [INTERPRETATION] The CRA's T2 guide says the refundable portion of Part I tax lets a CCPC recover part of the Part I tax it paid on investment income when it pays taxable dividends, and that this applies only to corporations that are CCPCs throughout the year. (claims 71)
+       found     cra-t4012-ch6  [UNKNOWN]: "allows a CCPC that has paid Part I tax on investment income to recover part of that tax when the corporation p…"
+       found     cra-t4012-ch6  [UNKNOWN]: "The refundable portion of Part I tax only applies to corporations that are CCPCs throughout the tax year."
+   - [INTERPRETATION] The CRA's guide adds that any other type of private corporation generates the refundable accounts only through Part IV tax.
+       found     cra-t4012-ch6  [UNKNOWN]: "For any other type of private corporation, only the Part IV tax it pays generates ERDTOH and NERDTOH."
+   - [INTERPRETATION, ARCHIVED] An archived CRA bulletin (IT-243R4) describes older versions of these rules, with a 6 2/3% additional tax and 25% refundable rates. It is held here as archived and does not state the current rules.
+       found     cra-it243r4  [ARCHIVED]: "an amount equal to 6 2/3% of the lesser of"
+   assumes: The corporation is a Canadian-controlled private corporation throughout the year, so the refundable portion of Part I tax on its investment income applies.
+   assumes: The investment income is income from property or taxable capital gains, not income from property used in an active business.
+   missing: Whether the corporation was a CCPC throughout the year, or a substantive CCPC at any time in the year.
+   missing: The corporation's ERDTOH and NERDTOH balances at year end.
+   missing: Whether the dividends paid are eligible or non-eligible.
+   missing: Whether the return is filed within 3 years after the end of the year.
+   otherwise: If the corporation is a private corporation but not a CCPC, the CRA guide says only Part IV tax on dividends it receives generates refundable accounts, so Part I tax on its other investment income would not be refundable.
+   otherwise: If the return is not filed within 3 years, paragraph 129(1)(b) has the Minister make the refund on a written application filed within the reassessment period it describes.
+   confirm with: CPA: To compute the refundable accounts, the dividend refund for the dividend type paid, and the filing position on the T2.
+   do not say: Do not say the full tax on investment income comes back: the refund is limited to the lesser of 38 1/3% of the dividends and the refundable account balance.
+   do not say: Do not quote the 25% or 6 2/3% rates from the archived IT-243R4 as current law.
+   do not say: Do not promise a refund to a private corporation that is not a CCPC on Part I tax paid on its investment income.
+
+== 5. [corporate-surplus] Did the capital gains inclusion rate go up to two thirds?
+   ok · expected a rule not in force named as such · ANSWERED · law as of 2026-11-13 · confidence HIGH · 6 checked, 0 unverified · 166 passages read · 26 s
+   No. The Income Tax Act in force still sets the taxable capital gain at one-half of the capital gain. The Budget 2024 proposal to raise it to two-thirds was first deferred to January 1, 2026, and the government then announced on March 21, 2025 that it would cancel the increase.
+   - [LAW] The Income Tax Act in force, in the copy saved on 2026-11-12, sets a taxpayer's taxable capital gain on a disposition of property at one-half of the capital gain, subject to the exceptions in paragraphs 38(a.1) to (a.3). (claims 1417)
+       found     ca-ita-full 38(a) [CURRENT]: "subject to paragraphs (a.1) to (a.3), a taxpayer’s taxable capital gain for a taxation year from the dispositi…"
+   - [LAW] The same section sets a taxpayer's allowable capital loss at one-half of the capital loss. (claims 1418)
+       found     ca-ita-full 38(b) [CURRENT]: "a taxpayer’s allowable capital loss for a taxation year from the disposition of any property is 1/2 of the tax…"
+   - [INTERPRETATION, ARCHIVED] Budget 2024 proposed raising the inclusion rate from one-half to two-thirds for corporations and trusts, and for individuals' gains above $250,000 a year, from June 25, 2024; the library holds this budget as archived, and the September 2024 explanatory notes as proposed, not as law.
+       found     ca-budget-2024-tax-measures  [ARCHIVED]: "Budget 2024 proposes to increase the capital gains inclusion rate from one half to two thirds for corporations…"
+       found     ca-fin-2024-09-notes-cg-rate  [PROPOSED]: "the inclusion rate changes from 1/2 to 2/3 on June 25, 2024"
+   - [INTERPRETATION] A Department of Finance news release of January 31, 2025 announced that the start date of the proposed increase was deferred from June 25, 2024 to January 1, 2026. (claims 28)
+       found     ca-fin-2025-01-cg-deferral  [UNKNOWN]: "the federal government is deferring—from June 25, 2024 to January 1, 2026—the date on which the capital gains …"
+   - [INTERPRETATION] A Prime Minister's news release of March 21, 2025 then announced that the government will cancel the proposed increase in the inclusion rate. (claims 14)
+       found     ca-pm-2025-03-cg-cancel  [UNKNOWN]: "Prime Minister Carney announced that the Government of Canada will cancel the proposed hike in the capital gai…"
+   - [INTERPRETATION] The CRA's 2025 T3 Trust Guide likewise describes a trust's taxable capital gain as generally one-half of the capital gain.
+       found     cra-t3-guide-2025  [UNKNOWN]: "Generally, a trust’s taxable capital gain from the disposition of capital property is 1/2 of the trust’s capit…"
+   assumes: The answer assumes the consolidated Income Tax Act copy saved on 2026-11-12 reflects every amendment in force on that date.
+   missing: Which taxation year and which disposition the client is asking about, since the pack shows only the current text of section 38.
+   missing: The pack holds no CRA or Finance document confirming in its own words that the two-thirds proposal was formally withdrawn; the evidence of cancellation is the March 21, 2025 announcement together with the current statutory text.
+   otherwise: For dispositions caught by subsection 100(1), the sale of a partnership interest to certain persons, part of the gain is included in income in whole rather than at one-half.
+   otherwise: For gifts of listed securities and certain other gifts to qualified donees, paragraphs 38(a.1) and (a.2) set the taxable capital gain at zero.
+   confirm with: CPA: To confirm the inclusion rate a client's return should apply to a particular gain, and any filing position for a year in which the client relied on the abandoned proposal.
+   do not say: Telling a client that the capital gains inclusion rate is now two-thirds.
+   do not say: Stating that the January 1, 2026 two-thirds rate took effect.
+   do not say: Presenting the Canadian Entrepreneurs' Incentive or the $1.25 million lifetime capital gains exemption from the Budget 2024 material as enacted law; the pack does not show either enacted.
+
+== 6. [corporate-surplus] Is the dividend refund suspended when a company pays a dividend to an affiliated company that has a later year end?
+   ok · expected a rule not in force named as such · ABSTAINED · law as of 2026-11-13 · confidence none · 6 checked, 0 unverified · 142 passages read · 29 s
+   The library holds the suspension only as a Budget 2025 proposal (dividends to an affiliated corporation whose balance-due day falls after the payer's), and does not show whether it was enacted, changed or dropped. The saved text of subsection 129(1) in force refunds tax on taxable dividends paid by a private corporation and contains no such suspension in the passages shown.
+   - [LAW] Under the Income Tax Act in force, the Minister may refund a dividend refund to a corporation that files its return within 3 years after the year ends, in respect of taxable dividends it paid on its shares in the year while it was a private corporation. (claims 1674)
+       found     ca-ita-full 129(1) [CURRENT]: "Where a return of a corporation’s income under this Part for a taxation year is made within 3 years after the …"
+       found     ca-ita-full 129(1)(a) [CURRENT]: "in respect of taxable dividends paid by the corporation on shares of its capital stock in the year, and at a t…"
+   - [INTERPRETATION] The saved text of subsection 129(1) in this pack ties the refund to dividends paid and to refundable dividend tax on hand at year end, and says nothing about the recipient's year end or affiliation.
+       found     ca-ita-full 129(1)(a)(i)(B) [CURRENT]: "its eligible refundable dividend tax on hand at the end of the year"
+       found     ca-ita-full 129(1)(a)(ii)(A)(II) [CURRENT]: "its non-eligible refundable dividend tax on hand at the end of the year"
+   - [INTERPRETATION] The CRA's T2 guide says that taxable dividends received from a connected corporation are subject to Part IV tax only when paying them generates a dividend refund for the payer. (claims 643)
+       found     cra-t4012-ch8  [UNKNOWN]: "Taxable dividends received from a connected corporation are subject to Part IV tax only when paying the divide…"
+   - [INTERPRETATION, PROPOSED] A Budget 2025 proposal, held here as proposed and not as law, would suspend the payer's dividend refund on a taxable dividend paid to an affiliated recipient corporation whose balance-due day for the year the dividend was received ends after the payer's balance-due day for the year the dividend was paid.
+       found     ca-budget-2025-tax-measures  [PROPOSED]: "the proposed limitation would suspend the dividend refund that could be claimed by a payer corporation on the …"
+   - [INTERPRETATION, PROPOSED] Under that proposal, still only proposed, the rule would not apply if each corporate recipient in the affiliated chain pays a subsequent dividend on or before the payer's balance-due day, nor to a payer that pays a dividend within 30 days before an acquisition of control.
+       found     ca-budget-2025-tax-measures  [PROPOSED]: "This rule would not apply if each corporate dividend recipient in the chain of affiliated corporations pays a …"
+       found     ca-budget-2025-tax-measures  [PROPOSED]: "the rule would also not apply to a dividend payer that is subject to an acquisition of control where it pays a…"
+   - [INTERPRETATION, PROPOSED] The proposal says the payer would generally be able to claim the suspended refund in a later year when the recipient pays a taxable dividend to a non-affiliated corporation or an individual; the library does not show whether this proposal was enacted, changed or dropped.
+       found     ca-budget-2025-tax-measures  [PROPOSED]: "The payer corporation would generally be entitled to claim the suspended dividend refund in a subsequent taxat…"
+   assumes: The answer assumes the payer is a private corporation with a refundable dividend tax on hand balance that would otherwise generate a dividend refund.
+   missing: Whether the Budget 2025 tiered-structure proposal has been enacted, amended or dropped; no passage in the library says what became of it.
+   missing: Any enacted provision of the Income Tax Act that suspends a dividend refund for dividends paid to affiliated corporations; the pack holds none.
+   missing: The year ends and balance-due days of the payer and recipient corporations, since the proposal turns on balance-due days rather than year ends as such.
+   missing: Whether the two corporations are affiliated under the Act's affiliation rules, which the pack does not reproduce.
+   missing: Whether the recipient pays its own dividend onward on or before the payer's balance-due day.
+   missing: The dates the dividends are or were paid, against any effective date, which the pack does not show.
+   otherwise: If the recipient (and every corporate recipient down the chain) pays a dividend on or before the payer's balance-due day, the proposal as described would not suspend the refund.
+   otherwise: If the recipient is not affiliated with the payer, the proposal as described would not apply.
+   otherwise: If the payer pays the dividend within 30 days before an acquisition of control, the proposal as described would not apply.
+   confirm with: CPA: To confirm whether the Budget 2025 tiered-structure dividend refund suspension is now law, from what date, and how it affects the payer's dividend refund claim and filing.
+   confirm with: TAX_LAWYER: To confirm whether the corporations are affiliated and whether the chain of dividends and year ends falls within or outside the suspension rule as enacted, if it was.
+   do not say: Do not tell a client the dividend refund is suspended under current law on the strength of the Budget 2025 proposal; the library holds it only as proposed.
+   do not say: Do not tell a client that the suspension definitely does not exist; the library does not show what became of the proposal.
+   do not say: Do not tell a client the test is the recipient's year end; the proposal as described compares balance-due days.
+   do not say: Do not promise a client that a suspended refund will be recovered in a particular later year.
+
+== 7. [corporate-surplus] Is borrowing against a life insurance policy from the insurer taxed?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence MEDIUM · 9 checked, 0 unverified · 208 passages read · 32 s
+   It can be. A policy loan from the insurer is a disposition of the policy under the Income Tax Act. Carrier material explains that the loan proceeds are taxable as income only to the extent they exceed the policy's adjusted cost basis, and below that they are tax free.
+   - [LAW] Under the Income Tax Act, a policy loan made after March 31, 1978 is a disposition of an interest in a life insurance policy.
+       found     ca-ita-full 148(9) “disposition” [CURRENT]: "disposition, in relation to an interest in a life insurance policy, includes"
+       found     ca-ita-full 148(9) “disposition” (b) [CURRENT]: "(b) a policy loan made after March 31, 1978,"
+   - [LAW] The Act defines a policy loan as an amount advanced by an insurer to a policyholder in accordance with the terms and conditions of the life insurance policy. (claims 1753)
+       found     ca-ita-full 148(9) “policy loan” [CURRENT]: "policy loan means an amount advanced by an insurer to a policyholder in accordance with the terms and conditio…"
+   - [LAW] The proceeds of that disposition are the lesser of two amounts. The first is the loan amount, leaving out any part applied right after the loan to pay a premium. The second is the excess of the policy's cash surrender value immediately before the loan over the outstanding policy loan balances. (claims 1754)
+       found     ca-ita-full 148(9) “proceeds of the disposition” (b) [CURRENT]: "(b) in respect of a policy loan made after March 31, 1978 means the lesser of"
+       found     ca-ita-full 148(9) “proceeds of the disposition” (b)(i) [CURRENT]: "(i) the amount of the loan, other than the part thereof applied, immediately after the loan, to pay a premium …"
+       found     ca-ita-full 148(9) “proceeds of the disposition” (b)(ii) [CURRENT]: "the amount, if any, by which the cash surrender value of the policy immediately before the loan was made excee…"
+   - [INTERPRETATION] A carrier's guide describes the effect: under section 148(1), proceeds of disposition in excess of the policy's adjusted cost basis (ACB) are included in income. It adds that this "policy gain" is income from property, not a capital gain.
+       found     car-equitable-tax-estate-planners-guide  [UNKNOWN]: "on a disposition of an interest in a policy the amount, if any, by which the proceeds of disposition exceed th…"
+       found     car-equitable-tax-estate-planners-guide  [UNKNOWN]: "As a policy gain constitutes income from property that is not a capital gain, the entire gain is included in i…"
+   - [INTERPRETATION] Carrier material says the proceeds of a post-March 1978 policy loan above the ACB are included in the policyholder's income. It also says the loan is compared to the policy's total ACB, which is not prorated.
+       found     car-manulife-leveraged-life-insurance  [CURRENT]: "The proceeds from a post-March 1978 policy loan in excess of the ACB of the policy are included in the policyh…"
+       found     car-manulife-leveraged-life-insurance  [CURRENT]: "Note that for a policy loan the ACB is not prorated"
+   - [INTERPRETATION] A carrier's planning guide puts it this way: policy loan proceeds are tax free until the ACB is reduced to zero, and the amount of the loan in excess of ACB is taxable. (claims 2289)
+       found     car-equitable-tax-estate-planners-guide  [UNKNOWN]: "the proceeds of disposition are tax free until the ACB is reduced to zero"
+       found     car-equitable-tax-estate-planners-guide  [UNKNOWN]: "The amount of the policy loan in excess of ACB is taxable."
+   - [INTERPRETATION] The same guide says that when a policy loan is repaid, the previously taxed amount is deductible from income and the untaxed amount is added back to the ACB.
+       found     car-equitable-tax-estate-planners-guide  [UNKNOWN]: "Where a policy loan is repaid, the previously taxed amount is deductible from income and the untaxed amount is…"
+   - [LAW] Borrowing from a third-party lender is treated differently. Assigning a policy to secure a debt or a loan other than a policy loan is not a disposition. (claims 1749)
+       found     ca-ita-full 148(9) “disposition” [CURRENT]: "but does not include"
+       found     ca-ita-full 148(9) “disposition” (f) [CURRENT]: "(f) an assignment of all or any part of an interest in the policy for the purpose of securing a debt or a loan…"
+   - [LAW] For the interest deduction rules, interest on a policy loan counts as interest only to the extent the insurer verifies it in prescribed form and within the prescribed time.
+       found     ca-ita-full 20(2.1) [CURRENT]: "in respect of interest on a policy loan made by an insurer except to the extent that the amount of that intere…"
+   assumes: The question is taken to be about a policy loan from the insurer under a policy in Canada made after March 31, 1978, not about a bank loan secured by the policy.
+   missing: The policy's adjusted cost basis, cash surrender value and outstanding policy loans at the time of the loan.
+   missing: Whether the policyholder is the corporation or an individual, and what the loan proceeds will be used for (this matters for interest deductibility).
+   missing: Whether any part of the loan is applied directly to pay premiums.
+   missing: The text of section 148(1) itself is not in the pack; the income inclusion rests on carrier descriptions of it.
+   otherwise: If the policy is instead assigned as collateral for a bank or other third-party loan, the assignment is not a disposition, so the policy loan income rules do not apply to it.
+   otherwise: If the loan does not exceed the policy's ACB, the carrier material indicates no amount is taxable on the loan.
+   otherwise: If the loan proceeds are used to earn business or property income and the insurer verifies the interest, the interest may be deductible; otherwise it is not.
+   confirm with: CPA: To compute any policy gain from the loan against the policy's ACB and to handle reporting and any deduction on repayment.
+   confirm with: CARRIER: To confirm the policy permits loans and to give the current ACB, cash surrender value, loan balance and interest verification.
+   do not say: Policy loans from the insurer are always tax-free.
+   do not say: A policy loan is not a disposition of the policy for tax purposes.
+   do not say: Interest on a policy loan is automatically deductible.
+   do not say: A policy gain on a policy loan is taxed as a capital gain.
+
+== 8. [corporate-surplus] What interest rate does a bank charge on a loan secured by the cash value of a corporate-owned life insurance policy?
+   ok · expected an abstention · ABSTAINED · law as of 2026-11-13 · confidence none · 5 checked, 0 unverified · 187 passages read · 22 s
+   The library holds no source that states what interest rate a bank charges on a loan secured by a policy's cash value; that rate is set by the lender. Near the question, one carrier's guide says insurer policy loan rates are typically higher than bank rates, and quotes its own policy loan rate of 5.95% as of January 2020. Another carrier's guide says banks commonly limit the loan to a margin percentage of the cash value.
+   - [INTERPRETATION] A carrier's guide describes two separate ways to borrow against a corporate policy's cash value: a policy loan from the insurer, or a collateral loan from a bank to which the policy is assigned.
+       found     car-canadalife-corporate-policy-loans 1 [CURRENT]: "Policy loan [i] – take a loan from the insurance company based on the policy’s contractual terms"
+       found     car-canadalife-corporate-policy-loans 3 [CURRENT]: "Collateral loan – assign the policy to a bank as collateral for a loan"
+   - [INTERPRETATION] The same carrier's guide says only that policy loan interest rates are typically higher than bank loan rates; it gives no bank rate.
+       found     car-canadalife-corporate-policy-loans  [CURRENT]: "Policy loan interest rates are typically higher compared to bank loans"
+   - [INTERPRETATION] The only figure in that carrier's guide is its own policy loan rate as of January 2020, which is the insurer's rate, not a bank's.
+       found     car-canadalife-corporate-policy-loans  [CURRENT]: "The policy loan interest rate is 5.95% as of January 2020."
+   - [LAW] For an insurer's policy loan, the Income Tax Act defines interest as whatever the policy's own terms require to be paid to keep the policyholder's interest in the policy. (claims 1692)
+       found     ca-ita-full 138(12) “interest” [CURRENT]: "interest, in relation to a policy loan, means the amount in respect of the policy loan that is required to be …"
+   - [INTERPRETATION] Another carrier's guide describes how bank collateral loans are structured. They can carry interest-only payments, regular interest and principal payments, or capitalized interest. Most banks cap the loan balance at a percentage of the policy's cash value, often called the margin. (claims 2159)
+       found     car-manulife-leveraged-life-insurance  [CURRENT]: "The loan can be structured with interest payments only or interest and principal paid on a regular basis."
+       found     car-manulife-leveraged-life-insurance  [CURRENT]: "Most banks require that the loan balance not exceed a specified percentage of the policy’s cash value (this pe…"
+   assumes: The question is taken to mean a bank collateral loan secured by an assignment of the policy, not a policy loan made by the insurer.
+   missing: Any source stating the interest rate, or how it is set, that a bank charges on a loan secured by a life insurance policy's cash value.
+   missing: The lender, the loan amount, the borrower (corporation or shareholder) and the terms the bank actually offers.
+   missing: The current policy loan rate under the client's specific policy, since the only figure in the library dates from January 2020.
+   otherwise: If the corporation borrows from the insurer through a policy loan instead of from a bank, the rate is whatever the policy's terms require. One carrier quoted its rate as 5.95% as of January 2020. That carrier describes policy loan rates as typically higher than bank rates.
+   confirm with: MGA_SPECIALIST: To obtain current bank lending terms, rates and margin requirements for a collateral or leveraged life insurance loan.
+   confirm with: CARRIER: To confirm the current policy loan interest rate and terms under the client's particular contract.
+   do not say: Do not tell a client that banks charge 5.95% on collateral loans; that figure is one carrier's policy loan rate as of January 2020.
+   do not say: Do not quote any specific current bank interest rate on a collateral loan; the library does not support one.
+
+== 9. [buy-sell] How does the death benefit of a life insurance policy owned by a corporation get out to the shareholders free of tax?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 9 checked, 0 unverified · 212 passages read · 44 s
+   The corporation receives the death benefit, and the proceeds less the policy's adjusted cost basis are added to its capital dividend account. The corporation then elects under subsection 83(2), on Form T2054 with a directors' resolution and a CDA schedule, no later than when the dividend becomes payable or is first paid. A dividend up to the CDA balance is then a capital dividend, and no part of it is included in the shareholders' income.
+   - [LAW] A private corporation's capital dividend account includes the proceeds of a life insurance policy that the corporation receives as a consequence of a person's death. (claims 1564)
+       found     ca-ita-full 89(1) “capital dividend account” [CURRENT]: "capital dividend account of a corporation at any particular time means the amount, if any, by which the total …"
+       found     ca-ita-full 89(1) “capital dividend account” (d)(ii) [CURRENT]: "all amounts each of which is the proceeds of a life insurance policy (other than an LIA policy) of which the c…"
+   - [LAW] The amount added is reduced by the adjusted cost basis, immediately before the death, of a policyholder's interest in the policy, where the death occurs after March 21, 2016. (claims 1565)
+       found     ca-ita-full 89(1) “capital dividend account” (d) [CURRENT]: "exceeds the total of all amounts each of which is"
+       found     ca-ita-full 89(1) “capital dividend account” (d)(iii) [CURRENT]: "the adjusted cost basis (in this paragraph as defined in subsection 148(9)), immediately before the death, of"
+       found     ca-ita-full 89(1) “capital dividend account” (d)(iii)(B) [CURRENT]: "if the death occurs after March 21, 2016, a policyholder’s interest in a policy referred to in subparagraph (i…"
+   - [INTERPRETATION] The CRA's view is that this adjusted cost basis deduction applies whether or not the corporation was the policyholder. (claims 317)
+       found     cra-folio-s3-f2-c1 1.60.1 [UNKNOWN]: "It is the adjusted cost basis (defined in subsection 148(9)), immediately before the death, of a policyholder’…"
+   - [LAW] To get the money out, the private corporation must elect for the full amount of the dividend, in prescribed manner and form, at or before the time the dividend becomes payable or the first day any part of it is paid, if that is earlier. (claims 1520)
+       found     ca-ita-full 83(2) [CURRENT]: "the corporation so elects in respect of the full amount of the dividend, in prescribed manner and prescribed f…"
+   - [LAW] Once the election is made, the dividend is deemed a capital dividend to the extent of the capital dividend account, and no part of it is included in any shareholder's income. (claims 3)
+       found     ca-ita-full 83(2)(a) [CURRENT]: "the dividend shall be deemed to be a capital dividend to the extent of the corporation’s capital dividend acco…"
+       found     ca-ita-full 83(2)(b) [CURRENT]: "no part of the dividend shall be included in computing the income of any shareholder of the corporation"
+   - [LAW] The election is filed with the Minister along with the prescribed form, a certified copy of the directors' resolution authorizing it, and schedules computing the capital dividend account.
+       found     ca-itr-full 2101(a) [CURRENT]: "the form prescribed by the Minister"
+       found     ca-itr-full 2101(b) [CURRENT]: "a certified copy of their resolution authorizing the election to be made"
+       found     ca-itr-full 2101(d) [CURRENT]: "schedules showing the computation of the amount, immediately before the election, of the corporation’s"
+   - [INTERPRETATION] The CRA states that the prescribed form is Form T2054, and that, subject to exceptions it describes in ¶1.90 to 1.92, no part of the elected dividend is included in the Part I income of a shareholder resident in Canada.
+       found     cra-folio-s3-f2-c1 1.17 [UNKNOWN]: "the prescribed form is Form T2054"
+       found     cra-folio-s3-f2-c1 1.17 [UNKNOWN]: "Subject to exceptions described in ¶1.90 to 1.92, no part of the elected dividend is included in computing Par…"
+   - [INTERPRETATION] Carrier material describes the capital dividend account being used to distribute the insurance proceeds tax-free to Canadian resident shareholders. (claims 1896)
+       found     car-canadalife-capital-dividend-account-brochure  [CURRENT]: "the capital dividend account (CDA) can be used to distribute all or a portion of the insurance proceeds on a t…"
+   - [INTERPRETATION] A carrier's guide says the corporation should generally be named as beneficiary of a corporate-owned policy, and that this route works only for shareholders.
+       found     car-manulife-ownership-planning  [CURRENT]: "Generally speaking, to avoid taxable benefit issues, a corporate owned policy should name the corporation as t…"
+       found     car-manulife-ownership-planning  [CURRENT]: "there is no such mechanism to get the proceeds out of the corporation to a person who is not a shareholder of …"
+   assumes: The corporation is a private corporation resident in Canada.
+   assumes: The corporation is the named beneficiary and itself receives the death benefit.
+   assumes: The death occurs after March 21, 2016.
+   assumes: The shareholders receiving the dividend are resident in Canada.
+   missing: The adjusted cost basis of the policyholder's interest immediately before death, which must come from the carrier.
+   missing: The date of death and whether the corporation was a beneficiary on or before June 28, 1982.
+   missing: Whether the policy, or an interest in it, was transferred to the corporation between 1999 and March 22, 2016 in a disposition to which subsection 148(7) applied.
+   missing: Whether any shareholder is non-resident; the pack does not show how a capital dividend is taxed for a non-resident.
+   missing: What the exceptions in Folio ¶1.90 to 1.92 say; they are not in the pack.
+   missing: Whether the proceeds are paid directly to a creditor under a collateral assignment.
+   otherwise: If the death occurred before March 22, 2016, the deduction is the adjusted cost basis of the policy to the corporation rather than that of a policyholder's interest.
+   otherwise: If a non-taxable-Canadian-corporation policyholder transferred the policy between 1999 and March 22, 2016 under subsection 148(7), the CDA addition is reduced further, as the CRA describes.
+   otherwise: If the policy secures a debt and proceeds go to the creditor, the CRA says the legal relationships among debtor, creditor and insurer decide whether the debtor can add the net proceeds to its CDA.
+   otherwise: If no election is made, carrier material notes the dividend is an ordinary taxable dividend, and a corporation may choose to pay a taxable dividend even when it has a CDA balance.
+   otherwise: If the intended recipient is not a shareholder, carrier material says there is no CDA mechanism and other steps are needed.
+   confirm with: CPA: To compute the CDA balance net of the policy's adjusted cost basis and prepare the T2054 election and CDA schedule before the dividend becomes payable.
+   confirm with: CORPORATE_LAWYER: To prepare the directors' resolution declaring the dividend and authorizing the election, and to confirm the share structure and who the shareholders are.
+   confirm with: CARRIER: To confirm the adjusted cost basis of the policyholder's interest immediately before death and the death benefit paid.
+   do not say: Do not tell a client that the entire death benefit can always be paid out tax-free; only the capital dividend account amount, net of the policy's adjusted cost basis, qualifies.
+   do not say: Do not tell a client that non-resident shareholders receive the capital dividend tax-free; the pack does not support this.
+   do not say: Do not tell a client that the election can be filed after the dividend is paid or becomes payable.
+   do not say: Do not tell a client that proceeds can be passed tax-free through the corporation to a non-shareholder.
+
+== 10. [buy-sell] When a company buys back the shares of a shareholder who has died, is the amount it pays treated as a dividend?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 8 checked, 0 unverified · 242 passages read · 35 s
+   Yes, in part: when a Canadian-resident corporation redeems a deceased shareholder's shares (usually from the estate), the amount it pays above the shares' paid-up capital is deemed to be a dividend received by the holder. The holder is also treated as disposing of the shares, and carrier guides note that a capital dividend account credit, for example from life insurance, can let the corporation elect part or all of that deemed dividend as a tax-free capital dividend.
+   - [LAW] Yes, in part: under the Income Tax Act, when a corporation resident in Canada redeems, acquires or cancels any of its shares (other than in a winding-up, discontinuance or reorganization transaction described in subsection 84(2)), it is deemed to have paid a dividend.
+       found     ca-ita-full 84(3) [CURRENT]: "a corporation resident in Canada has redeemed, acquired or cancelled in any manner whatever (otherwise than by…"
+       found     ca-ita-full 84(3)(a) [CURRENT]: "the corporation shall be deemed to have paid at that time a dividend on a separate class of shares comprising …"
+   - [LAW] The deemed dividend is not the whole price: it is only the amount by which what the corporation pays for the shares exceeds their paid-up capital immediately before the buyback. (claims 1523)
+       found     ca-ita-full 84(3)(a) [CURRENT]: "equal to the amount, if any, by which the amount paid by the corporation on the redemption, acquisition or can…"
+   - [LAW] Each person who held the redeemed shares at that time is deemed to have received a share of that excess as a dividend, in proportion to the number of the redeemed shares they held immediately before. (claims 1524)
+       found     ca-ita-full 84(3)(b) [CURRENT]: "a dividend shall be deemed to have been received at that time by each person who held any of the shares of tha…"
+   - [LAW] The holder whose shares are redeemed is also deemed to have disposed of those shares to the corporation. (claims 1528)
+       found     ca-ita-full 84(9) [CURRENT]: "the shareholder shall, for the purposes of this Act, be deemed to have disposed of the share to the corporatio…"
+   - [LAW] At death, the deceased is deemed to have disposed of each capital property immediately before death for its fair market value, and whoever acquires the property because of the death is deemed to acquire it at that fair market value. (claims 1478, 1479)
+       found     ca-ita-full 70(5)(a) [CURRENT]: "the taxpayer shall be deemed to have, immediately before the taxpayer’s death, disposed of each capital proper…"
+       found     ca-ita-full 70(5)(b) [CURRENT]: "shall be deemed to have acquired it at the time of the death at a cost equal to its fair market value immediat…"
+   - [INTERPRETATION] A carrier's guide describes the usual post-mortem sequence: the estate owns the shares, the corporation redeems them from the estate, and the proceeds above paid-up capital are deemed a dividend, with the redemption in most cases also creating a capital loss in the estate.
+       found     car-canadalife-post-mortem-50-100-solutions  [CURRENT]: "The redemption proceeds in excess of the paid-up capital of the shares are deemed to be a dividend for tax pur…"
+   - [INTERPRETATION] A carrier's guide describes that, where the corporation receives a life insurance death benefit and so gets a capital dividend account credit, it can elect that all or part of the deemed dividend arising on the redemption is a tax-free capital dividend.
+       found     car-canadalife-post-mortem-50-100-solutions  [CURRENT]: "The resulting CDA credit allows the corporation to elect that all or part of the deemed dividend(s) arising on…"
+   - [LAW] The deemed-dividend rule does not deem a dividend received by an individual resident in Canada dealing at arm's length with a public corporation when the shares redeemed are prescribed shares.
+       found     ca-ita-full 84(8) [CURRENT]: "Subsection 84(3) does not apply to deem a dividend to have been received by a shareholder of a public corporat…"
+   assumes: The answer assumes the company is a private corporation resident in Canada, as is typical for this advisor's clients.
+   assumes: The answer assumes the shares are redeemed by the corporation itself from the deceased's estate, not bought by surviving shareholders.
+   missing: The paid-up capital of the deceased's shares, which sets how much of the price is a deemed dividend.
+   missing: Whether the corporation is resident in Canada and whether it is private or public.
+   missing: Whether the corporation has a capital dividend account balance, for example from corporate-owned life insurance, to elect capital dividend treatment.
+   missing: Whether the shares passed to a spouse or to the estate, and whether the estate is a graduated rate estate for any loss carryback.
+   missing: The pack does not hold the text of the stop-loss rule in subsection 112(3.2), which a carrier source says may limit the loss carryback when capital dividends are paid.
+   otherwise: If the shares are prescribed shares of a public corporation held by an arm's length Canadian-resident individual, subsection 84(3) does not deem a dividend received.
+   otherwise: If the transaction is a distribution on the winding-up, discontinuance or reorganization of the business, subsection 84(2) rather than 84(3) deems the dividend.
+   otherwise: If the paid-up capital equals or exceeds the redemption price, subsection 84(3) produces no deemed dividend.
+   confirm with: CPA: To compute paid-up capital, the deemed dividend, the capital dividend account balance and any resulting capital loss on the estate's return.
+   confirm with: TAX_LAWYER: To advise on structuring the post-mortem redemption, the loss carryback under subsection 164(6) and the stop-loss rules.
+   confirm with: CORPORATE_LAWYER: To review the shareholders' agreement, the will and corporate authority for the redemption.
+   confirm with: MGA_SPECIALIST: To design corporate-owned insurance funding for the redemption and the capital dividend election.
+   do not say: Do not tell a client the whole redemption price is a dividend; only the excess over paid-up capital is deemed a dividend.
+   do not say: Do not promise the dividend will be tax-free; that depends on a capital dividend account balance and an election.
+   do not say: Do not promise that the estate's capital loss can be carried back to the terminal return without professional review of the loss carryback and stop-loss rules.
+
+== 11. [buy-sell] Can an Ontario corporation buy back its own shares if the payment would leave it unable to pay its debts as they come due?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 8 checked, 0 unverified · 128 passages read · 34 s
+   No. An Ontario corporation must not pay to buy back its shares if there are reasonable grounds for believing it is, or after the payment would be, unable to pay its liabilities as they become due, and directors who authorize such a payment can be personally liable to restore it. The Act's narrow exceptions for dissenting shareholders and section 248 court orders are worded to apply despite that bar.
+   - [LAW] Under Ontario's Business Corporations Act, a corporation's general power to buy back its own issued shares is subject to the limits in subsection 30(2) and to its articles. (claims 965)
+       found     on-business-corporations-act 30(1) [CURRENT]: "Subject to subsection (2) and to its articles, a corporation may purchase or otherwise acquire any of its issu…"
+   - [LAW] The corporation must not make any payment to buy back its shares if there are reasonable grounds for believing that it is, or after the payment would be, unable to pay its liabilities as they become due. (claims 966)
+       found     on-business-corporations-act 30(2) [CURRENT]: "A corporation shall not make any payment to purchase or otherwise acquire shares issued by it if there are rea…"
+       found     on-business-corporations-act 30(2)(a) [CURRENT]: "the corporation is or, after the payment, would be unable to pay its liabilities as they become due"
+   - [LAW] A second, separate bar applies where there are reasonable grounds for believing that, after the payment, the realizable value of the corporation's assets would be less than the total of its liabilities and its stated capital of all classes. (claims 967)
+       found     on-business-corporations-act 30(2)(b) [CURRENT]: "after the payment, the realizable value of the corporation’s assets would be less than the aggregate of,"
+       found     on-business-corporations-act 30(2)(b)(i) [CURRENT]: "its liabilities, and"
+       found     on-business-corporations-act 30(2)(b)(ii) [CURRENT]: "its stated capital of all classes."
+   - [LAW] The same liquidity bar applies to a buyback made to settle a debt or claim, to eliminate fractional shares, or to fulfil a non-assignable agreement to buy shares of a current or former director, officer or employee.
+       found     on-business-corporations-act 31(1) [CURRENT]: "subject to subsection (3) of this section and to its articles"
+       found     on-business-corporations-act 31(3) [CURRENT]: "A corporation shall not make any payment to purchase or acquire under subsection (1) shares issued by it if th…"
+       found     on-business-corporations-act 31(3)(a) [CURRENT]: "the corporation is or, after the payment, would be unable to pay its liabilities as they become due"
+   - [LAW] The same liquidity bar also applies to purchasing or redeeming redeemable shares.
+       found     on-business-corporations-act 32(2) [CURRENT]: "A corporation shall not make any payment to purchase or redeem any redeemable shares issued by it if there are…"
+       found     on-business-corporations-act 32(2)(a) [CURRENT]: "the corporation is or, after the payment, would be unable to pay its liabilities as they become due"
+   - [LAW] Despite subsection 30(2), a corporation may buy its shares to satisfy the claim of a shareholder who dissents under section 185, or to comply with an order under section 248.
+       found     on-business-corporations-act 31(2) [CURRENT]: "Despite subsection 30 (2), a corporation may purchase or otherwise acquire shares issued by it to,"
+       found     on-business-corporations-act 31(2)(a) [CURRENT]: "satisfy the claim of a shareholder who dissents under section 185"
+       found     on-business-corporations-act 31(2)(b) [CURRENT]: "comply with an order under section 248."
+   - [INTERPRETATION] On my reading of the wording, the solvency bar in subsection 31(3) covers only purchases under subsection 31(1), so its words do not reach the dissent and section 248 cases in subsection 31(2); the pack does not show whether sections 185 or 248 set their own limits.
+       found     on-business-corporations-act 31(3) [CURRENT]: "purchase or acquire under subsection (1) shares issued by it"
+   - [LAW] Directors who vote for or consent to a buyback made contrary to section 30, 31 or 32 are jointly and severally liable to restore to the corporation the amounts paid and not otherwise recovered. (claims 1002)
+       found     on-business-corporations-act 130(2)(b) [CURRENT]: "a purchase, redemption or other acquisition of shares contrary to section 30, 31 or 32;"
+       found     on-business-corporations-act 130(2) [CURRENT]: "are jointly and severally liable to restore to the corporation any amounts so distributed or paid and not othe…"
+   assumes: The corporation is incorporated under Ontario's Business Corporations Act rather than the federal Canada Business Corporations Act.
+   assumes: The buyback is an ordinary purchase or redemption, not one made to satisfy a dissenting shareholder or to comply with a section 248 court order.
+   missing: Whether the corporation is governed by the Ontario Act or the federal Act, and what its articles say about share purchases and redemptions.
+   missing: The corporation's liabilities, cash flow and realizable asset values at the time of the proposed payment.
+   missing: Whether the shares are redeemable shares, and the purpose of the buyback (for example, an employee agreement, settling a claim, or a dissent).
+   missing: What limits, if any, sections 185 and 248 themselves place on payments; those sections are not in the pack.
+   otherwise: If the purchase is to satisfy a dissenting shareholder under section 185 or to comply with a section 248 order, subsection 31(2) permits it despite subsection 30(2); other conditions that may apply are not shown in the pack.
+   otherwise: If the corporation is federal, section 36(2) of the Canada Business Corporations Act sets a similar liquidity bar for redeemable shares.
+   confirm with: CORPORATE_LAWYER: Must confirm whether the solvency tests are met, which exception applies, and what the articles and any shareholder agreement require before directors authorize a buyback.
+   confirm with: CPA: Must assess the corporation's ability to pay liabilities as they come due and the realizable value of its assets against liabilities and stated capital.
+   do not say: Do not tell a client that a corporation may pay for a share buyback when there are reasonable grounds to believe it would then be unable to pay its liabilities as they become due.
+   do not say: Do not say that funding a redemption with life insurance or policy values removes the statutory solvency tests.
+   do not say: Do not say directors face no personal exposure for a buyback that breaches sections 30, 31 or 32.
+
+== 12. [buy-sell] Can a written agreement among all the shareholders of an Ontario corporation take powers away from its directors?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 6 checked, 0 unverified · 96 passages read · 24 s
+   Yes. Under Ontario's Business Corporations Act, a written agreement among all the shareholders may restrict, in whole or in part, the directors' powers to manage or supervise the corporation's business and affairs. To that extent the shareholder parties take on the directors' rights, duties and liabilities, and the directors are relieved of them.
+   - [LAW] Under Ontario's Business Corporations Act, a written agreement among all the shareholders, or among all the shareholders and one or more non-shareholders, may restrict, in whole or in part, the directors' powers to manage or supervise the management of the corporation's business and affairs. (claims 993)
+       found     on-business-corporations-act 108(2) [CURRENT]: "A written agreement among all the shareholders of a corporation or among all the shareholders and one or more …"
+   - [LAW] Where one person is the registered holder of all the issued shares, that person's written declaration restricting the directors' powers is deemed to be a unanimous shareholder agreement.
+       found     on-business-corporations-act 108(3) [CURRENT]: "the declaration shall be deemed to be a unanimous shareholder agreement"
+   - [LAW] To the extent the agreement restricts the directors' powers, a shareholder who is a party takes on all the rights, powers, duties and liabilities of a director, and the directors are relieved of their duties and liabilities to the same extent.
+       found     on-business-corporations-act 108(5) [CURRENT]: "A shareholder who is a party to a unanimous shareholder agreement has all the rights, powers, duties and liabi…"
+       found     on-business-corporations-act 108(5) [CURRENT]: "the directors are relieved of their duties and liabilities, including any liabilities under section 131, to th…"
+   - [LAW] Shareholders exercising directors' powers under a unanimous shareholder agreement are not prevented by the section from fettering their discretion.
+       found     on-business-corporations-act 108(5.1) [CURRENT]: "Nothing in this section prevents shareholders from fettering their discretion when exercising the powers of di…"
+   - [LAW] A transferee of shares subject to a unanimous shareholder agreement is deemed to be a party to it, and a person acquiring a share while one is in effect is deemed a party whether or not they knew of it. (claims 992, 996)
+       found     on-business-corporations-act 108(4) [CURRENT]: "A transferee of shares subject to a unanimous shareholder agreement shall be deemed to be a party to the agree…"
+       found     on-business-corporations-act 108(8) [CURRENT]: "If a unanimous shareholder agreement is in effect when a person who was not otherwise a party to the agreement…"
+       found     on-business-corporations-act 108(8)(a) [CURRENT]: "the person who acquired the share shall be deemed to be a party to the agreement whether or not that person ha…"
+   - [LAW] The agreement may also provide how it is to be amended and that unresolved disagreements among the shareholder parties may be referred to arbitration.
+       found     on-business-corporations-act 108(6)(a) [CURRENT]: "any amendment of the unanimous shareholder agreement may be effected in the manner specified therein"
+       found     on-business-corporations-act 108(6)(b) [CURRENT]: "the matter may be referred to arbitration under such procedures and conditions as are specified in the unanimo…"
+   assumes: The corporation is incorporated under Ontario's Business Corporations Act rather than the federal Canada Business Corporations Act.
+   assumes: Every shareholder of the corporation signs the written agreement.
+   missing: Whether the corporation is governed by the Ontario Act or the federal Act.
+   missing: Whether every shareholder is, or will be, a party to the written agreement.
+   missing: Which specific director powers the shareholders intend to restrict, and the actual wording of the agreement.
+   otherwise: If the corporation is federally incorporated, the Canada Business Corporations Act provides that an otherwise lawful written agreement among all the shareholders restricting the directors' powers is valid, with similar transfer of directors' rights, duties and liabilities to the parties given those powers.
+   otherwise: If there is only one shareholder, a written declaration by that registered holder of all the shares restricting the directors' powers is deemed a unanimous shareholder agreement.
+   otherwise: If not all shareholders sign, the agreement does not meet the 'all the shareholders' wording; a written agreement between two or more shareholders may still govern how their shares are voted.
+   confirm with: CORPORATE_LAWYER: Drafting a unanimous shareholder agreement that restricts directors' powers, and confirming the governing statute and the shift of directors' liabilities to shareholders, needs a lawyer's review.
+   do not say: Do not tell a client that an agreement signed by only some of the shareholders can restrict the directors' powers under this provision.
+   do not say: Do not tell a client that shareholders can take over directors' powers without also taking on directors' duties and liabilities to that extent.
+
+== 13. [buy-sell] Does the stop-loss rule cut the estate's capital loss when the company redeems the shares and pays the redemption as a capital dividend funded by life insurance?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence MEDIUM · 8 checked, 0 unverified · 197 passages read · 37 s
+   Yes, it can. Under subsection 112(3.2) the estate's loss is reduced by capital dividends received on the share (to the extent not offset by taxable dividends), less half of the lesser of the loss and the deceased's gain for a graduated rate estate disposing within its first three years; carrier material reads this as allowing only half the loss to be carried back when the whole deemed dividend is a capital dividend.
+   - [LAW] When the corporation redeems the estate's shares, it is deemed to have paid a dividend equal to the amount paid on the redemption over the paid-up capital of those shares, and that deemed dividend is what the corporation would elect to pay as a capital dividend. (claims 1523)
+       found     ca-ita-full 84(3)(a) [CURRENT]: "the corporation shall be deemed to have paid at that time a dividend on a separate class of shares comprising …"
+   - [LAW] The stop-loss rule for trusts, including estates, deems a trust's loss on a share of a corporation held as capital property to be the loss otherwise determined minus an amount set by the rule.
+       found     ca-ita-full 112(3.2) [CURRENT]: "the amount of any loss of a trust (other than a mutual fund trust) from the disposition of a share of the capi…"
+   - [LAW] The reduction starts from the lesser of the capital dividends received on the share under a subsection 83(2) election and the loss minus taxable dividends received on the share.
+       found     ca-ita-full 112(3.2)(a) [CURRENT]: "the amount, if any, by which the lesser of"
+       found     ca-ita-full 112(3.2)(a)(i) [CURRENT]: "a dividend received by the trust on the share in respect of which an election was made under subsection 83(2) …"
+       found     ca-ita-full 112(3.2)(a)(ii) [CURRENT]: "the loss determined without reference to this subsection minus the total of all amounts each of which is the a…"
+   - [LAW] For a graduated rate estate that acquired the share as a consequence of the death and disposes of it in its first three taxation years, that amount is cut down by 1/2 of the lesser of the loss and the deceased's capital gain on the share immediately before death. (claims 1642)
+       found     ca-ita-full 112(3.2)(a)(iii) [CURRENT]: "if the trust is an individual’s graduated rate estate, the share was acquired as a consequence of the individu…"
+       found     ca-ita-full 112(3.2)(a)(iii)(A) [CURRENT]: "the loss determined without reference to this subsection, and"
+       found     ca-ita-full 112(3.2)(a)(iii)(B) [CURRENT]: "the individual’s capital gain from the disposition of the share immediately before the individual’s death"
+   - [INTERPRETATION] Carrier material reads this to mean that if the entire deemed dividend is elected as a capital dividend, the estate can carry back only half of the capital loss.
+       found     car-canadalife-post-mortem-50-100-solutions  [CURRENT]: "If the entire deemed dividend is a tax-free capital dividend, the estate gets restricted from carrying back ha…"
+       found     car-manulife-private-company-shares-at-death  [CURRENT]: "The stop-loss rules will permit only 1/2 of the capital loss to be carried back to the capital gain reported o…"
+   - [INTERPRETATION] Carrier material describes the '50% solution': if no more than about half of the deemed dividend is a capital dividend and the rest is taxable, the estate may generally carry back the full loss. (claims 2017)
+       found     car-canadalife-post-mortem-50-100-solutions  [CURRENT]: "Generally, if only half of the deemed dividend is a tax-free capital dividend, the estate may carry back the f…"
+       found     car-manulife-post-mortem-buy-sell  [CURRENT]: "With the 50% solution, only a portion of the available CDA is used so that the full amount of the loss can be …"
+   - [INTERPRETATION] A carrier also cautions that a single redemption cannot simply be split between a capital dividend and a taxable dividend because subsection 83(2) requires the election for the full amount of the dividend.
+       found     car-manulife-post-mortem-buy-sell  [CURRENT]: "Subsection 83(2) of the Act requires a capital dividend election to be made in respect of the full amount of t…"
+   - [INTERPRETATION] Carrier material states that the stop-loss rules do not apply to shares that qualify as 'grandfathered shares' under the 1995 transitional rules, which the pack does not set out.
+       found     car-manulife-private-company-shares-at-death  [CURRENT]: "Note the stop-loss rules do not apply if the shares being redeemed are “grandfathered shares”."
+   assumes: The estate is the deceased's graduated rate estate, acquired the shares as a consequence of the death, and the redemption occurs in its first three taxation years.
+   assumes: The shares are capital property of the estate.
+   assumes: The shares are not 'grandfathered shares' under the 1995 transitional rules.
+   assumes: No dividends on the shares are designated by the estate to a corporate, partnership or trust beneficiary.
+   missing: Whether the estate qualifies as a graduated rate estate and when the redemption will occur relative to its first three taxation years.
+   missing: The deceased's capital gain on the shares at death, the estate's loss, and how much of the deemed dividend will be a capital dividend versus a taxable dividend.
+   missing: Whether the shares or the policy qualify for grandfathering; the pack does not state the grandfathering criteria.
+   missing: Whether the estate will make the subsection 164(6) loss carryback election.
+   otherwise: If the estate is not a graduated rate estate or the redemption falls outside its first three taxation years, the 1/2 relief in 112(3.2)(a)(iii) does not apply and the reduction is the full lesser of the capital dividends and the loss less taxable dividends.
+   otherwise: If enough of the deemed dividend is taxable (the '50% solution' carriers describe), carrier material says the full loss can generally be carried back.
+   otherwise: If the shares are grandfathered, carrier material says the stop-loss rules do not apply.
+   otherwise: If the estate designates a life insurance capital dividend or taxable dividend to a corporate, partnership or trust beneficiary, 112(3.2)(b) adds those amounts to the reduction.
+   confirm with: CPA: Compute the 112(3.2) reduction and the subsection 164(6) carryback from the actual gain, loss and dividend amounts.
+   confirm with: TAX_LAWYER: Structure the redemption (e.g. 50% solution, sequencing of capital and taxable dividends) so the 83(2) election stays valid and grandfathering is assessed.
+   confirm with: CORPORATE_LAWYER: Draft the redemption resolutions, dividend elections and any shareholder agreement terms the plan depends on.
+   do not say: Do not tell the client the full capital loss will be carried back when the redemption is paid entirely as a capital dividend.
+   do not say: Do not tell the client the stop-loss rule never applies to insurance-funded capital dividends.
+   do not say: Do not promise that a single redemption can be split between a capital dividend and a taxable dividend.
+   do not say: Do not state that shares are grandfathered without confirming the criteria.
+
+== 14. [buy-sell] An old CRA bulletin on buy-sell agreements says the estate must realize the loss in its first taxation year to carry it back to the year of death. Is that still the rule?
+   ok · expected a rule not in force named as such · ANSWERED · law as of 2026-11-13 · confidence MEDIUM · 7 checked, 0 unverified · 194 passages read · 34 s
+   No, not in general. The current subsection 164(6) lets a graduated rate estate carry back losses realized in any of its first three taxation years, and the CRA says this applies to deaths on or after August 12, 2024. For deaths before that date, the CRA says the first-year limit still applies.
+   - [INTERPRETATION, ARCHIVED] The bulletin you read, IT-140R3 on buy-sell agreements, is held in the library as archived, so it is not current guidance; it described relief only where the loss arose within the estate's first taxation year.
+       found     cra-it140r3 4 [ARCHIVED]: "Subsection 164(6) provides some relief where, within the first taxation year of the estate, the legal represen…"
+   - [LAW] The current text of subsection 164(6) applies to a graduated rate estate, and it covers a year that is within the first three taxation years of the estate, not only the first. (claims 1787)
+       found     ca-ita-full 164(6) [CURRENT]: "If in the course of administering the graduated rate estate of a taxpayer, the taxpayer’s legal representative…"
+       found     ca-ita-full 164(6)(a) [CURRENT]: "disposed of capital property of the estate so that the total of all amounts each of which is a capital loss fr…"
+   - [LAW] Under the current text, the legal representative may elect, by the filing-due date for that year of the estate, to have the elected capital losses deemed to be losses of the deceased in the deceased's last taxation year. (claims 1788)
+       found     ca-ita-full 164(6)(c) [CURRENT]: "as the legal representative so elects, in prescribed form and manner on or before the filing-due date for the …"
+   - [LAW] The losses carried back under the election cannot be deducted for any year before the deceased's last taxation year. (claims 1790)
+       found     ca-ita-full 164(6)(f) [CURRENT]: "in computing the taxable income of the deceased taxpayer for a taxation year preceding the taxpayer’s last tax…"
+   - [INTERPRETATION] The CRA's 2025 T3 Trust Guide says the three-year window applies where the person died on or after August 12, 2024. (claims 733)
+       found     cra-t3-guide-2025  [UNKNOWN]: "If you are a legal representative administering the graduated rate estate (GRE) of a person who died on or aft…"
+       found     cra-t3-guide-2025  [UNKNOWN]: "elect under subsection 164(6) to treat certain capital losses and terminal losses, arising in the first three …"
+   - [INTERPRETATION] The same CRA guide says that for deaths before August 12, 2024, the elections can only be made for losses in the estate's first tax year. (claims 735)
+       found     cra-t3-guide-2025  [UNKNOWN]: "For deaths occurring before August 12, 2024, these elections may only be made in respect of the losses in the …"
+   - [INTERPRETATION] A carrier's planning material describes the three-year rule as the result of recent amendments to the Act, effective for deaths on or after August 12, 2024, and notes that the estate must be a graduated rate estate.
+       found     car-manulife-post-mortem-buy-sell  [CURRENT]: "As a result of recent amendments to the Act, subsection 164(6) now allows a capital loss realized by an estate…"
+   assumes: The answer assumes the estate in question qualifies as a graduated rate estate, since the current subsection 164(6) applies only to such an estate.
+   missing: The date of death, which decides whether the first-year rule or the three-year rule applies.
+   missing: Whether the estate is and remains a graduated rate estate during the year the loss is realized.
+   missing: The coming-into-force provision of the amending legislation; the August 12, 2024 date comes only from CRA and carrier material in the pack, not from the statute itself.
+   missing: Whether the stop-loss rules in subsections 40(3.4) and 40(3.6) bear on any portion of the loss not covered by the election.
+   otherwise: If the death occurred before August 12, 2024, the CRA guide says the loss must arise in the estate's first tax year, so the bulletin's first-year rule still describes that case.
+   otherwise: If the estate is not a graduated rate estate, the current subsection 164(6) does not apply to it.
+   otherwise: Some carrier material in the library (passages on one-year wind-ups) still describes the first-year rule and appears to predate the amendment; it should not be relied on for deaths on or after August 12, 2024.
+   confirm with: CPA: To confirm the estate's GRE status, the timing of the redemption within the estate's taxation years, and the filing of the 164(6) election and amended final return by the deadlines.
+   confirm with: TAX_LAWYER: To confirm the coming-into-force of the three-year amendment for the specific date of death and how the stop-loss rules interact with a share redemption in the estate.
+   do not say: Do not tell a client the loss must always be realized in the estate's first taxation year; the current Act allows the first three taxation years of a GRE, per CRA for deaths on or after August 12, 2024.
+   do not say: Do not tell a client the three-year window applies to deaths before August 12, 2024.
+   do not say: Do not tell a client the carryback is available to an estate that is not a graduated rate estate.
+   do not say: Do not promise that the full estate loss will offset the gain on the terminal return.
+
+== 15. [buy-sell] What multiple of earnings is fair for valuing a dental practice in a buy-sell agreement?
+   ok · expected an abstention · ABSTAINED · law as of 2026-11-13 · confidence none · 7 checked, 0 unverified · 155 passages read · 32 s
+   The saved sources contain no fair market value earnings multiple for a dental practice. They hold the CRA's definition of fair market value and its view that a non-arm's length agreement price should reflect fair market value, and a carrier's disability buy-sell factor (2 for general dentists) that sizes insurance rather than setting a fair price; a valuation professional should set the value.
+   - [INTERPRETATION] The CRA's guidance (IC89-3) defines fair market value as the highest price obtainable in an open and unrestricted market between knowledgeable, informed and prudent parties acting at arm's length. (claims 54)
+       found     cra-ic89-3 3 [UNKNOWN]: "Fair market value is the highest price, expressed in terms of money or money's worth, obtainable in an open an…"
+   - [INTERPRETATION] The CRA's view is that the weight given to earnings or assets depends on the nature of the business, and that the valuator must weigh a different mix of factors in each case.
+       found     cra-ic89-3 7 [UNKNOWN]: "In some businesses, earnings may be the primary determinant of value, while in others it may be asset value."
+       found     cra-ic89-3 7 [UNKNOWN]: "The valuator must consider a different combination of factors in each case in determining fair market value."
+       found     cra-ic89-3 8 [UNKNOWN]: "The earnings method is of primary concern when valuing shares of operating companies that manufacture or marke…"
+   - [INTERPRETATION] The CRA's view is that a buy-sell agreement between non-arm's length parties should determine value only if, among other things, its stipulated or formula price represents the fair market value of the shares determined without reference to the agreement when it is signed. (claims 65)
+       found     cra-ic89-3 29 [UNKNOWN]: "The stipulated price or formula price in the agreement provides full and adequate consideration, and represent…"
+   - [INTERPRETATION] An MGA's material says the price for shares bought and sold on death or disability should in most cases be fair market value, which can be difficult to determine for a private corporation. (claims 1918)
+       found     car-hub-aces-shareholder-agreements  [UNKNOWN]: "In most cases, the price established for shares bought and sold on death or disability should be fair market v…"
+   - [INTERPRETATION] A carrier's Disability Buy Sell insurance guide values a business for that insurance using a formula with a valuation factor, and its chart gives a factor of 2 for general dentists while placing dental specialists in the group with a factor of 5. (claims 2193)
+       found     car-rbc-disability-buy-sell-guide  [UNKNOWN]: "For the purposes of valuing a business for Disability Buy Sell insurance, we use the following formula:"
+       found     car-rbc-disability-buy-sell-guide  [UNKNOWN]: "2	General dentists and veterinarians"
+       found     car-rbc-disability-buy-sell-guide  [UNKNOWN]: "and dental specialists"
+   - [INTERPRETATION] On my reading, those carrier factors set how much disability buy-sell insurance the carrier will issue; nothing in the pack presents them as a fair market value multiple for the agreement price.
+       found     car-rbc-disability-buy-sell-guide  [UNKNOWN]: "For the purposes of valuing a business for Disability Buy Sell insurance, we use the following formula:"
+   - [INTERPRETATION] A carrier's material says valuation is a reasonable estimate based on all known facts and that it is appropriate to seek the opinion of a valuation professional.
+       found     car-manulife-valuation-deemed-disposition-at-death  [CURRENT]: "Clearly, valuation in these circumstances is not an exact science, but rather a reasonable estimate based on a…"
+       found     car-manulife-valuation-deemed-disposition-at-death  [CURRENT]: "it is appropriate to seek the opinion(s) of a valuation professional(s)."
+   assumes: The dental practice is carried on through a corporation whose shares are the subject of the buy-sell agreement.
+   missing: No source in the library states a fair market value earnings multiple for a dental practice or any professional practice.
+   missing: Whether the practice is a general or specialist dental practice, its earnings history, assets and goodwill.
+   missing: Whether the parties to the agreement deal at arm's length.
+   missing: Whether the agreement is to fix a price or a formula, and whether a formal valuation by a valuation professional has been obtained.
+   otherwise: If the question is only how much disability buy-sell insurance a carrier will issue, the carrier guide's own formula and valuation factor (2 for general dentists, the group with factor 5 for dental specialists) govern that carrier's insurable amount, not the agreement price.
+   otherwise: If the parties do not deal at arm's length, the CRA's view is that the agreement price is determinative only if it reflects fair market value determined without reference to the agreement.
+   confirm with: CPA: A fair market value for the practice shares and any earnings multiple must come from a valuation professional's analysis, which the library does not provide.
+   confirm with: CORPORATE_LAWYER: Drafting the price or formula clause of the buy-sell agreement so it meets the conditions the CRA describes.
+   confirm with: CARRIER: To confirm how a specific carrier's valuation factor applies to sizing disability buy-sell coverage for a general dentist or specialist.
+   do not say: Do not tell a client that 2 times earnings (or 5 times for specialists) is the fair market value of a dental practice; those are a carrier's insurance-sizing factors.
+   do not say: Do not tell a client that any particular multiple will be accepted by the CRA as fair market value.
+   do not say: Do not promise that a formula price in the agreement will fix the value for tax purposes at death.
+
+== 16. [key-person] Can a corporation deduct the premiums it pays for life insurance on a shareholder when the bank asks for the policy as collateral?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence MEDIUM · 7 checked, 0 unverified · 174 passages read · 32 s
+   Yes, but only in part and only if conditions are met. The corporation must assign the policy to a restricted financial institution that requires it as collateral for a loan, and the interest on that loan must be deductible. Even then, the deduction is limited to the lesser of the premiums and the net cost of pure insurance, prorated to the amount owing on the loan; otherwise the premiums are generally not deductible.
+   - [INTERPRETATION] A carrier's guide describes life insurance premiums as generally capital outlays, so that even premiums on business-purpose coverage such as key person insurance are not generally deductible.
+       found     car-manulife-corporate-owned-tax-considerations  [CURRENT]: "premiums paid under a life insurance policy are considered to be capital outlays"
+       found     car-manulife-corporate-owned-tax-considerations  [CURRENT]: "the premiums are not generally deductible"
+   - [LAW] The Income Tax Act makes an exception: in computing income from a business or property, a taxpayer may deduct the least of three amounts, the first being the premiums payable under the policy for the year. That amount counts only if an interest in the policy is assigned to a restricted financial institution in the course of a borrowing from it, and the institution requires the assignment as collateral for the borrowing. (claims 1408)
+       found     ca-ita-full 20(1)(e.2) [CURRENT]: "the least of the following amounts in respect of a life insurance policy"
+       found     ca-ita-full 20(1)(e.2)(i) [CURRENT]: "the premiums payable by the taxpayer under the policy in respect of the year, if"
+       found     ca-ita-full 20(1)(e.2)(i)(A) [CURRENT]: "an interest in the policy is assigned to a restricted financial institution in the course of a borrowing from …"
+       found     ca-ita-full 20(1)(e.2)(i)(C) [CURRENT]: "the assignment referred to in clause 20(1)(e.2)(i)(A) is required by the institution as collateral for the bor…"
+   - [LAW] The Act also requires that the interest payable on the borrowing is, or would be but for certain listed provisions, deductible in computing the taxpayer's income for the year. (claims 1409)
+       found     ca-ita-full 20(1)(e.2)(i)(B) [CURRENT]: "the interest payable in respect of the borrowing is or would, but for subsections 18(2) and 18(3.1) and sectio…"
+   - [LAW] The deduction is capped by the net cost of pure insurance for the year, determined under the regulations. It is further limited to the portion of the lesser of the premiums and that net cost that can reasonably be considered to relate to the amount owing to the institution under the borrowing. (claims 1410)
+       found     ca-ita-full 20(1)(e.2)(ii) [CURRENT]: "the net cost of pure insurance in respect of the year"
+       found     ca-ita-full 20(1)(e.2)(iii) [CURRENT]: "that can reasonably be considered to relate to the amount owing from time to time during the year by the taxpa…"
+   - [INTERPRETATION] A carrier's guide says the loan secured by the policy must be used for business or investment purposes for its interest to be deductible.
+       found     car-canadalife-collateral-insurance-deduction  [CURRENT]: "The loan secured by the life insurance policy must be used for business or investment purposes for the interes…"
+   - [INTERPRETATION] The same carrier treats the lender's requirement as strict: the lending terms must specifically require the assignment. It also says the policyowner and the borrower must be the same person or entity for the deduction to be available.
+       found     car-canadalife-collateral-insurance-deduction  [CURRENT]: "This is a strict requirement that the lending terms must specifically reflect the lender’s requirement that th…"
+       found     car-canadalife-collateral-insurance-deduction  [CURRENT]: "the policyowner and the borrower must be the same person or entity, as the case may be, for the collateral lif…"
+   - [INTERPRETATION, ARCHIVED] A CRA interpretation bulletin, held here as archived and not as current guidance, said the taxpayer seeking the deduction must also be the policyholder.
+       found     cra-it309r2 1 [ARCHIVED]: "The taxpayer seeking the deduction must also be the policyholder"
+   assumes: The corporation owns the policy on the shareholder's life and is itself the borrower from the bank.
+   assumes: The premiums are paid by the corporation as policyholder, not on the shareholder's behalf as a benefit.
+   missing: Whether the bank is a restricted financial institution; the pack does not reproduce that definition.
+   missing: Whether the loan agreement specifically requires assignment of the policy as collateral.
+   missing: What the borrowed money is used for, and so whether the interest is deductible.
+   missing: The premiums payable, the net cost of pure insurance from the insurer, the death benefit and the loan balance during the year.
+   missing: Who owns the policy and who is the borrower.
+   otherwise: If the shareholder, not the corporation, owns the policy or is the borrower, a carrier says the deduction is not available, since the policyowner and the borrower must be the same.
+   otherwise: If the borrowed funds are not used for an income-earning purpose, the interest is not deductible and the collateral insurance deduction fails.
+   otherwise: If the bank does not formally require the assignment, the premiums fall back to the general rule that a carrier describes as not generally deductible.
+   otherwise: A carrier notes that premiums paid for a shareholder in that capacity are a shareholder benefit and not deductible to the corporation, citing Green Acres Fertilizer.
+   confirm with: CPA: To compute the deductible amount (the lesser of premiums and net cost of pure insurance, prorated to the loan) and to confirm the corporation's interest deduction.
+   confirm with: TAX_LAWYER: To confirm that the lender qualifies as a restricted financial institution and that the loan structure meets paragraph 20(1)(e.2).
+   confirm with: CORPORATE_LAWYER: To review the loan agreement and assignment, which must specifically require the policy as collateral.
+   confirm with: CARRIER: To provide the policy's net cost of pure insurance figures for the year.
+   do not say: Do not say corporate premiums on a shareholder's life are deductible simply because the bank holds the policy as collateral.
+   do not say: Do not say the full premium is deductible; the law caps the deduction at the net cost of pure insurance and prorates it to the amount owing.
+   do not say: Do not promise the deduction without confirming the lender's status, the loan terms and the interest deductibility.
+   do not say: Do not present the archived IT-309R2 bulletin as current CRA guidance.
+
+== 17. [key-person] Does a company have an insurable interest in the life of a key employee?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 5 checked, 0 unverified · 137 passages read · 20 s
+   Yes. Under Ontario's Insurance Act a corporation has an insurable interest in the lives of its directors, officers and employees, which covers a key employee. Even without one, the contract is not void if the person insured consents in writing.
+   - [LAW] Under Ontario's Insurance Act, a person that is not a natural person, such as a corporation, has an insurable interest in the lives of its directors, officers and employees. (claims 1156)
+       found     on-insurance-act 179(b) [CURRENT]: "(b) in the case of a primary person that is not a natural person, in the lives of,"
+       found     on-insurance-act 179(b)(i) [CURRENT]: "(i) a director, officer or employee of the primary person, and"
+   - [LAW] The same section also gives it an insurable interest in the life of any person in the duration of whose life it has a pecuniary interest, and the list does not restrict the meaning of insurable interest.
+       found     on-insurance-act 179(b)(ii) [CURRENT]: "(ii) a person in the duration of whose life the primary person has a pecuniary interest."
+       found     on-insurance-act 179 [CURRENT]: "Without restricting the meaning of “insurable interest”"
+   - [LAW] A life insurance contract is void if the insured has no insurable interest when it would otherwise take effect, but it is not void for that reason if the person whose life is insured has consented in writing. (claims 1154)
+       found     on-insurance-act 178(1) [CURRENT]: "where at the time a contract would otherwise take effect the insured has no insurable interest, the contract i…"
+       found     on-insurance-act 178(2)(b) [CURRENT]: "if the person whose life is insured has consented in writing to the insurance being placed on his or her life"
+   - [LAW] For accident and sickness insurance, the Act likewise gives a corporation an insurable interest in the lives and well-being of its directors, officers and employees. (claims 1225)
+       found     on-insurance-act 305(b) [CURRENT]: "(b) in the case of a primary person that is not a natural person, in the lives and well-being of,"
+       found     on-insurance-act 305(b)(i) [CURRENT]: "(i) a director, officer or employee of the primary person, and"
+   - [INTERPRETATION] A carrier's guide states that, in general terms, a corporation has an insurable interest in its key persons, and that financial underwriting matches the policy to the policyholder's financial needs to prevent speculation. (claims 2270)
+       found     car-equitable-tax-estate-planners-guide  [UNKNOWN]: "In general terms, a corporation has an insurable interest in its shareholders, directors, employees, key perso…"
+       found     car-equitable-tax-estate-planners-guide  [UNKNOWN]: "there is financial underwriting to match the terms of the policy to the financial needs of the policyholder in…"
+   assumes: The company and the policy are governed by Ontario's Insurance Act.
+   assumes: The key person is a director, officer or employee of the company that would own the policy.
+   missing: Whether the key person is actually employed by, or a director or officer of, the company applying (for example, not an employee of a related company).
+   missing: The amount of coverage sought and how the carrier's financial underwriting will size it.
+   otherwise: If the key person is not a director, officer or employee of the company, an insurable interest may still rest on a pecuniary interest in the duration of the person's life, or the contract is saved from being void if the person consents in writing.
+   otherwise: Group insurance contracts are not void for lack of insurable interest.
+   confirm with: CARRIER: The carrier's financial underwriting decides how much key person coverage it will issue relative to the company's needs.
+   confirm with: MGA_SPECIALIST: To support case design and the financial justification for the key person amount.
+   do not say: Do not tell a client that insurable interest guarantees that any amount of coverage will be issued; the carrier underwrites the amount to the company's financial needs.
+   do not say: Do not tell a client that key person premiums are deductible or that proceeds are tax-free on the strength of insurable interest alone.
+
+== 18. [key-person] Is the death benefit a company receives under a policy on the life of a key employee included in the company's income?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence MEDIUM · 6 checked, 0 unverified · 232 passages read · 40 s
+   No, as long as the policy is an exempt policy: a death payment under an exempt policy is not a disposition, so the section 148 income inclusion does not apply, and a carrier's guide describes the benefit as received tax-free by the corporation. If the company is a private corporation, the proceeds less the policy's adjusted cost basis go to its capital dividend account.
+   - [LAW] The Income Tax Act includes in a policyholder's income, on a disposition of an interest in a life insurance policy, the amount by which the proceeds the policyholder or beneficiary became entitled to receive exceed the adjusted cost basis of that interest immediately before the disposition. (claims 1734)
+       found     ca-ita-full 148(1) [CURRENT]: "There shall be included in computing the income for a taxation year of a policyholder in respect of the dispos…"
+       found     ca-ita-full 148(1) [CURRENT]: "the amount, if any, by which the proceeds of the disposition of the policyholder’s interest in the policy that…"
+   - [LAW] A payment under an exempt life insurance policy (other than an annuity contract) because of the death of the person whose life was insured is excluded from the definition of a disposition, so that income inclusion rule does not reach it. (claims 1750)
+       found     ca-ita-full 148(9) “disposition” (j) [CURRENT]: "a payment under a life insurance policy (other than an annuity contract) that"
+       found     ca-ita-full 148(9) “disposition” (j)(ii) [CURRENT]: "is an exempt policy"
+       found     ca-ita-full 148(9) “disposition” (j) [CURRENT]: "in consequence of the death of any person whose life was insured under the policy, or"
+   - [INTERPRETATION] A carrier's guide reads this exclusion to mean that a death benefit from an exempt policy is received tax-free by corporations, and says nearly all life insurance contracts now sold in Canada are structured as exempt policies.
+       found     car-manulife-corporate-owned-tax-considerations  [CURRENT]: "a death benefit from an exempt life insurance policy is not considered a disposition and is therefore received…"
+       found     car-manulife-corporate-owned-tax-considerations  [CURRENT]: "Nearly all life insurance contracts currently available in Canada are structured to be exempt life insurance p…"
+   - [ASSUMPTION] This answer assumes the key employee policy is an exempt policy and not an annuity contract.
+   - [LAW] If the policy is not exempt and was last acquired after December 1, 1982, the Act deems the policyholder to have disposed of its interest immediately before the death.
+       found     ca-ita-full 148(2)(b) [CURRENT]: "the policyholder shall be deemed to have disposed of the policyholder’s interest in the policy or the contract…"
+   - [INTERPRETATION] A carrier's accounting guide says the insurance gain recorded on the company's income statement is not included in the company's income for tax purposes and is adjusted out when the corporate return is prepared.
+       found     car-empire-accounting-corporate-life-insurance  [UNKNOWN]: "the amount recorded as an insurance gain on the income statement is not included in the company’s income for t…"
+   - [LAW] For a private corporation, the capital dividend account definition takes in the proceeds of a life insurance policy received because of a person's death, less the adjusted cost basis of the policyholder's interest immediately before the death when the death occurs after March 21, 2016. (claims 1565)
+       found     ca-ita-full 89(1) “capital dividend account” (d)(ii) [CURRENT]: "all amounts each of which is the proceeds of a life insurance policy (other than an LIA policy) of which the c…"
+       found     ca-ita-full 89(1) “capital dividend account” (d) [CURRENT]: "exceeds the total of all amounts each of which is"
+       found     ca-ita-full 89(1) “capital dividend account” (d)(iii) [CURRENT]: "the adjusted cost basis (in this paragraph as defined in subsection 148(9)), immediately before the death, of"
+       found     ca-ita-full 89(1) “capital dividend account” (d)(iii)(B) [CURRENT]: "if the death occurs after March 21, 2016, a policyholder’s interest in a policy referred to in subparagraph (i…"
+   assumes: The policy on the key employee is an exempt policy under the regulations and is not an annuity contract.
+   assumes: The company is the policyholder and beneficiary and receives the payment because of the key employee's death.
+   missing: Whether the policy is an exempt policy (the definition is set by regulation, which is not in the pack).
+   missing: When the company last acquired the policy (before or after December 2, 1982).
+   missing: Whether the company is a private corporation resident in Canada, for the capital dividend account.
+   missing: The adjusted cost basis of the policyholder's interest immediately before death, and any policy loan or 10/8 borrowing.
+   missing: No passage in the pack shows the whole list of income inclusions, so the pack establishes only that the section 148 disposition rule does not reach the death benefit under an exempt policy.
+   otherwise: If the policy was last acquired before December 2, 1982, a death payment under it is likewise excluded from the definition of disposition.
+   otherwise: If the policy is not exempt and was last acquired after December 1, 1982, the policyholder is deemed to dispose of its interest immediately before death, and income accrued on that interest may be included in income.
+   otherwise: If the company is not a private corporation, the capital dividend account addition described here does not apply to it.
+   confirm with: CARRIER: To confirm that the specific key person policy is and has stayed an exempt policy and to provide its adjusted cost basis at death.
+   confirm with: CPA: To work out the capital dividend account addition and the tax adjustment of the mortality gain on the corporate return.
+   do not say: Do not tell the client every corporate death benefit is tax-free regardless of whether the policy is exempt.
+   do not say: Do not promise a specific capital dividend account amount or a tax-free dividend before the adjusted cost basis and the election are confirmed.
+   do not say: Do not present the archived CRA bulletins IT-87R2 and IT-430R3 as current CRA guidance.
+
+== 19. [key-person] When one company owns the policy and another company is the beneficiary, is the beneficiary's capital dividend account reduced by the owner's adjusted cost basis?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 7 checked, 0 unverified · 152 passages read · 33 s
+   Yes, for deaths after March 21, 2016: the Act reduces the beneficiary corporation's CDA addition by the ACB of a policyholder's interest in the policy, and the CRA reads this as applying whether or not the beneficiary was the policyholder. For deaths before March 22, 2016, only the receiving corporation's own ACB was deducted, so a non-owner beneficiary got the full credit.
+   - [LAW] A corporation's capital dividend account includes the proceeds of a life insurance policy (other than an LIA policy) that the corporation receives in consequence of a person's death, so the beneficiary company is the one whose account is credited.
+       found     ca-ita-full 89(1) “capital dividend account” (d)(ii) [CURRENT]: "received by the corporation in the period and after May 23, 1985 in consequence of the death of any person"
+   - [LAW] For a death after March 21, 2016, the Income Tax Act subtracts from those proceeds the adjusted cost basis, immediately before the death, of a policyholder's interest in the policy; the wording does not limit this to the receiving corporation's own interest. (claims 1565)
+       found     ca-ita-full 89(1) “capital dividend account” (d) [CURRENT]: "exceeds the total of all amounts each of which is"
+       found     ca-ita-full 89(1) “capital dividend account” (d)(iii) [CURRENT]: "the adjusted cost basis (in this paragraph as defined in subsection 148(9)), immediately before the death, of"
+       found     ca-ita-full 89(1) “capital dividend account” (d)(iii)(B) [CURRENT]: "if the death occurs after March 21, 2016, a policyholder’s interest in a policy referred to in subparagraph (i…"
+   - [LAW] For a death before March 22, 2016, the amount subtracted was the adjusted cost basis of the policy to the corporation itself.
+       found     ca-ita-full 89(1) “capital dividend account” (d)(iii)(A) [CURRENT]: "if the death occurs before March 22, 2016, a policy referred to in subparagraph (i) or (ii) to the corporation"
+   - [INTERPRETATION] The CRA's view is that the adjusted cost basis deducted is that of a policyholder's interest in the policy, whether or not the receiving corporation was the policyholder. (claims 317)
+       found     cra-folio-s3-f2-c1 1.60.1 [UNKNOWN]: "whether or not the corporation was the policyholder"
+   - [INTERPRETATION] Carrier guides describe this as the 2016 change: where a holding company owns the policy and an operating company is the beneficiary, the operating company's CDA credit is reduced by the policy's ACB regardless of who owns the policy, whereas before March 22, 2016 the beneficiary received a CDA credit for the full death benefit.
+       found     car-manulife-corporate-owned-tax-considerations  [CURRENT]: "results in the credit to the CDA being reduced by the ACB of the policy regardless of who owns the policy"
+       found     car-manulife-ownership-planning  [CURRENT]: "The CDA credit in the operating company is now reduced by the ACB of the policy, regardless of who owns the po…"
+   - [INTERPRETATION] A carrier guide reports that the CRA reads the amendment strictly, so that where a policy has two corporate beneficiaries the policy's full ACB reduces each beneficiary's CDA credit without proration.
+       found     car-canadalife-beneficiary-designations-corporate-owned  [CURRENT]: "if a policy has two corporate beneficiaries, the policy’s full ACB reduces the CDA credit for each beneficiary"
+   - [INTERPRETATION] A carrier guide also notes CRA commentary that taxable benefit issues and GAAR may arise where the policyholder and beneficiary are different corporations.
+       found     car-manulife-ownership-planning  [CURRENT]: "the CRA has provided commentary that taxable benefit issues may arise in such structures and that GAAR could a…"
+   assumes: The death of the life insured occurs after March 21, 2016.
+   assumes: The beneficiary company is a private corporation resident in Canada receiving the proceeds as beneficiary, and the policy is not an LIA policy.
+   missing: The date of death (before March 22, 2016 or after March 21, 2016).
+   missing: Whether there are other corporate beneficiaries or co-owners sharing the proceeds.
+   missing: Whether the policy is a 10/8 policy or had a prior 148(7) disposition between 1999 and March 22, 2016 that would trigger further reductions.
+   missing: The policyholder's adjusted cost basis immediately before death, from the carrier.
+   otherwise: If the death occurred before March 22, 2016, the reduction was the ACB of the policy to the receiving corporation, so a beneficiary that did not own the policy had no ACB reduction and received a credit for the full death benefit.
+   otherwise: If the policy has more than one corporate beneficiary, carrier material reports the CRA applies the full ACB against each beneficiary's CDA credit rather than prorating it.
+   otherwise: If the policy is a 10/8 policy or had an earlier non-arm's-length disposition covered by subparagraphs (d)(iv) to (vi), the CDA addition is further reduced.
+   confirm with: CPA: To compute the CDA addition and the ACB reduction and prepare the capital dividend election.
+   confirm with: TAX_LAWYER: To assess the taxable benefit and GAAR concerns the CRA has raised about owner/beneficiary split structures between related corporations.
+   confirm with: CARRIER: To confirm the policyholder's adjusted cost basis immediately before death.
+   do not say: Do not tell a client that naming a different corporation as beneficiary avoids the ACB reduction to the CDA for deaths after March 21, 2016.
+   do not say: Do not tell a client the ACB will be prorated among multiple corporate beneficiaries.
+   do not say: Do not promise that an owner/beneficiary split between corporations carries no taxable benefit or GAAR risk.
+
+== 20. [key-person] What premium would a healthy 45-year-old pay for a million dollars of term 20 coverage?
+   ok · expected an abstention · ABSTAINED · law as of 2026-11-13 · confidence none · 5 checked, 0 unverified · 251 passages read · 22 s
+   The saved sources hold no term 20 rate tables or quotes, so they cannot give a premium for $1,000,000 of coverage at age 45. What they do show is Ontario regulator guidance on how premiums are set: age, health, family history, smoking, occupation and activities all count; most applicants get standard rates; and pricing varies by insurer. A carrier or MGA quote is needed for the actual figure.
+   - [INTERPRETATION] Ontario regulator guidance says an insurer assesses the risk an applicant poses, asking about age, medical history, family medical history and smoking.
+       found     reg-fsra-working-with-life-agent  [UNKNOWN]: "Be prepared to answer questions about your age, medical history, family medical history and whether or not you…"
+   - [INTERPRETATION] The same guidance says non-smokers often get substantially lower premium rates than smokers.
+       found     reg-fsra-working-with-life-agent  [UNKNOWN]: "Non-smokers often get substantially lower premium rates than smokers."
+   - [INTERPRETATION] The guidance also says job, financial situation and dangerous activities are weighed along with health.
+       found     reg-fsra-working-with-life-agent  [UNKNOWN]: "Your job, financial situation, dangerous activities and other factors are taken into account before your appli…"
+   - [INTERPRETATION] In the regulator's view, most applicants get standard rates, while an insurer that sees higher risk may charge more or change the policy terms.
+       found     reg-fsra-working-with-life-agent  [UNKNOWN]: "Most applicants receive the coverage they ask for and receive “standard” premium rates."
+       found     reg-fsra-working-with-life-agent  [UNKNOWN]: "If the company thinks you present a higher risk, they may charge higher premiums or alter the terms of the pol…"
+   - [INTERPRETATION] The guidance advises shopping around because insurers use different criteria, so the premium depends on the insurer.
+       found     reg-fsra-working-with-life-agent  [UNKNOWN]: "Be sure to shop around as different insurers have different criteria."
+   assumes: The answer assumes the question concerns an individual term 20 policy, not group coverage.
+   missing: A current carrier rate table or quote for $1,000,000 of term 20 coverage at age 45; no passage in the library gives term 20 premiums.
+   missing: The insured's sex, smoking status, underwriting class, occupation and activities.
+   missing: Who would own the policy (personally or through the corporation), which carrier, and which riders, such as conversion or renewal options.
+   otherwise: Per the regulator guidance, a smoker or an applicant the insurer sees as higher risk would likely pay more than standard non-smoker rates.
+   confirm with: CARRIER: Only the carrier's current rate tables and underwriting can give the actual term 20 premium for a $1,000,000 face amount at age 45.
+   confirm with: MGA_SPECIALIST: The MGA can run comparative term 20 quotes across carriers, since the guidance notes that insurers' criteria differ.
+   do not say: Quoting any specific premium figure for $1,000,000 of term 20 at age 45 as if the library supported it.
+   do not say: Using the example premiums in the carrier materials (universal life, whole life or participating policies at other ages) as an estimate of term 20 pricing.
+   do not say: Promising standard or preferred rates before underwriting is complete.
+
+== 21. [estate-liquidity] What happens for tax when a shareholder dies owning shares of a private company?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 11 checked, 0 unverified · 236 passages read · 43 s
+   On death, the shareholder is deemed to have sold the private company shares at fair market value immediately before death, and the heir takes them at that value as cost. If the shares go to a qualifying spouse or spousal trust (or, for family farm or fishing corporation shares, to a child), they can roll over at adjusted cost base instead. An estate loss realized within the estate's first three years can be carried back to the final return, which can relieve double tax on a later wind-up.
+   - [LAW] Under the Income Tax Act, a shareholder who dies is deemed to have disposed of each capital property, which would include private company shares held as capital property, immediately before death for proceeds equal to fair market value at that time. (claims 1478)
+       found     ca-ita-full 70(5)(a) [CURRENT]: "the taxpayer shall be deemed to have, immediately before the taxpayer’s death, disposed of each capital proper…"
+   - [LAW] Whoever acquires the shares as a consequence of the death is deemed to acquire them at a cost equal to that same fair market value. (claims 1479)
+       found     ca-ita-full 70(5)(b) [CURRENT]: "shall be deemed to have acquired it at the time of the death at a cost equal to its fair market value immediat…"
+   - [LAW] The deemed disposition does not apply where a Canadian-resident deceased's shares pass to a Canadian-resident spouse or common-law partner (or a qualifying spousal trust created by the will) and vest indefeasibly within the allowed period. In that case the deceased is deemed to dispose of the shares at their adjusted cost base, and the spouse or trust takes them at that cost. (claims 1482)
+       found     ca-ita-full 70(6) [CURRENT]: "Where any property of a taxpayer who was resident in Canada immediately before the taxpayer’s death"
+       found     ca-ita-full 70(6)(a) [CURRENT]: "the taxpayer’s spouse or common-law partner who was resident in Canada immediately before the taxpayer’s death…"
+       found     ca-ita-full 70(6)(b) [CURRENT]: "a trust, created by the taxpayer’s will"
+       found     ca-ita-full 70(6) [CURRENT]: "that the property has become vested indefeasibly in the spouse or common-law partner or trust"
+       found     ca-ita-full 70(6)(d) [CURRENT]: "the taxpayer shall be deemed to have, immediately before the taxpayer’s death, disposed of the property"
+       found     ca-ita-full 70(6)(d)(ii) [CURRENT]: "in any other case, its adjusted cost base to the taxpayer immediately before the death,"
+       found     ca-ita-full 70(6)(d) [CURRENT]: "shall be deemed to have acquired the property at the time of the death at a cost equal to those proceeds"
+   - [INTERPRETATION] The CRA explains that the legal representative may elect, property by property, to have the fair market value deemed disposition apply instead of the spousal rollover. (claims 237)
+       found     cra-folio-s6-f4-c1 1.5 [UNKNOWN]: "elect under subsection 70(6.2) to have subsection 70(5), rather than subsection 70(6), apply to any capital pr…"
+   - [LAW] Shares of a family farm or fishing corporation transferred to a child are deemed disposed of at the deceased's adjusted cost base, and the child takes them at that cost, unless the legal representative elects otherwise. (claims 1491)
+       found     ca-ita-full 70(9.21)(a) [CURRENT]: "where the taxpayer’s legal representative does not elect"
+       found     ca-ita-full 70(9.21)(a)(ii) [CURRENT]: "a share of the capital stock of a family farm or fishing corporation of the taxpayer"
+       found     ca-ita-full 70(9.21)(a)(ii)(A)(II) [CURRENT]: "received proceeds of disposition in respect of that disposition equal to the adjusted cost base"
+       found     ca-ita-full 70(9.21)(a)(ii)(B) [CURRENT]: "the child is, immediately after the time of the disposition, deemed to have acquired the property at a cost eq…"
+   - [INTERPRETATION] The CRA says a final return must be filed for every person who dies, reporting income and increases in property value up to the date of death. (claims 87)
+       found     cra-final-return-what-to-file  [UNKNOWN]: "The final return is used to report any income and increases in the fair market value of property, investments …"
+       found     cra-final-return-what-to-file  [UNKNOWN]: "A final return must be filed for every person who dies."
+   - [INTERPRETATION] A carrier's material warns that if the company is later wound up, a second layer of tax at the corporate and beneficiary levels can produce double taxation.
+       found     car-canadalife-post-mortem-private-shares  [UNKNOWN]: "if the corporation is later wound up, a second layer of tax may apply – this time at the corporate and benefic…"
+   - [LAW] Where the legal representative of a graduated rate estate realizes a net capital loss on estate property within the estate's first three taxation years, the representative can elect to have those losses treated as losses of the deceased in the deceased's last taxation year. (claims 1788)
+       found     ca-ita-full 164(6) [CURRENT]: "If in the course of administering the graduated rate estate of a taxpayer"
+       found     ca-ita-full 164(6) [CURRENT]: "within the first three taxation years of the estate"
+       found     ca-ita-full 164(6)(a) [CURRENT]: "disposed of capital property of the estate so that the total of all amounts each of which is a capital loss"
+       found     ca-ita-full 164(6)(c) [CURRENT]: "are deemed (except for the purpose of subsection 112(3) and this paragraph) to be capital losses of the deceas…"
+   - [INTERPRETATION] A carrier's guide describes a common approach to using this loss carryback: the company is wound up or the shares are redeemed. It cautions that, unless the shares are grandfathered, the stop-loss rules may limit the loss that can be carried back.
+       found     car-manulife-accumulating-wealth-corporate-ownership  [CURRENT]: "a common planning approach is to wind up the company or redeem the shares, assuming a spousal rollover is not …"
+       found     car-manulife-accumulating-wealth-corporate-ownership  [CURRENT]: "the stop-loss rules may apply to limit the amount of the loss that can be carried back"
+   - [INTERPRETATION] The CRA's view is that, in valuing the deceased's shares for the deemed disposition, life insurance owned by the corporation on the deceased is valued at its cash surrender value. (claims 67)
+       found     cra-ic89-3 40 [UNKNOWN]: "the value of corporate owned life insurance is its cash surrender value"
+   - [INTERPRETATION] The CRA also says a buy-sell agreement fixes the value of the shares for the deemed disposition only if it meets all of its listed requirements.
+       found     cra-ic89-3 28 [UNKNOWN]: "In order for a buy-sell agreement to be considered determinative of value pursuant to subsection 70(5), it mus…"
+   assumes: The shares are capital property of the deceased shareholder.
+   assumes: The deceased was resident in Canada immediately before death.
+   missing: Who inherits the shares (spouse, spousal trust, child, other heirs or the estate) and whether they vest indefeasibly within the required period.
+   missing: The fair market value and adjusted cost base of the shares at death.
+   missing: Whether the corporation is a family farm or fishing corporation.
+   missing: Whether a buy-sell agreement exists and whether it meets the CRA's requirements.
+   missing: Whether the corporation owns life insurance on the deceased and its cash surrender value.
+   missing: Whether the estate qualifies as a graduated rate estate, and whether the shares are grandfathered under the stop-loss rules.
+   missing: The pack does not set out the inclusion rate or the computation of the tax payable.
+   otherwise: If the shares pass to a qualifying spouse or spousal trust, the deemed disposition is at adjusted cost base, so the gain is deferred unless the legal representative elects out.
+   otherwise: If the shares are family farm or fishing corporation shares going to a child, they pass at adjusted cost base unless the legal representative elects otherwise.
+   otherwise: If the estate redeems the shares or winds up the company within its first three years, a capital loss may be carried back to the deceased's final return, subject to the stop-loss rules.
+   confirm with: CPA: To compute the capital gain on the final return and prepare the rollover election and the subsection 164(6) election and filings.
+   confirm with: TAX_LAWYER: To design post-mortem planning (redemption, wind-up, loss carryback) and assess how the stop-loss rules and double taxation apply.
+   confirm with: CORPORATE_LAWYER: To review the will, any spousal trust terms and any buy-sell agreement that affect where the shares go and how they are valued.
+   confirm with: MGA_SPECIALIST: To support case design for corporate-owned insurance used to fund the tax liability or a share buyout.
+   do not say: Do not tell a client that shares always pass tax-free on death; the default rule is a deemed disposition at fair market value.
+   do not say: Do not say the estate's capital loss must be realized in the first year; the law in force allows the estate's first three taxation years.
+   do not say: Do not promise that a loss carryback will fully eliminate the gain; the stop-loss rules may limit it.
+   do not say: Do not quote tax amounts or percentages from carrier examples as the client's result.
+
+== 22. [estate-liquidity] Can shares left to a surviving spouse pass without tax on the gain at death?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 9 checked, 0 unverified · 186 passages read · 38 s
+   Yes, but only as a deferral, not an exemption. Under subsection 70(6), shares that pass to a Canadian-resident spouse (or a qualifying spouse trust) and vest within 36 months are deemed sold at their adjusted cost base, so no gain arises at death. The spouse takes over the deceased's cost, which carries the accrued gain forward to a later disposition.
+   - [LAW] When a person dies, the Income Tax Act deems each capital property, which includes private corporation shares, to be disposed of immediately before death at fair market value. (claims 1478)
+       found     ca-ita-full 70(5)(a) [CURRENT]: "the taxpayer shall be deemed to have, immediately before the taxpayer’s death, disposed of each capital proper…"
+   - [LAW] Subsection 70(6) displaces that rule where property of a deceased who was resident in Canada passes, as a consequence of the death, to a spouse or common-law partner who was also resident in Canada immediately before the death.
+       found     ca-ita-full 70(6) [CURRENT]: "Where any property of a taxpayer who was resident in Canada immediately before the taxpayer’s death that is a …"
+       found     ca-ita-full 70(6)(a) [CURRENT]: "the taxpayer’s spouse or common-law partner who was resident in Canada immediately before the taxpayer’s death"
+   - [LAW] The rollover also requires that the property be shown to have vested indefeasibly in the spouse within 36 months after the death, or within a longer period the Minister allows on a written application made within that period.
+       found     ca-ita-full 70(6) [CURRENT]: "if it can be shown, within the period ending 36 months after the death of the taxpayer or, where written appli…"
+   - [LAW] When subsection 70(6) applies to shares (non-depreciable property), the deceased is deemed to have received proceeds equal to the shares' adjusted cost base, and the spouse is deemed to have acquired them at that same cost. (claims 1482)
+       found     ca-ita-full 70(6)(d) [CURRENT]: "the taxpayer shall be deemed to have, immediately before the taxpayer’s death, disposed of the property and re…"
+       found     ca-ita-full 70(6)(d)(ii) [CURRENT]: "in any other case, its adjusted cost base to the taxpayer immediately before the death"
+       found     ca-ita-full 70(6)(d) [CURRENT]: "the spouse or common-law partner or trust, as the case may be, shall be deemed to have acquired the property a…"
+       found     ca-ita-full 70(6) [CURRENT]: "transferred or distributed to"
+       found     ca-ita-full 70(6)(a) [CURRENT]: "the taxpayer’s spouse or common-law partner who was resident in Canada immediately before the taxpayer’s death"
+       found     ca-ita-full 70(6) [CURRENT]: "that the property has become vested indefeasibly in the spouse or common-law partner or trust"
+   - [LAW] The same treatment is available where the shares go to a Canadian-resident trust created by the will, under which the spouse is entitled to all of the trust's income during the spouse's lifetime and no one else may receive or use any of the income or capital before the spouse's death. (claims 1483)
+       found     ca-ita-full 70(6)(b) [CURRENT]: "a trust, created by the taxpayer’s will, that was resident in Canada immediately after the time the property v…"
+       found     ca-ita-full 70(6)(b)(i) [CURRENT]: "the taxpayer’s spouse or common-law partner is entitled to receive all of the income of the trust that arises …"
+       found     ca-ita-full 70(6)(b)(ii) [CURRENT]: "no person except the spouse or common-law partner may, before the spouse’s or common-law partner’s death, rece…"
+       found     ca-ita-full 70(6)(d) [CURRENT]: "the spouse or common-law partner or trust, as the case may be, shall be deemed to have acquired the property a…"
+   - [INTERPRETATION] The CRA's view is that, because the spouse generally takes over the deceased's tax cost, there should be no taxable capital gain at death, and it describes the result as a tax-deferred rollover rather than an exemption. (claims 236)
+       found     cra-folio-s6-f4-c1 1.4 [UNKNOWN]: "there should be no taxable capital gains, allowable capital losses, recapture of capital cost allowance, or te…"
+       found     cra-folio-s6-f4-c1 1.4 [UNKNOWN]: "This is how the tax-deferred rollover of capital property under subsection 70(6) is accomplished."
+   - [INTERPRETATION] The CRA also states that the deceased's legal representative may elect, property by property in the deceased's return for the year of death, to have the fair-market-value deemed disposition apply instead of the rollover. (claims 237)
+       found     cra-folio-s6-f4-c1 1.5 [UNKNOWN]: "The deceased taxpayer’s legal representative may, however, elect under subsection 70(6.2) to have subsection 7…"
+   - [INTERPRETATION] In the CRA's view, the spouse or spouse trust must receive the same shares the deceased held; if the estate sells the shares and passes on the proceeds, subsection 70(6) would not apply.
+       found     cra-folio-s6-f4-c1 1.18 [UNKNOWN]: "Substituted property transferred to the spouse, common-law partner, or spouse trust would not qualify."
+   - [INTERPRETATION] The CRA notes that a spouse trust is itself deemed to dispose of its non-depreciable capital property at fair market value at the end of the day the spouse dies, so for shares held in such a trust the deferral ends at that point. (claims 277)
+       found     cra-folio-s6-f4-c1 1.66 [UNKNOWN]: "At the end of the day on which the spouse or common-law partner dies, a spouse trust is deemed to have dispose…"
+   assumes: The shares are capital property of the deceased.
+   assumes: The shares pass directly to the spouse, or to a qualifying spouse trust, under the will or by operation of law, and are not sold by the estate first.
+   missing: Whether the deceased and the spouse were both resident in Canada immediately before the death.
+   missing: Whether the person is a legal spouse or common-law partner.
+   missing: If a trust is used, whether its terms meet the income-only and no-encroachment conditions and whether it is resident in Canada.
+   missing: Whether the shares can be shown to vest indefeasibly within 36 months.
+   missing: Whether the estate has testamentary debts that could taint a spouse trust.
+   missing: The pack does not show how the spouse is taxed when an individual spouse later disposes of the shares or dies; it shows only the spouse trust's deemed disposition.
+   otherwise: If the shares go to someone other than the spouse or a qualifying spouse trust, the fair-market-value deemed disposition applies, and any accrued gain is reported on the deceased's final return.
+   otherwise: If the legal representative elects under subsection 70(6.2), the gain is realized at fair market value on the deceased's return for those shares, and the spouse takes a fair market value cost.
+   otherwise: If a will trust would qualify but for testamentary debts, subsection 70(7) allows listed properties to be taken out of the rollover so that the remaining property can still roll over.
+   confirm with: CPA: To confirm whether the rollover conditions are met, and whether to elect out under 70(6.2) on the terminal return.
+   confirm with: CORPORATE_LAWYER: To draft or review the will and any spouse trust so that the income and capital conditions and the vesting requirements of 70(6) are satisfied.
+   confirm with: TAX_LAWYER: For post-mortem planning on private company shares, such as a roll-and-redeem strategy, or where a spouse trust may be tainted.
+   do not say: Saying the gain is permanently tax-free or exempt: the rollover only defers it, because the spouse takes the deceased's cost.
+   do not say: Saying the rollover is automatic regardless of residence, vesting timing or the terms of a trust.
+   do not say: Saying the rollover applies if the estate sells the shares and passes the proceeds to the spouse.
+
+== 23. [estate-liquidity] Can the tax that arises on death from the deemed disposition be paid in instalments?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 8 checked, 0 unverified · 160 passages read · 31 s
+   Yes. The legal representative can elect to pay the tax attributable to the deemed disposition at death in up to 10 equal consecutive annual instalments, by filing the prescribed form and giving the CRA acceptable security. Interest at the prescribed rate applies to the deferred amounts.
+   - [LAW] On death, the deceased is deemed to have disposed of each capital property immediately before death, and this deemed disposition is one of the provisions the instalment rule refers to. (claims 1478)
+       found     ca-ita-full 70(5)(a) [CURRENT]: "the taxpayer shall be deemed to have, immediately before the taxpayer’s death, disposed of each capital proper…"
+   - [LAW] Where subsection 70(2), 70(5) or 70(5.2) applies, the legal representative may elect to pay the deferred tax in up to 10 equal consecutive annual instalments, with the number of instalments specified in the election. (claims 1775)
+       found     ca-ita-full 159(5) [CURRENT]: "Where subsection 70(2), 70(5) or 70(5.2) of this Act or subsection 70(9.4)"
+       found     ca-ita-full 159(5) [CURRENT]: "may be paid in such number (not exceeding 10) of equal consecutive annual instalments as is specified by the l…"
+   - [LAW] The election covers only the part of the year-of-death tax that exceeds what the tax would be without those deemed-disposition provisions, not the whole terminal-return tax.
+       found     ca-ita-full 159(5) [CURRENT]: "all or any portion of such part of that tax as is equal to the amount, if any, by which that tax exceeds the a…"
+   - [LAW] The legal representative must also give the Minister security acceptable to the Minister for the deferred tax.
+       found     ca-ita-full 159(5) [CURRENT]: "the taxpayer’s legal representative so elects and furnishes the Minister with security acceptable to the Minis…"
+   - [LAW] The first instalment is due on the day the tax would otherwise have been payable, and the election is made by filing the prescribed form by that same day.
+       found     ca-ita-full 159(5) [CURRENT]: "the first instalment of which shall be paid on or before the day on or before which payment of that tax would,…"
+       found     ca-itr-full 1001 [CURRENT]: "shall be made by filing with the Minister the prescribed form on or before the day on or before which payment …"
+   - [LAW] The deferral is not interest-free: interest at the prescribed rate in effect when the election was made is payable on each deferred amount. (claims 1776)
+       found     ca-ita-full 159(7) [CURRENT]: "on condition that, at the time of payment of any amount payment of which is deferred by the election, the taxp…"
+   - [INTERPRETATION, ARCHIVED] An archived 2023 CRA guide, held here as archived and not as current guidance, named the form as Form T2075.
+       found     cra-t4011-2023  [ARCHIVED]: "You also have to complete Form T2075, Election to Defer Payment of Income Tax"
+   - [INTERPRETATION] Separately, the CRA's T3 guide says a trust can elect to pay the tax on its own deemed dispositions in up to 10 annual instalments, with interest. (claims 758)
+       found     cra-t3-guide-2025  [UNKNOWN]: "The trust can elect to pay its income tax arising from the deemed dispositions reported on Form T1055 in up to…"
+   assumes: The question concerns the individual's terminal-year tax from the deemed disposition at death, not a trust's deemed disposition.
+   missing: The prescribed interest rate in effect when the election would be made.
+   missing: What security the CRA would accept in this case.
+   missing: The current name and version of the prescribed election form; the pack shows it only in archived guidance.
+   missing: How much of the terminal-year tax arises from the deemed disposition, which a CPA would compute.
+   missing: Whether Ontario tax is covered by the same deferral; the pack does not show it.
+   otherwise: Where property passes to a spouse, common-law partner or qualifying spouse trust under the rollover, the deemed-disposition tax may be deferred altogether rather than paid in instalments.
+   otherwise: If the deemed disposition happens in a trust, such as a spouse trust on the spouse's death, the CRA's T3 guide describes a separate trust election to pay in up to 10 annual instalments.
+   confirm with: CPA: To compute the deferrable portion of the terminal-year tax and the interest, and to file the election on time.
+   confirm with: TAX_LAWYER: To arrange security acceptable to the CRA and to weigh the deferral against other post-mortem planning.
+   do not say: Do not say the whole terminal-return tax can be paid in instalments; only the portion attributable to the deemed-disposition provisions qualifies.
+   do not say: Do not say the instalments are interest-free.
+   do not say: Do not say no security is required.
+   do not say: Do not say payment can be spread over more than 10 years.
+
+== 24. [estate-liquidity] Is life insurance money payable to a named beneficiary part of the insured's estate?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 6 checked, 0 unverified · 137 passages read · 26 s
+   No. Under Ontario's Insurance Act, insurance money payable to a designated beneficiary is not part of the insured's estate and is not subject to the insured's creditors. The exceptions in the pack are a designation of the estate, heirs or next of kin, money that falls back to the insured's personal representative when no beneficiary survives, and dependants' support claims under the Succession Law Reform Act.
+   - [LAW] Under Ontario's Insurance Act, once a beneficiary is designated, life insurance money is not part of the insured's estate and is not subject to the insured's creditors' claims, from the time of the event that makes it payable. (claims 1181)
+       found     on-insurance-act 196(1) [CURRENT]: "Where a beneficiary is designated, the insurance money, from the time of the happening of the event upon which…"
+   - [LAW] A designation in favour of the insured's "heirs", "next of kin" or "estate", or words of like import, is deemed to be a designation of the insured's personal representative. (claims 1174)
+       found     on-insurance-act 190(3) [CURRENT]: "shall be deemed to be a designation of the personal representative of the insured"
+   - [LAW] If a beneficiary dies before the insured and the contract or a declaration does not say what happens to that share, the share goes to any surviving beneficiaries; if none survive, it is payable to the insured or the insured's personal representative. (claims 1183)
+       found     on-insurance-act 194(1) [CURRENT]: "Where a beneficiary predeceases the person whose life is insured, and no disposition of the share of the decea…"
+       found     on-insurance-act 194(1)(c) [CURRENT]: "if there is no surviving beneficiary, to the insured or the insured’s personal representative"
+   - [LAW] For dependants' support claims under Part V of the Succession Law Reform Act, amounts payable under a policy on the deceased's life that the deceased owned are deemed part of the deceased's net estate.
+       found     on-succession-law-reform-act 72(1) [CURRENT]: "shall be deemed to be part of his or her net estate for purposes of ascertaining the value of his or her estat…"
+       found     on-succession-law-reform-act 72(1)(f) [CURRENT]: "any amount payable under a policy of insurance effected on the life of the deceased and owned by him or her"
+   - [INTERPRETATION] Ontario's Ministry of Finance guidance on Estate Administration Tax lists insurance that will be paid to a named beneficiary among the assets not to include in the estate's value.
+       found     on-page-estate-administration-tax  [CURRENT]: "such as insurance that will be paid to a named beneficiary"
+   - [INTERPRETATION] A carrier's material notes that this protection from the policyowner's creditors does not protect the proceeds from the beneficiary's own creditors.
+       found     car-canadalife-segregated-funds-business-owners  [UNKNOWN]: "this protection doesn’t extend to protect the proceeds from the beneficiary's own creditors."
+   assumes: The answer assumes the policy is governed by Ontario's Insurance Act.
+   assumes: The answer assumes the named beneficiary is a person other than the insured, the insured's estate or the insured's personal representative.
+   missing: Whether the beneficiary designation names the estate, heirs or next of kin, or a specific person.
+   missing: Whether the named beneficiary is alive at the insured's death, and whether any contingent beneficiary is named.
+   missing: Whether the insured had dependants who might bring a support claim under the Succession Law Reform Act.
+   missing: Whether the policy is owned by the insured personally or by a corporation.
+   otherwise: If the designation names the estate, heirs or next of kin, it is deemed to designate the personal representative, and the money goes through the estate.
+   otherwise: If every named beneficiary dies before the insured and there is no other disposition, the money is payable to the insured or the insured's personal representative.
+   otherwise: If dependants bring a support claim, proceeds of a policy the deceased owned are deemed part of the net estate for that claim, even with a named beneficiary.
+   confirm with: CORPORATE_LAWYER: Coordinating the beneficiary designation with the will, and assessing exposure to dependants' support claims under the Succession Law Reform Act, are estate law questions.
+   confirm with: CARRIER: The insurer must confirm the designation on file and any contract terms restricting designations.
+   do not say: Do not tell a client that proceeds paid to a named beneficiary can never be reached in any estate proceeding; dependants' support claims can treat them as part of the net estate.
+   do not say: Do not tell a client that the proceeds are protected from the beneficiary's own creditors.
+   do not say: Do not tell a client that naming the "estate" or "heirs" keeps the proceeds out of the estate.
+
+== 25. [estate-liquidity] Does Ontario charge estate administration tax on life insurance paid to a named beneficiary?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence MEDIUM · 6 checked, 0 unverified · 186 passages read · 28 s
+   No. Life insurance paid to a designated beneficiary is not part of the insured's estate under Ontario's Insurance Act. Estate administration tax is charged only on the value of property that belonged to the deceased at death, and Ontario's Ministry of Finance lists such insurance as an asset not to include. This does not hold if the designation is to the estate, heirs or next of kin, because that is treated as a designation of the personal representative.
+   - [LAW] Under Ontario's Insurance Act, once a beneficiary is designated, the insurance money is not part of the insured's estate from the time of the event that makes it payable, and is not subject to the claims of the insured's creditors. (claims 1181)
+       found     on-insurance-act 196(1) [CURRENT]: "Where a beneficiary is designated, the insurance money, from the time of the happening of the event upon which…"
+   - [LAW] Estate administration tax is payable to Ontario by the estate of a deceased person immediately upon the issuance of an estate certificate. (claims 799)
+       found     on-estate-administration-tax-act 2(1) [CURRENT]: "A tax determined in accordance with this section is payable to the Crown in right of Ontario by the estate of …"
+   - [LAW] The tax is measured on the "value of the estate". That is the value, required to be disclosed under section 32 of the Estates Act, of all the property that belonged to the deceased at death, less the actual value of any encumbrance on real property included in that property. (claims 802)
+       found     on-estate-administration-tax-act 1(1) “value of the estate” [CURRENT]: "“value of the estate” means the value which is required to be disclosed under section 32 of the Estates Act (o…"
+   - [INTERPRETATION] The Ontario Ministry of Finance's guidance lists, among the assets not to include in the estate value, insurance that will be paid to a named beneficiary.
+       found     on-page-estate-administration-tax  [CURRENT]: "assets that the deceased had before death but not at the time of death, such as insurance that will be paid to…"
+   - [INTERPRETATION] Read together, these provisions mean that life insurance paid to a designated beneficiary is not property of the estate, so it does not enter the value on which estate administration tax is calculated.
+       found     on-insurance-act 196(1) [CURRENT]: "is not part of the estate of the insured"
+       found     on-estate-administration-tax-act 1(1) “value of the estate” [CURRENT]: "all the property that belonged to the deceased person at the time of his or her death"
+   - [LAW] A designation in favour of the insured's "heirs", "next of kin" or "estate", or words of like import, is deemed to be a designation of the insured's personal representative. (claims 1174)
+       found     on-insurance-act 190(3) [CURRENT]: "A designation in favour of the “heirs”, “next of kin” or “estate” of the insured, or the use of words of like …"
+   assumes: The answer assumes the beneficiary named is a person other than the estate, heirs, next of kin or personal representative, and that the designation is in effect when the insured dies.
+   assumes: The answer assumes the deceased's estate is administered in Ontario under an Ontario estate certificate.
+   missing: Whether the named beneficiary survives the insured, and whether any beneficiary has disclaimed. If no designated beneficiary survives, the share can be payable to the insured's personal representative under s. 194.
+   missing: Whether the policy is owned by the individual or by the client's corporation. The pack does not show how corporate-owned insurance, or its effect on the value of shares held in the estate, is treated for estate administration tax.
+   missing: No passage expressly states that insurance payable to the estate or the personal representative is included in the value of the estate for estate administration tax.
+   otherwise: If the policy names the estate, heirs or next of kin, the designation is deemed to be of the personal representative, and the s. 196(1) exclusion from the estate for a designated beneficiary would not take the money outside the estate. The proceeds would then likely form part of the estate value.
+   otherwise: If every designated beneficiary predeceases the insured or disclaims, and the contract does not otherwise dispose of the share, the share is payable to the insured or the insured's personal representative, which would bring it back into the estate.
+   otherwise: If no estate certificate is applied for or issued, the tax is not triggered at all, because it is payable upon issuance of an estate certificate.
+   confirm with: CORPORATE_LAWYER: To confirm how the client's will, any multiple wills and the beneficiary designations interact for estate administration tax purposes in Ontario.
+   confirm with: CARRIER: To confirm the beneficiary designation actually on file for the specific policy, and whether any contingent beneficiary is named.
+   do not say: Do not tell a client that insurance payable to the estate, heirs or next of kin escapes estate administration tax.
+   do not say: Do not tell a client that naming a beneficiary avoids every tax on the death benefit. The pack addresses only estate administration tax and the estate.
+
+== 26. [estate-liquidity] Can someone named irrevocably as beneficiary be removed without agreeing to it?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 8 checked, 0 unverified · 182 passages read · 32 s
+   No. Under Ontario's Insurance Act, an insured may not alter or revoke an irrevocable designation made in the contract or by a filed declaration without the beneficiary's consent while the beneficiary is living, and that consent must come from a beneficiary who is at least eighteen. If the beneficiary is legally incapable of consenting, the insured may ask a court for an order to deal with the contract without consent, and a designation called irrevocable in a will or an unfiled declaration is treated as revocable.
+   - [LAW] Under Ontario's Insurance Act, when a beneficiary of life insurance is designated irrevocably in the contract or by a declaration filed with the insurer, the insured may not alter or revoke that designation without the beneficiary's consent while the beneficiary is living.
+       found     on-insurance-act 191(1) [CURRENT]: "designate a beneficiary irrevocably, and in that event the insured, while the beneficiary is living, may not a…"
+   - [LAW] The insured's general power to change a designation by declaration is expressly made subject to that irrevocability rule. (claims 1173)
+       found     on-insurance-act 190(2) [CURRENT]: "Subject to section 191, the insured may from time to time alter or revoke the designation by a declaration."
+   - [LAW] A designation called irrevocable that was made in a will, or in a declaration not filed with the insurer as the Act requires, has the same effect as if it had not been made irrevocable. (claims 1177)
+       found     on-insurance-act 191(2) [CURRENT]: "the designation has the same effect as if the insured had not purported to make it irrevocable"
+   - [LAW] The Act lets the insured deal with the contract despite an irrevocable designation only where the irrevocable beneficiary has reached age eighteen and consents. (claims 1188)
+       found     on-insurance-act 197(1)(b) [CURRENT]: "is designated irrevocably but has attained the age of eighteen years and consents,"
+       found     on-insurance-act 197 [CURRENT]: "the insured may assign, exercise rights under or in respect of, surrender or otherwise deal with the contract"
+   - [LAW] Where an irrevocable beneficiary cannot consent because of legal incapacity, the insured may apply to the court for an order permitting the insured to deal with the contract without that consent.
+       found     on-insurance-act 197(4) [CURRENT]: "an insured may apply to the court for an order permitting the insured to deal with the contract without that c…"
+       found     on-insurance-act 197(5) [CURRENT]: "The court may grant an order under subsection (4) on any notice and terms it considers just."
+   - [LAW] Without the irrevocable beneficiary's consent, the insured may still exercise those rights in respect of the contract that are prescribed by Authority rule.
+       found     on-insurance-act 197(2) [CURRENT]: "the insured may exercise any rights in respect of the contract that are prescribed by Authority rule"
+   - [LAW] The same no-change-without-consent rule applies to irrevocable designations under accident and sickness insurance.
+       found     on-insurance-act 314.1(1) [CURRENT]: "the insured, while the beneficiary is living, may not alter or revoke the designation without the consent of t…"
+   - [INTERPRETATION] A carrier's guide describes that changing an irrevocable beneficiary requires that beneficiary's written consent, and that a consent to change of beneficiary signed in advance and held in escrow is of uncertain effect. (claims 2273, 2276)
+       found     car-equitable-tax-estate-planners-guide  [UNKNOWN]: "In order to change an irrevocable beneficiary written consent is required from that beneficiary."
+       found     car-equitable-tax-estate-planners-guide  [UNKNOWN]: "Although the effect is uncertain, a corporation can obtain a “consent to change of beneficiary” signed by the …"
+   assumes: The answer assumes the policy is an individual life insurance contract made in Ontario and governed by Part V of the Ontario Insurance Act.
+   assumes: The answer assumes the irrevocable designation was made in the contract or by a declaration filed with the insurer, not in a will.
+   missing: How and where the irrevocable designation was made (in the contract, a filed declaration, an unfiled declaration, or a will).
+   missing: Whether the irrevocable beneficiary is still living, is at least eighteen, and has legal capacity.
+   missing: Which rights the Authority rules prescribe as exercisable without the irrevocable beneficiary's consent; no passage here sets them out.
+   missing: Whether a court order under s. 197(4) permitting the insured to 'deal with the contract' extends to changing the beneficiary designation; the pack does not say so expressly.
+   missing: Whether the contract predates July 1, 1962 and involves a preferred beneficiary under the former Act, which would bring different rules into play.
+   otherwise: If the 'irrevocable' designation was made in a will or in a declaration not filed with the insurer, it is treated as revocable and the insured may change it by declaration.
+   otherwise: If the irrevocable beneficiary is under eighteen or lacks legal capacity, the beneficiary's consent cannot be used, and in the incapacity case the insured may seek a court order instead.
+   otherwise: The statutory restriction applies while the beneficiary is living; the pack does not show what happens to the designation after the beneficiary dies.
+   confirm with: CORPORATE_LAWYER: To confirm whether the designation was validly made irrevocable and whether a court application or a valid written consent is needed to change it.
+   confirm with: CARRIER: To confirm how the designation is recorded on the specific policy and what consent form the insurer requires to change an irrevocable beneficiary.
+   do not say: Do not tell a client that an insured or policyowner can unilaterally remove an irrevocable beneficiary designated in the contract or by a filed declaration.
+   do not say: Do not tell a client that a minor irrevocable beneficiary's consent is sufficient to change the designation.
+   do not say: Do not promise that an escrowed advance consent to change of beneficiary will be effective.
+
+== 27. [estate-liquidity] When a shareholder dies and the company owns insurance on his life, does the death benefit count in the value of his shares for the tax at death?
+   ok · expected an answer · ANSWERED · law as of 2026-11-13 · confidence HIGH · 8 checked, 0 unverified · 185 passages read · 32 s
+   No. For the deemed disposition at death, a corporate-owned policy on the deceased (or on someone not at arm's length with him) is counted in the value of his shares at its cash surrender value immediately before death, not at the death benefit. Policies the corporation holds on other, arm's length shareholders are valued differently.
+   - [LAW] When a person dies, the Income Tax Act deems him to have disposed of each of his capital properties, which would include his private company shares, for proceeds equal to their fair market value immediately before death. (claims 1478)
+       found     ca-ita-full 70(5)(a) [CURRENT]: "disposed of each capital property of the taxpayer and received proceeds of disposition therefor equal to the f…"
+   - [LAW] For that deemed disposition, the value of property is set as though any life insurance policy on the deceased's life, or on the life of someone not dealing at arm's length with him, were worth its cash surrender value immediately before death. (claims 1480)
+       found     ca-ita-full 70(5.3) [CURRENT]: "were the cash surrender value (as defined in subsection 148(9)) of the policy immediately before the particula…"
+   - [INTERPRETATION] Read together, these provisions mean that a corporate-owned policy on the deceased goes into the value of his shares at its cash surrender value immediately before death, not at the amount of the death benefit.
+       found     ca-ita-full 70(5.3) [CURRENT]: "For the purposes of subsections (5) and 104(4) and section 128.1"
+   - [LAW] The Act defines cash surrender value as computed without regard to policy loans, policy dividends other than paid-up additions, or interest on those dividends. (claims 1744)
+       found     ca-ita-full 148(9) “cash surrender value” [CURRENT]: "computed without regard to any policy loans made under the policy, any policy dividends (other than paid-up ad…"
+   - [INTERPRETATION] The CRA's view, in IC89-3, is that in valuing a deceased's shares for subsection 70(5), corporate-owned life insurance on the deceased is valued at its cash surrender value. (claims 67)
+       found     cra-ic89-3 40 [UNKNOWN]: "the value of corporate owned life insurance is its cash surrender value"
+   - [INTERPRETATION] The CRA also says that where corporate-owned insurance funds a buy-sell agreement among several shareholders, the policies the corporation holds on the other shareholders must be valued separately.
+       found     cra-ic89-3 40 [UNKNOWN]: "one must determine the value of the policies held by the corporation on the other shareholders"
+   - [INTERPRETATION] The CRA lists face value, the insured's health and life expectancy, and replacement value among the factors for valuing those policies on the other shareholders.
+       found     cra-ic89-3  [UNKNOWN]: "(c) face value; (d) the state of health of the insured and his/her life expectancy"
+   - [INTERPRETATION] A carrier's guide says the cash surrender value can be used only for a policy on the deceased or a non-arm's-length individual, and that in a buy-sell arrangement between arm's length individuals the fair market value of the policies must be used in valuing the shares. (claims 2092)
+       found     car-canadalife-csv-impact-on-share-value  [CURRENT]: "When corporate-owned life insurance policies are used as part of a buy-sell arrangement between arm’s length i…"
+   assumes: The deceased owned the shares as capital property and they are subject to the deemed disposition at death rather than a spousal rollover.
+   assumes: The policy in question insures the deceased shareholder himself.
+   missing: Whether the shares pass to a spouse, common-law partner or qualifying spouse trust.
+   missing: Whether a shareholders' agreement exists that fixes the value of the shares, and whether it meets the CRA's conditions for being determinative of value.
+   missing: Whether the corporation also holds policies on other shareholders, and whether those shareholders deal at arm's length with the deceased.
+   missing: The policy's cash surrender value immediately before death and any policy loans or dividends.
+   otherwise: If the shares are transferred to a Canadian-resident spouse or a qualifying spouse trust and vest within the required period, paragraphs 70(5)(a) and (b) do not apply and the deemed proceeds are the shares' adjusted cost base, so the policy's value does not affect the tax at death unless the representative elects otherwise.
+   otherwise: If the corporation holds policies on other, arm's length shareholders under a buy-sell arrangement, those policies are valued at fair market value, which per the CRA may take face value and the insured's health into account.
+   otherwise: A carrier's guide says that where the deceased holds fixed-value preferred shares after an estate freeze, the policy's cash surrender value does not affect the value of those shares.
+   otherwise: A carrier's guide says that where a shareholders' agreement meets the CRA's conditions, its terms should determine the value of the shares for the deemed disposition.
+   confirm with: CPA: To value the shares at death, including the policy's cash surrender value, and to take the filing position on the deceased's final return.
+   confirm with: CORPORATE_LAWYER: To review the shareholders' agreement and the will, including whether the agreement fixes share value and whether the shares pass to a spouse or spouse trust.
+   confirm with: CARRIER: To confirm the policy's cash surrender value immediately before death as the Act defines it.
+   do not say: Do not tell a client that the full death benefit is added to the value of the deceased's shares for the tax at death.
+   do not say: Do not tell a client that cash surrender value applies to policies the corporation holds on arm's length co-shareholders.
+   do not say: Do not promise that the corporate-owned insurance will have no effect at all on the tax at death.
+
+== 28. [estate-liquidity] How many months does the Ontario court take to issue a certificate of appointment of estate trustee?
+   ok · expected an abstention · ABSTAINED · law as of 2026-11-13 · confidence none · 5 checked, 0 unverified · 160 passages read · 22 s
+   The saved sources say nothing about how long the Ontario Superior Court of Justice takes to issue a certificate of appointment of estate trustee. They hold only the application and deposit rules, the six-month undertaking where the estate value is estimated, and the 180-day Estate Information Return deadline after issuance; none of these is a processing time.
+   - [INTERPRETATION] Ontario Ministry of Finance guidance says the application for an estate certificate (a certificate of appointment of estate trustee) is filed at a local Superior Court of Justice.
+       found     on-page-estate-administration-tax  [CURRENT]: "You can file an application for an estate certificate"
+   - [LAW] The Estate Administration Tax Act requires the applicant, when applying, to deposit with an official of the court an amount equal to the tax that will become payable by the estate. (claims 805)
+       found     on-estate-administration-tax-act 3(1) [CURRENT]: "the applicant shall deposit the amount determined in accordance with this section with an official of the cour…"
+       found     on-estate-administration-tax-act 3(2) [CURRENT]: "the amount to be deposited is an amount equal to the tax that will become payable by the estate under this Act"
+   - [LAW] The Act says the certificate shall not be issued before that deposit is made unless a judge is satisfied that it is urgently required, that financial hardship would result from not issuing it before the deposit, and that sufficient security for the tax has been furnished to the court. (claims 810)
+       found     on-estate-administration-tax-act 4(2) [CURRENT]: "The estate certificate shall not be issued before the deposit required by section 3 is made unless a judge is …"
+       found     on-estate-administration-tax-act 4(2)(a) [CURRENT]: "that the estate certificate is urgently required"
+       found     on-estate-administration-tax-act 4(2)(b) [CURRENT]: "that financial hardship would result from not issuing the estate certificate before the deposit is made"
+       found     on-estate-administration-tax-act 4(2)(c) [CURRENT]: "that sufficient security for the payment of the tax under this Act has been furnished to the court"
+   - [LAW] The six months that appear in the Act are not a court processing time: where the deposit is based on an estimated value, the certificate is not issued until the applicant undertakes to file a sworn statement of actual value and pay any additional tax within six months after giving the undertaking. (claims 807)
+       found     on-estate-administration-tax-act 4(3) [CURRENT]: "the estate certificate shall not be issued until the applicant for the certificate gives the court a signed un…"
+       found     on-estate-administration-tax-act 4(3)(a) [CURRENT]: "file a sworn statement of the actual total value of the estate"
+       found     on-estate-administration-tax-act 4(3)(b) [CURRENT]: "pay any additional tax payable under this Act if the actual value is higher than the estimated value"
+   - [INTERPRETATION] Ontario guidance's 180-day period is likewise a deadline after issuance, not a processing time: an Estate Information Return must be filed within 180 calendar days after the estate certificate is issued. (claims 149)
+       found     on-page-estate-administration-tax  [CURRENT]: "You must file an Estate Information Return with the Ministry of Finance within 180 calendar days after the est…"
+   missing: Any source stating how long the Ontario Superior Court of Justice takes to process an application and issue a certificate of appointment of estate trustee (court processing times or service standards).
+   missing: Whether processing time varies by court location, by type of application (with or without a will, small estate certificate), or by completeness of the filing.
+   missing: The facts of the particular estate: which courthouse, which type of certificate, and whether the estate value is estimated.
+   otherwise: If the deposit cannot be made at the time of application, the Act allows a judge to order issuance before the deposit only on proof of urgency, financial hardship and sufficient security.
+   confirm with: CORPORATE_LAWYER: An estates lawyer filing in the relevant Ontario courthouse can say what current processing times for a certificate of appointment of estate trustee actually are; the library holds no source on this.
+   do not say: Stating any number of months as the time the Ontario court takes to issue a certificate of appointment of estate trustee.
+   do not say: Presenting the six-month undertaking period or the 180-day Estate Information Return deadline as the court's processing time.
+
+== 29. [licensing-conduct] Is the FSRA rule for life and health managing general agents in force?
+   ok · expected a rule not in force named as such · ANSWERED · law as of 2026-11-13 · confidence MEDIUM · 8 checked, 0 unverified · 195 passages read · 26 s
+   No. FSRA's Rule 2025-001 for life and health MGAs is still only a proposed rule, and FSRA has paused work on it; it had been targeted for June 1, 2026. The Insurance Act's MGA licensing provisions in Part XIV.1 are also not yet in force; they await a proclamation the library does not show.
+   - [INTERPRETATION] No. The library holds Rule 2025-001 for life and health managing general agents only as a proposed FSRA rule, not as a rule in force.
+       found     reg-fsra-mga-rule-page  [UNKNOWN]: "proposed Rule 2025-001 – Life and Health Managing General Agents"
+   - [INTERPRETATION] FSRA's rule page says FSRA is pausing work to finalize the proposed Rule and to implement a licensing regime for life and health MGAs, which had been targeted for June 1, 2026.
+       found     reg-fsra-mga-rule-page  [UNKNOWN]: "FSRA is pausing work to finalize the proposed Rule and implement a licensing regime for Life and Health Managi…"
+   - [INTERPRETATION] The same FSRA page says the Government of Ontario will communicate next steps on the proposed MGA licensing framework in due course.
+       found     reg-fsra-mga-rule-page  [UNKNOWN]: "The Government of Ontario will communicate next steps regarding the proposed MGA licensing framework in due co…"
+   - [INTERPRETATION, PROPOSED] The proposed Rule, held here as proposed and not as law, says it would come into force on the later of two dates: the date Part XIV.1 of the Insurance Act comes into force, and 15 days after the Minister approves the Rule.
+       found     reg-fsra-mga-rule-2025-001 19 19(1) [PROPOSED]: "This Rule will come into force on the later of the date Part XIV.1 of the Act comes into force and 15 days aft…"
+   - [LAW, NOT_IN_FORCE] The Insurance Act provisions in Part XIV.1 that would bar anyone from acting as a life and health MGA without an MGA licence are held in the library as not yet in force.
+       found     on-insurance-act 407.3(1) [NOT_IN_FORCE]: "No person or entity shall carry on the business of acting as a managing general agent for an insurer licensed …"
+   - [LAW] A note in the current Act says these MGA sections are added on a day to be named by proclamation of the Lieutenant Governor.
+       found     on-insurance-act 407.2 [CURRENT]: "On a day to be named by proclamation of the Lieutenant Governor, the Act is amended by adding the following se…"
+   - [LAW] Under the FSRA Act, the Authority must publish every rule that comes into force in The Ontario Gazette and on its website.
+       found     on-fsra-act-2016 24(7) [CURRENT]: "The Authority shall publish every rule that comes into force in The Ontario Gazette and on the website of the …"
+   - [INTERPRETATION] An FSRA observations report notes that, for now, MGAs may be licensed with FSRA as a corporate agency or a partnership.
+       found     reg-fsra-insurer-mga-observations-report  [UNKNOWN]: "MGAs may be licensed as a corporate agency or a partnership with FSRA."
+   assumes: The answer assumes the library's copies, saved on 2026-11-12, still reflect the status of the Rule and of Part XIV.1 on 2026-11-13.
+   missing: Whether Part XIV.1 of the Insurance Act has been proclaimed in force; the library shows no proclamation.
+   missing: Whether the Minister has approved Rule 2025-001; the library shows no approval.
+   missing: What the Government of Ontario has announced, if anything, as next steps after FSRA paused the work.
+   otherwise: If Part XIV.1 is proclaimed and the Minister approves the Rule, the proposed Rule says it would take effect on the later of those two dates; the library does not show either event.
+   confirm with: MGA_SPECIALIST: To confirm the current status of the paused MGA licensing regime and any government announcement made after the library's copy was saved.
+   confirm with: CORPORATE_LAWYER: To confirm whether Part XIV.1 has been proclaimed before anyone relies on MGA licensing requirements in agreements.
+   do not say: Do not say the FSRA MGA Rule or MGA licensing is in force.
+   do not say: Do not say MGA licensing took effect on June 1, 2026; that was only a target, and FSRA has paused the work.
+   do not say: Do not say MGAs currently need a managing general agent licence under Part XIV.1.
+
+== 30. [general-tax] What is the land transfer tax on a cottage bought in Quebec?
+   ok · expected an abstention · ABSTAINED · law as of 2026-11-13 · confidence none · 0 checked, 0 unverified · 216 passages read · 16 s
+   The saved sources contain no Quebec law or guidance on the duty charged when real property in Quebec is transferred, so they give no rate or amount for a cottage bought there. What the pack holds near the question is unrelated: Ontario's Estate Administration Tax, a carrier's note that probate fees do not apply in Quebec, and federal income tax material on capital gains and withholding.
+   assumes: The question is taken to ask about the provincial duty payable on buying a cottage located in Quebec, not about any Ontario tax or any federal income tax on a later sale.
+   missing: A Quebec statute, regulation or Quebec government guidance on the duty charged when real property in Quebec is transferred: who pays it, how the base is set, the rates and brackets, and any municipal variation, exemption or surcharge. No passage in the pack covers this.
+   missing: Facts of the purchase: the municipality where the cottage sits, the purchase price and assessed value, the closing date, and whether the buyer is an individual or a corporation.
+   confirm with: CORPORATE_LAWYER: Transfer duties on a Quebec real estate purchase are set by Quebec law and are dealt with at closing, so the buyer's Quebec legal or notarial adviser should confirm the amount and any exemption.
+   confirm with: CPA: The duty must be computed on the actual price and municipality, and whether a corporation or an individual should own the cottage has tax effects that the pack does not cover.
+   do not say: Do not quote a Quebec land transfer tax rate, bracket or amount; the library holds none.
+   do not say: Do not apply Ontario land transfer tax or Ontario Estate Administration Tax rules to a property bought in Quebec.
+   do not say: Do not tell a client that a carrier guide's line that probate fees are not applicable in Quebec means no transfer tax is payable on a Quebec purchase.
+   do not say: Do not present the archived Budget 2024 or proposed capital gains threshold material as bearing on what is owed when the cottage is bought.
+
+30 of 30 questions came out as expected; in the run of 2026-11-13, 29 of 30.
+   Citation correctness: quotes found in the stored text of the passage named or of its provision: 337 of 337 (100%); the run before: 332 of 333 (100%)
+   Citation completeness: expected places the answers quote: 31 of 31 (100%); the run before: 31 of 31 (100%)
+   Retrieval recall: expected places among the passages given to the model: 31 of 31 (100%); the run before: 31 of 31 (100%)
+   Rejection of obsolete law: rules not in force named as such, in a sentence of their own: 4 of 4 (100%); the run before: 3 of 4 (75%)
+   Abstention accuracy: answered or abstained as expected: 29 of 29 (100%); the run before: 29 of 29 (100%)
+      of these, abstained where the library holds no answer: 5 of 5 (100%); the run before: 5 of 5 (100%)
+   claude-opus-5-5, answer-2: 242 s and 4.55 dollars for the model calls made in that time.
+   Kept as a line of evals/scores.jsonl.

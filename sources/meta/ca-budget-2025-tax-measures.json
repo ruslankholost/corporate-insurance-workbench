@@ -1,0 +1,35 @@
+{
+  "id": "ca-budget-2025-tax-measures",
+  "url": "https://budget.canada.ca/2025/report-rapport/tm-mf-en.html",
+  "title": "Tax measures: Supplementary information, Budget 2025 (tabled November 4, 2025)",
+  "publisher": "Department of Finance Canada (budget.canada.ca)",
+  "publisher_group": "Finance Canada",
+  "authority_level": "B2_REGULATOR",
+  "status": "PROPOSED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "corporate-surplus",
+    "estate-liquidity",
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "Budget 2025 tax measures document. Lists previously announced measures it will proceed with (LCGE increase to $1.25 million, Alternative Minimum Tax changes) and states what it will not proceed with. Budget proposal; enactment tracked separately.",
+  "key_passages": [
+    "Previously announced measures: LCGE increase to $1.25 million",
+    "Alternative Minimum Tax (other than changes related to resource expense deductions)"
+  ],
+  "must_contain": [
+    "Lifetime Capital Gains Exemption",
+    "Alternative Minimum Tax"
+  ],
+  "final_url": "https://budget.canada.ca/2025/report-rapport/tm-mf-en.html",
+  "content_type": "text/html",
+  "last_modified": "Tue, 04 Nov 2025 21:03:40 GMT",
+  "bytes": 99520,
+  "sha256": "0774135ea85580243b6274fc0203c63d90413dfd9d9a0878f63795020c773da4",
+  "retrieved_at": "2026-11-12T19:36:58.990Z",
+  "file": "sources/raw/ca-budget-2025-tax-measures.html"
+}

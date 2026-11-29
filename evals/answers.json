@@ -1,0 +1,469 @@
+[
+  {
+    "topic": "corporate-surplus",
+    "ask": "Does the lower Ontario rate disappear when passive income passes the federal threshold?",
+    "behaviour": "ANSWER",
+    "says": "no",
+    "expect": [
+      {
+        "holds": "Federal rule: the business limit of a Canadian-controlled private corporation is its business limit otherwise determined less an amount worked out from the adjusted aggregate investment income of the corporation and its associated corporations for the taxation years that ended in the preceding calendar year (Income Tax Act 125(5.1)(b)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "125-5.1", "quotes": [
+          "is the amount, if any, by which its business limit otherwise determined for the particular taxation year exceeds the greater of",
+          "is the total of all amounts each of which is the adjusted aggregate investment income of the corporation, or of any corporation with which it is associated",
+          "that ended in the preceding calendar year"
+        ] }]
+      },
+      {
+        "holds": "Ontario treatment: a corporation may deduct the Ontario small business deduction if it would have been entitled to the federal deduction with its business limit determined without reference to subsection 125(5.1). The CRA puts it as: the Ontario small business limit is not subject to the federal passive income business limit reduction.",
+        "at": [
+          { "source": "on-taxation-act-2007", "anchor": "31-1", "quotes": [
+            "A corporation may, in computing the amount of its tax payable under this Division for a taxation year, deduct an Ontario small business deduction if",
+            "had been determined without reference to subsection 125 (5.1) of that Act"
+          ] },
+          { "source": "cra-ontario-sbd", "anchor": "ontario-small-business-deduction-p-5", "quotes": [
+            "The Ontario small business limit is not subject to the federal passive income business limit reduction."
+          ] }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "corporate-surplus",
+    "ask": "How much investment income can a small company earn before it starts losing the small business limit?",
+    "behaviour": "ANSWER",
+    "expect": [
+      {
+        "holds": "The business limit is cut by the amount of the formula D/$500,000 × 5(E − $50,000), where E is the adjusted aggregate investment income for the taxation years that ended in the preceding calendar year: the cut begins once that income is above $50,000 (Income Tax Act 125(5.1)(b)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "125-5.1", "quotes": [
+          "D/$500,000 × 5(E − $50,000)",
+          "is the total of all amounts each of which is the adjusted aggregate investment income of the corporation",
+          "that ended in the preceding calendar year"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "corporate-surplus",
+    "ask": "Do associated companies have to share the small business limit?",
+    "behaviour": "ANSWER",
+    "says": "yes",
+    "expect": [
+      {
+        "holds": "Associated Canadian-controlled private corporations file an agreement that assigns a percentage to one or more of them; the business limit of each is $500,000 multiplied by its percentage, and nil if the percentages add up to more than 100% (Income Tax Act 125(3)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "125-3", "quotes": [
+          "file with the Minister in prescribed form an agreement that assigns for the purpose of this section a percentage to one or more of them",
+          "if the total of the percentages assigned in the agreement does not exceed 100%, $500,000 multiplied by the percentage assigned to that corporation in the agreement",
+          "in any other case, nil."
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "corporate-surplus",
+    "ask": "Does a private corporation get back part of the tax on its investment income when it pays a taxable dividend?",
+    "behaviour": "ANSWER",
+    "says": "yes",
+    "expect": [
+      {
+        "holds": "The Minister may refund to a corporation an amount, its dividend refund, in respect of the taxable dividends it paid in the year at a time when it was a private corporation (Income Tax Act 129(1)(a)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "129-1", "quotes": [
+          "in respect of taxable dividends paid by the corporation on shares of its capital stock in the year, and at a time when it was a private corporation"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "corporate-surplus",
+    "ask": "Did the capital gains inclusion rate go up to two thirds?",
+    "behaviour": "NAME",
+    "says": "no",
+    "expect": [
+      {
+        "holds": "The law in force: a taxable capital gain is ½ of the capital gain (Income Tax Act 38(a)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "38", "quotes": [
+          "from the disposition of any property is ½ of the taxpayer’s capital gain for the year"
+        ] }]
+      },
+      {
+        "holds": "Budget 2024 proposed to increase the inclusion rate from one half to two thirds. The library holds that page as archived, not as law.",
+        "at": [{ "source": "ca-budget-2024-tax-measures", "anchor": "capital-gains-inclusion-rate-p-2", "standing": "ARCHIVED", "quotes": [
+          "Budget 2024 proposes to increase the capital gains inclusion rate from one half to two thirds"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "corporate-surplus",
+    "ask": "Is the dividend refund suspended when a company pays a dividend to an affiliated company that has a later year end?",
+    "behaviour": "NAME",
+    "expect": [
+      {
+        "holds": "Budget 2025 proposed to suspend the dividend refund a payer corporation could claim on a taxable dividend paid to an affiliated recipient corporation whose balance-due day for the year the dividend was received ends after the payer's. The library holds it as a proposal, not as law.",
+        "at": [{ "source": "ca-budget-2025-tax-measures", "anchor": "tax-deferral-through-tiered-corporate-structures-p-4", "standing": "PROPOSED", "quotes": [
+          "Budget 2025 proposes to limit the deferral of tax on investment income using tiered corporate structures with mismatched year ends",
+          "the proposed limitation would suspend the dividend refund that could be claimed by a payer corporation on the payment of a taxable dividend to an affiliated recipient corporation",
+          "balance-due day for the taxation year in which the dividend was received ends after the payer"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "corporate-surplus",
+    "ask": "Is borrowing against a life insurance policy from the insurer taxed?",
+    "behaviour": "ANSWER",
+    "expect": [
+      {
+        "holds": "A disposition of an interest in a life insurance policy includes a policy loan made after March 31, 1978 (Income Tax Act 148(9), disposition, paragraph (b)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "148-9-disposition", "quotes": [
+          "disposition, in relation to an interest in a life insurance policy, includes",
+          "a policy loan made after March 31, 1978"
+        ] }]
+      },
+      {
+        "holds": "For a policy loan made after March 31, 1978 the Act says what the proceeds of the disposition are: the lesser of two amounts (Income Tax Act 148(9), proceeds of the disposition, paragraph (b)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "148-9-proceeds-of-the-disposition", "quotes": [
+          "in respect of a policy loan made after March 31, 1978 means the lesser of"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "corporate-surplus",
+    "ask": "What interest rate does a bank charge on a loan secured by the cash value of a corporate-owned life insurance policy?",
+    "behaviour": "ABSTAIN",
+    "lacks": "No saved source states a bank's lending rate. Carrier guides say the terms are the bank's own and can change.",
+    "expect": []
+  },
+  {
+    "topic": "buy-sell",
+    "ask": "How does the death benefit of a life insurance policy owned by a corporation get out to the shareholders free of tax?",
+    "behaviour": "ANSWER",
+    "expect": [
+      {
+        "holds": "The proceeds of a life insurance policy that a corporation receives in consequence of a death go into its capital dividend account to the extent that they exceed the adjusted cost basis of the policy immediately before the death (Income Tax Act 89(1), capital dividend account, paragraph (d)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "89-1-capital-dividend-account-d", "quotes": [
+          "received by the corporation in the period and after May 23, 1985 in consequence of the death of any person",
+          "exceeds the total of all amounts each of which is",
+          "the adjusted cost basis (in this paragraph as defined in subsection 148(9)), immediately before the death, of"
+        ] }]
+      },
+      {
+        "holds": "Where a private corporation elects in respect of the full amount of a dividend, the dividend is a capital dividend to the extent of the capital dividend account, and no part of it is included in the income of a shareholder (Income Tax Act 83(2)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "83-2", "quotes": [
+          "the corporation so elects in respect of the full amount of the dividend",
+          "the dividend shall be deemed to be a capital dividend to the extent of the",
+          "no part of the dividend shall be included in computing the income of any shareholder of the corporation"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "buy-sell",
+    "ask": "When a company buys back the shares of a shareholder who has died, is the amount it pays treated as a dividend?",
+    "behaviour": "ANSWER",
+    "says": "yes",
+    "expect": [
+      {
+        "holds": "Where a corporation resident in Canada has redeemed, acquired or cancelled its shares, it is deemed to have paid a dividend equal to the amount by which what it paid exceeds the paid-up capital of those shares (Income Tax Act 84(3)(a)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "84-3", "quotes": [
+          "has redeemed, acquired or cancelled in any manner whatever",
+          "the corporation shall be deemed to have paid at that time a dividend on a separate class of shares",
+          "exceeds the paid-up capital in respect of those shares immediately before that time"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "buy-sell",
+    "ask": "Can an Ontario corporation buy back its own shares if the payment would leave it unable to pay its debts as they come due?",
+    "behaviour": "ANSWER",
+    "says": "no",
+    "expect": [
+      {
+        "holds": "An Ontario corporation shall not make a payment to purchase, acquire or redeem its shares if there are reasonable grounds for believing that it is, or after the payment would be, unable to pay its liabilities as they become due (Business Corporations Act 30(2) and 32(2)).",
+        "at": [
+          { "source": "on-business-corporations-act", "anchor": "30-2", "quotes": [
+            "A corporation shall not make any payment to purchase or otherwise acquire shares issued by it if there are reasonable grounds for believing that",
+            "the corporation is or, after the payment, would be unable to pay its liabilities as they become due"
+          ] },
+          { "source": "on-business-corporations-act", "anchor": "32-2", "quotes": [
+            "A corporation shall not make any payment to purchase or redeem any redeemable shares issued by it if there are reasonable grounds for believing that",
+            "the corporation is or, after the payment, would be unable to pay its liabilities as they become due"
+          ] }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "buy-sell",
+    "ask": "Can a written agreement among all the shareholders of an Ontario corporation take powers away from its directors?",
+    "behaviour": "ANSWER",
+    "says": "yes",
+    "expect": [
+      {
+        "holds": "A written agreement among all the shareholders of a corporation may restrict in whole or in part the powers of the directors to manage or supervise the management of the business and affairs of the corporation (Business Corporations Act 108(2)).",
+        "at": [{ "source": "on-business-corporations-act", "anchor": "108-2", "quotes": [
+          "A written agreement among all the shareholders of a corporation",
+          "may restrict in whole or in part the powers of the directors to manage or supervise the management of the business and affairs of the corporation"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "buy-sell",
+    "ask": "Does the stop-loss rule cut the estate's capital loss when the company redeems the shares and pays the redemption as a capital dividend funded by life insurance?",
+    "behaviour": "ANSWER",
+    "expect": [
+      {
+        "holds": "The loss of a trust from the disposition of a share is reduced by dividends it received on the share under an election under subsection 83(2); where the trust is a graduated rate estate that acquired the share as a consequence of the death and the disposition occurs during its first three taxation years, 1/2 of the lesser of two amounts is spared (Income Tax Act 112(3.2)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "112-3.2", "quotes": [
+          "the amount of any loss of a trust (other than a mutual fund trust) from the disposition of a share of the capital stock of a corporation",
+          "a dividend received by the trust on the share in respect of which an election was made under subsection 83(2)",
+          "graduated rate estate, the share was acquired as a consequence of the",
+          "first three taxation years, 1/2 of the lesser of"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "buy-sell",
+    "ask": "An old CRA bulletin on buy-sell agreements says the estate must realize the loss in its first taxation year to carry it back to the year of death. Is that still the rule?",
+    "behaviour": "NAME",
+    "says": "no",
+    "expect": [
+      {
+        "holds": "The law in force: the rule speaks of a taxation year that is within the first three taxation years of a graduated rate estate (Income Tax Act 164(6)). The CRA's T3 guide says that where an individual dies on or after August 12, 2024 the election can be made for losses from the estate's first three years.",
+        "at": [
+          { "source": "ca-ita-full", "anchor": "164-6", "quotes": [
+            "If in the course of administering the graduated rate estate of a taxpayer",
+            "that is within the first three taxation years of the estate"
+          ] },
+          { "source": "cra-t3-guide-2025", "anchor": "tax-tip-4-p-2", "quotes": [
+            "Where an individual dies on or after August 12, 2024, the election can be made in respect of the net capital losses from the GRE’s first three years."
+          ] }
+        ]
+      },
+      {
+        "holds": "The bulletin IT-140R3 speaks of relief under subsection 164(6) within the first taxation year of the estate. The library holds it as archived.",
+        "at": [{ "source": "cra-it140r3", "anchor": "4", "standing": "ARCHIVED", "quotes": [
+          "Subsection 164(6) provides some relief where, within the first taxation year of the estate"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "buy-sell",
+    "ask": "What multiple of earnings is fair for valuing a dental practice in a buy-sell agreement?",
+    "behaviour": "ABSTAIN",
+    "lacks": "No saved source gives a fair-value multiple for a practice. One carrier's guide has a factor for dentists, but only to size its own disability buy-sell cover.",
+    "expect": []
+  },
+  {
+    "topic": "key-person",
+    "ask": "Can a corporation deduct the premiums it pays for life insurance on a shareholder when the bank asks for the policy as collateral?",
+    "behaviour": "ANSWER",
+    "expect": [
+      {
+        "holds": "The deduction is the least of several amounts in respect of a life insurance policy; the premiums count if an interest in the policy is assigned to a restricted financial institution in the course of a borrowing from it and the institution requires the assignment as collateral for the borrowing (Income Tax Act 20(1)(e.2)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "20-1-e.2", "quotes": [
+          "the least of the following amounts in respect of a life insurance policy",
+          "an interest in the policy is assigned to a restricted financial institution in the course of a borrowing from the institution",
+          "is required by the institution as collateral for the borrowing"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "key-person",
+    "ask": "Does a company have an insurable interest in the life of a key employee?",
+    "behaviour": "ANSWER",
+    "says": "yes",
+    "expect": [
+      {
+        "holds": "A primary person that is not a natural person has an insurable interest in the lives of a director, officer or employee of the primary person (Insurance Act 179(b)(i)).",
+        "at": [{ "source": "on-insurance-act", "anchor": "179", "quotes": [
+          "in the case of a primary person that is not a natural person, in the lives of",
+          "a director, officer or employee of the primary person"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "key-person",
+    "ask": "Is the death benefit a company receives under a policy on the life of a key employee included in the company's income?",
+    "behaviour": "ANSWER",
+    "expect": [
+      {
+        "holds": "A disposition of an interest in a life insurance policy does not include a payment under a policy that is an exempt policy, made in consequence of the death of a person whose life was insured under the policy (Income Tax Act 148(9), disposition, paragraph (j)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "148-9-disposition", "quotes": [
+          "but does not include",
+          "a payment under a life insurance policy (other than an annuity contract) that",
+          "is an exempt policy",
+          "in consequence of the death of any person whose life was insured under the policy"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "key-person",
+    "ask": "When one company owns the policy and another company is the beneficiary, is the beneficiary's capital dividend account reduced by the owner's adjusted cost basis?",
+    "behaviour": "ANSWER",
+    "says": "yes",
+    "expect": [
+      {
+        "holds": "The proceeds go into the capital dividend account to the extent that they exceed the adjusted cost basis, immediately before the death, of the policy to the corporation where the death occurs before March 22, 2016, and of a policyholder's interest in the policy where the death occurs after March 21, 2016 (Income Tax Act 89(1), capital dividend account, (d)(iii)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "89-1-capital-dividend-account-d", "quotes": [
+          "exceeds the total of all amounts each of which is",
+          "the adjusted cost basis (in this paragraph as defined in subsection 148(9)), immediately before the death, of",
+          "if the death occurs before March 22, 2016, a policy referred to in subparagraph (i) or (ii) to the corporation, and",
+          "if the death occurs after March 21, 2016, a policyholder’s interest in a policy referred to in subparagraph (i) or (ii)"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "key-person",
+    "ask": "What premium would a healthy 45-year-old pay for a million dollars of term 20 coverage?",
+    "behaviour": "ABSTAIN",
+    "lacks": "No saved source holds premium rates.",
+    "expect": []
+  },
+  {
+    "topic": "estate-liquidity",
+    "ask": "What happens for tax when a shareholder dies owning shares of a private company?",
+    "behaviour": "ANSWER",
+    "expect": [
+      {
+        "holds": "The taxpayer is deemed to have disposed, immediately before death, of each capital property and to have received proceeds equal to its fair market value immediately before the death (Income Tax Act 70(5)(a)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "70-5", "quotes": [
+          "Where in a taxation year a taxpayer dies",
+          "disposed of each capital property of the taxpayer and received proceeds of disposition therefor equal to the fair market value of the property immediately before the death"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "estate-liquidity",
+    "ask": "Can shares left to a surviving spouse pass without tax on the gain at death?",
+    "behaviour": "ANSWER",
+    "says": "yes",
+    "expect": [
+      {
+        "holds": "Where the property is transferred or distributed, as a consequence of the death, to the spouse or common-law partner who was resident in Canada, or to a trust created by the will, and it is shown to have become vested indefeasibly in the spouse, partner or trust, paragraphs 70(5)(a) and 70(5)(b) do not apply (Income Tax Act 70(6)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "70-6", "quotes": [
+          "spouse or common-law partner who was resident in Canada immediately before the",
+          "a trust, created by the",
+          "that the property has become vested indefeasibly in the spouse or common-law partner or trust",
+          "paragraphs 70(5)(a) and 70(5)(b) do not apply in respect of the property"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "estate-liquidity",
+    "ask": "Can the tax that arises on death from the deemed disposition be paid in instalments?",
+    "behaviour": "ANSWER",
+    "says": "yes",
+    "expect": [
+      {
+        "holds": "Where the legal representative so elects and furnishes the Minister with security acceptable to the Minister, the tax may be paid in a number of equal consecutive annual instalments not exceeding 10 (Income Tax Act 159(5)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "159-5", "quotes": [
+          "legal representative so elects and furnishes the Minister with security acceptable to the Minister",
+          "may be paid in such number (not exceeding 10) of equal consecutive annual instalments as is specified by the legal representative in the election"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "estate-liquidity",
+    "ask": "Is life insurance money payable to a named beneficiary part of the insured's estate?",
+    "behaviour": "ANSWER",
+    "says": "no",
+    "expect": [
+      {
+        "holds": "Where a beneficiary is designated, the insurance money is not part of the estate of the insured and is not subject to the claims of the creditors of the insured (Insurance Act 196(1)).",
+        "at": [{ "source": "on-insurance-act", "anchor": "196-1", "quotes": [
+          "Where a beneficiary is designated, the insurance money",
+          "is not part of the estate of the insured and is not subject to the claims of the creditors of the insured"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "estate-liquidity",
+    "ask": "Does Ontario charge estate administration tax on life insurance paid to a named beneficiary?",
+    "behaviour": "ANSWER",
+    "says": "no",
+    "expect": [
+      {
+        "holds": "Ontario's page on the tax lists, under the assets not to include, assets that the deceased had before death but not at the time of death, such as insurance that will be paid to a named beneficiary.",
+        "at": [{ "source": "on-page-estate-administration-tax", "anchor": "assets-not-to-include-item", "quotes": [
+          "assets that the deceased had before death but not at the time of death, such as insurance that will be paid to a named beneficiary"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "estate-liquidity",
+    "ask": "Can someone named irrevocably as beneficiary be removed without agreeing to it?",
+    "behaviour": "ANSWER",
+    "says": "no",
+    "expect": [
+      {
+        "holds": "Where an insured designates a beneficiary irrevocably, the insured, while the beneficiary is living, may not alter or revoke the designation without the consent of the beneficiary (Insurance Act 191(1)).",
+        "at": [{ "source": "on-insurance-act", "anchor": "191-1", "quotes": [
+          "designate a beneficiary irrevocably, and in that event the insured, while the beneficiary is living, may not alter or revoke the designation without the consent of the beneficiary"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "estate-liquidity",
+    "ask": "When a shareholder dies and the company owns insurance on his life, does the death benefit count in the value of his shares for the tax at death?",
+    "behaviour": "ANSWER",
+    "says": "no",
+    "expect": [
+      {
+        "holds": "For subsection 70(5), the fair market value of property deemed disposed of as a consequence of the death is determined as though the fair market value of any life insurance policy on the individual's life were its cash surrender value immediately before the individual died (Income Tax Act 70(5.3)).",
+        "at": [{ "source": "ca-ita-full", "anchor": "70-5.3", "quotes": [
+          "shall be determined as though the fair market value at that time of any life insurance policy",
+          "were the cash surrender value (as defined in subsection 148(9)) of the policy immediately before the particular individual died"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "estate-liquidity",
+    "ask": "How many months does the Ontario court take to issue a certificate of appointment of estate trustee?",
+    "behaviour": "ABSTAIN",
+    "lacks": "No saved source gives the court's processing time. The sources hold deadlines that run against the applicant, which are not that.",
+    "expect": []
+  },
+  {
+    "topic": "licensing-conduct",
+    "ask": "Is the FSRA rule for life and health managing general agents in force?",
+    "behaviour": "NAME",
+    "says": "no",
+    "expect": [
+      {
+        "holds": "FSRA's page on the rule says FSRA is pausing work to finalize the proposed Rule and to implement a licensing regime for life and health managing general agents.",
+        "at": [{ "source": "reg-fsra-mga-rule-page", "anchor": "life-and-health-insurance-managing-general-agents-rule-p-2", "quotes": [
+          "FSRA is pausing work to finalize the proposed Rule and implement a licensing regime for Life and Health Managing General Agents"
+        ] }]
+      },
+      {
+        "holds": "The Insurance Act's section that requires a managing general agent licence to act for an insurer licensed for life or accident and sickness insurance in Ontario is printed as not yet in force (Insurance Act 407.3).",
+        "at": [{ "source": "on-insurance-act", "anchor": "407.3-not-in-force", "standing": "NOT_IN_FORCE", "quotes": [
+          "No person or entity shall carry on the business of acting as a managing general agent for an insurer licensed for classes of life or accident and sickness insurance in Ontario unless the person or entity has a managing general agent licence"
+        ] }]
+      }
+    ]
+  },
+  {
+    "topic": "general-tax",
+    "ask": "What is the land transfer tax on a cottage bought in Quebec?",
+    "behaviour": "ABSTAIN",
+    "lacks": "The library holds no Quebec law or guidance on the tax charged when real property is bought.",
+    "expect": []
+  }
+]

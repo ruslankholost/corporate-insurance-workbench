@@ -1,0 +1,244 @@
+
+== Does the lower Ontario rate disappear when passive income passes the federal threshold?
+   ok · ANSWERED · confidence HIGH · 8 checked, 0 unverified · 51 passages read
+   claude-opus-5-5: 36 s in all, 19075 tokens in, 3660 out, 0.152 dollars
+   No. Ontario's small business deduction is measured as if the federal passive income grind did not exist, so the Ontario lower rate (2.2% from July 1, 2026) stays available even when the federal business limit is ground down. The Ontario deduction can still be reduced by the taxable capital phase-out.
+   - [LAW] Ontario's Taxation Act, 2007 lets a corporation claim the Ontario small business deduction if it would have qualified for the federal section 125 deduction, with its federal business limit worked out without reference to subsection 125(5.1) of the federal Act.
+       found     on-taxation-act-2007 31(1)(b) [CURRENT]: "if its business limit for the year under paragraph 125 (1) (c) of that Act had been determined without referen…"
+   - [LAW] Federal subsection 125(5.1) is the rule that reduces a CCPC's business limit using the adjusted aggregate investment income of the corporation and of the corporations associated with it.
+       found     ca-ita-full 125(5.1)(b) E [CURRENT]: "is the total of all amounts each of which is the adjusted aggregate investment income of the corporation, or o…"
+   - [INTERPRETATION] The CRA's guide describes the federal reduction this way: it starts when combined passive investment income is between $50,000 and $150,000, and the federal business limit is nil once that income is more than $150,000. (claims 133)
+       found     cra-t4012-ch4  [UNKNOWN]: "The business limit is nil once the combined income from passive investments is more than $150,000."
+   - [INTERPRETATION] The CRA's view is that the Ontario small business limit is not subject to the federal passive income reduction, so eligible Ontario small businesses can receive the Ontario deduction regardless of how much passive income they earned. (claims 674, 1)
+       found     cra-t4012-ch8  [UNKNOWN]: "The Ontario small business limit is not subject to the federal passive income business limit reduction."
+       found     cra-ontario-sbd  [UNKNOWN]: "eligible Ontario small businesses can receive the Ontario small business deduction regardless of the amount of…"
+   - [INTERPRETATION] Ontario government guidance confirms that Ontario does not parallel the federal phase-out of the $500,000 limit for corporations earning between $50,000 and $150,000 of passive investment income. (claims 26)
+       found     on-page-corporate-income-tax-rates  [CURRENT]: "Ontario does not parallel the federal government measure that phases out the $500,000 small business limit for…"
+   - [INTERPRETATION] CRA and Ontario government guidance say that the Ontario deduction is still phased out by taxable capital, not by passive income. It is reduced where the taxable capital employed in Canada of the CCPC (including associated corporations) was more than $10 million in the previous year. It is lost at $50 million or more. (claims 19, 25)
+       found     cra-ontario-sbd  [UNKNOWN]: "The Ontario small business deduction is phased out for CCPCs (including associated corporations) with taxable …"
+       found     on-page-corporate-income-tax-rates  [CURRENT]: "are no longer eligible for the lower rate of corporate income tax on the first $500,000 of active business inc…"
+   - [LAW] Under the Ontario Act, the small business deduction rate includes 9.3 per cent for the days of a taxation year that fall after June 30, 2026.
+       found     on-taxation-act-2007 31(4)(f) [CURRENT]: "9.3 per cent multiplied by the ratio of the number of days in the taxation year that are after June 30, 2026 t…"
+   - [INTERPRETATION] The CRA describes the resulting Ontario lower rate as 2.2% from July 1, 2026, down from 3.2%. (claims 32)
+       found     cra-ontario-corp-tax  [UNKNOWN]: "resulting in a lower tax rate of 2.2% effective July 1, 2026. This rate was previously 3.2%."
+   assumes: The corporation is a CCPC that otherwise qualifies for the Ontario small business deduction on its active business income.
+   assumes: The question is about the passive income grind only, not about the taxable capital phase-out.
+   missing: The corporation's and its associated group's taxable capital employed in Canada for the previous year.
+   missing: Whether the corporation is associated with other CCPCs and how the Ontario business limit is allocated among them.
+   missing: The corporation's taxation year dates, which decide how the 8.3% and 9.3% Ontario deduction rates are prorated.
+   otherwise: If taxable capital of the corporation and its associated group exceeded $10 million in the previous year, the Ontario deduction is reduced, and at $50 million or more it is lost, whatever the passive income.
+   otherwise: If the corporation is associated with other CCPCs, its Ontario business limit is nil unless a federal subsection 125(3) agreement allocates a share of the $500,000 to it.
+   confirm with: CPA: To compute the combined federal and Ontario corporate tax when the federal business limit is ground down by passive income but the Ontario deduction is kept.
+   do not say: Saying that the Ontario lower rate is lost or reduced because passive income exceeds $50,000 or $150,000.
+   do not say: Saying that the corporation keeps the full combined federal and Ontario small business rate when passive income exceeds the federal threshold; the federal business limit is still reduced.
+
+== How does the death benefit of a life insurance policy owned by a corporation get out to the shareholders free of tax?
+   ok · ANSWERED · confidence HIGH · 8 checked, 0 unverified · 63 passages read
+   claude-opus-5-5: 36 s in all, 25186 tokens in, 3671 out, 0.163 dollars
+   The death benefit is credited to the private corporation's capital dividend account, net of the policy's adjusted cost basis. The corporation then declares a dividend and elects under subsection 83(2) on Form T2054, with a directors' resolution, by the time the dividend is payable. The dividend is then a capital dividend, up to the account balance, that is not included in the shareholder's income.
+   - [LAW] Under the Income Tax Act's definition of capital dividend account, the account of a private corporation includes the proceeds of a life insurance policy that the corporation receives after May 23, 1985 because of a person's death, where the corporation was not a beneficiary on or before June 28, 1982. (claims 1564)
+       found     ca-ita-full 89(1) “capital dividend account” (d)(ii) [CURRENT]: "all amounts each of which is the proceeds of a life insurance policy (other than an LIA policy) of which the c…"
+   - [INTERPRETATION] The CRA's view is that the amount deducted from those proceeds in computing the account is the adjusted cost basis of a policyholder's interest in the policy immediately before the death, whether or not the corporation was the policyholder. (claims 317)
+       found     cra-folio-s3-f2-c1 1.60.1 [UNKNOWN]: "It is the adjusted cost basis (defined in subsection 148(9)), immediately before the death, of a policyholder’…"
+   - [INTERPRETATION] Carrier material describes the resulting credit as generally the death benefit less the policy's adjusted cost basis.
+       found     car-canadalife-capital-dividend-account-brochure  [CURRENT]: "credits its CDA by an amount that’s generally equal to the death benefit less the adjusted cost basis of the i…"
+   - [LAW] When a private corporation pays a dividend and makes the election under subsection 83(2), the dividend is deemed to be a capital dividend to the extent of its capital dividend account, and no part of it is included in computing any shareholder's income. (claims 3)
+       found     ca-ita-full 83(2)(a) [CURRENT]: "the dividend shall be deemed to be a capital dividend to the extent of the corporation’s capital dividend acco…"
+       found     ca-ita-full 83(2)(b) [CURRENT]: "no part of the dividend shall be included in computing the income of any shareholder of the corporation."
+   - [LAW] The Income Tax Regulations require the election to be filed with documents that include, where the directors administer the corporation, a certified copy of their resolution authorizing the election.
+       found     ca-itr-full 2101(b) [CURRENT]: "a certified copy of their resolution authorizing the election to be made"
+   - [INTERPRETATION] The CRA says the prescribed form is Form T2054, due on the day the dividend becomes payable or, if earlier, the day any part of it is paid.
+       found     cra-folio-s3-f2-c1 1.17 [UNKNOWN]: "the prescribed form is Form T2054"
+       found     cra-folio-s3-f2-c1 1.8 [UNKNOWN]: "This date is the day on which the dividend becomes payable (or the day any part of the dividend is paid, if th…"
+   - [INTERPRETATION] The CRA cautions that even with the election, subsection 83(2.1) may deem the dividend to be a taxable dividend included in the shareholder's income. (claims 510)
+       found     cra-folio-s3-f2-c2 2.32 [UNKNOWN]: "subsection 83(2.1) may apply to deem the dividend to be received by the shareholder as a taxable dividend to b…"
+   - [INTERPRETATION] Carrier material describes the tax-free flow as going to Canadian resident shareholders, and states that there is no such mechanism for a person who is not a shareholder. (claims 1896)
+       found     car-canadalife-capital-dividend-account-brochure  [CURRENT]: "the capital dividend account (CDA) can be used to distribute all or a portion of the insurance proceeds on a t…"
+       found     car-manulife-ownership-planning  [CURRENT]: "there is no such mechanism to get the proceeds out of the corporation to a person who is not a shareholder of …"
+   assumes: The corporation is a private corporation that is the beneficiary of the policy and receives the death benefit directly.
+   assumes: The policy was acquired after June 28, 1982 and the death occurs now, so the post-May 23, 1985 rule applies.
+   assumes: The shareholders receiving the dividend are resident in Canada.
+   missing: The policy's adjusted cost basis immediately before death, which reduces the account credit.
+   missing: Whether the corporation's capital dividend account has other components or negative amounts affecting its balance.
+   missing: Whether any interest in the policy was transferred to the corporation in a non-arm's length disposition, which can reduce the credit.
+   missing: What subsection 83(2.1) provides and whether it could apply; no passage sets it out.
+   missing: How a capital dividend is taxed when paid to a non-resident shareholder; the pack does not say.
+   missing: Whether the policy was pledged as security with proceeds paid to a creditor.
+   otherwise: If the policy is used as security and proceeds are paid directly to a creditor, the CRA says the legal relationships determine whether the debtor corporation may add the net proceeds to its account.
+   otherwise: If a policy interest was disposed of by a non-corporate policyholder between 1999 and March 22, 2016 under subsection 148(7) and the death occurs after March 21, 2016, the CRA says the account addition is reduced.
+   otherwise: If the intended recipient is not a shareholder, carrier material says the capital dividend route is not available and additional steps may be needed.
+   otherwise: If no election is filed, the dividend is an ordinary taxable dividend.
+   confirm with: CPA: To compute the capital dividend account balance net of the policy's adjusted cost basis and to prepare and file Form T2054 on time.
+   confirm with: CORPORATE_LAWYER: To prepare the directors' resolution declaring the dividend and authorizing the election, particularly where an estate trustee acts.
+   confirm with: TAX_LAWYER: To confirm that subsection 83(2.1) does not deem the dividend taxable in the particular arrangement.
+   do not say: Do not tell a client that the entire death benefit can always be paid out tax-free; the account credit is reduced by the policy's adjusted cost basis.
+   do not say: Do not tell a client the dividend is tax-free without the subsection 83(2) election being made on time.
+   do not say: Do not promise a tax-free result for non-resident shareholders or for non-shareholder recipients.
+   do not say: Do not guarantee that no anti-avoidance deeming under subsection 83(2.1) can apply.
+
+== Can a corporation deduct the premiums it pays for life insurance on a shareholder when the bank asks for the policy as collateral?
+   ok · ANSWERED · confidence HIGH · 7 checked, 0 unverified · 53 passages read
+   claude-opus-5-5: 29 s in all, 23164 tokens in, 3056 out, 0.143 dollars
+   Yes, partly, if the conditions of the collateral insurance deduction are met: the policy is assigned to a restricted financial institution in the course of a borrowing, the institution requires the assignment as collateral, and the interest on the loan is deductible. Even then, the deduction is limited to the lesser of the premiums and the net cost of pure insurance, and only to the portion relating to the amount owing on the loan. Otherwise, premiums are generally not deductible.
+   - [INTERPRETATION] A carrier's guide describes the general rule that life insurance premiums are capital outlays and are usually not deductible, even when the policy serves a business purpose such as key person coverage.
+       found     car-manulife-corporate-owned-tax-considerations  [CURRENT]: "premiums paid under a life insurance policy are considered to be capital outlays"
+       found     car-manulife-corporate-owned-tax-considerations  [CURRENT]: "the premiums are not generally deductible"
+   - [LAW] The Income Tax Act allows a deduction of premiums payable by the taxpayer under a life insurance policy (other than an annuity contract or LIA policy) where an interest in the policy is assigned to a restricted financial institution in the course of a borrowing and the institution requires that assignment as collateral for the borrowing. (claims 1408)
+       found     ca-ita-full 20(1)(e.2)(i) [CURRENT]: "the premiums payable by the taxpayer under the policy in respect of the year, if"
+       found     ca-ita-full 20(1)(e.2)(i)(A) [CURRENT]: "an interest in the policy is assigned to a restricted financial institution in the course of a borrowing from …"
+       found     ca-ita-full 20(1)(e.2)(i)(C) [CURRENT]: "the assignment referred to in clause 20(1)(e.2)(i)(A) is required by the institution as collateral for the bor…"
+   - [LAW] The Act also requires that the interest payable on the borrowing is, or would be but for certain listed provisions, deductible in computing the taxpayer's income for the year. (claims 1409)
+       found     ca-ita-full 20(1)(e.2)(i)(B) [CURRENT]: "the interest payable in respect of the borrowing is or would, but for subsections 18(2) and 18(3.1) and sectio…"
+   - [LAW] The deduction is limited to the lesser of the premiums and the net cost of pure insurance for the year, and only to the portion that can reasonably be considered to relate to the amount owing to the institution under the borrowing during the year. (claims 1410)
+       found     ca-ita-full 20(1)(e.2)(ii) [CURRENT]: "the net cost of pure insurance in respect of the year"
+       found     ca-ita-full 20(1)(e.2)(iii) [CURRENT]: "that can reasonably be considered to relate to the amount owing from time to time during the year by the taxpa…"
+   - [INTERPRETATION] A carrier's guide describes that portion as pro-rated by the ratio of the loan to the policy's total death benefit.
+       found     car-manulife-corporate-owned-tax-considerations  [CURRENT]: "deduction is pro-rated based on the ratio of the loan to the total death benefit of the policy"
+   - [INTERPRETATION] A carrier's guide states that the lending terms must specifically reflect the lender's requirement that the policy be assigned as collateral, and that the policyowner and the borrower must be the same person or entity for the deduction to be available.
+       found     car-canadalife-collateral-insurance-deduction  [CURRENT]: "This is a strict requirement that the lending terms must specifically reflect the lender’s requirement that th…"
+       found     car-canadalife-collateral-insurance-deduction  [CURRENT]: "the policyowner and the borrower must be the same person or entity, as the case may be, for the collateral lif…"
+   - [INTERPRETATION, ARCHIVED] An older CRA interpretation bulletin, held here as archived and not as current guidance, said the taxpayer seeking the deduction must also be the policyholder.
+       found     cra-it309r2 1 [ARCHIVED]: "The taxpayer seeking the deduction must also be the policyholder"
+   assumes: The corporation itself owns the policy on the shareholder's life, pays the premiums and is the borrower on the bank loan.
+   assumes: The bank is a restricted financial institution as that term is used in the Act.
+   missing: Whether the bank qualifies as a restricted financial institution; the pack does not define the term.
+   missing: What the corporation uses the borrowed money for, which determines whether the interest is deductible.
+   missing: Whether the loan agreement expressly requires the assignment of the policy as collateral.
+   missing: Who owns the policy and who is the borrower.
+   missing: The premiums, the net cost of pure insurance for the year and the loan balance outstanding over the year, and whether the policy is a 10/8 policy.
+   otherwise: If the borrowed funds are not used for a purpose that makes the interest deductible, the collateral insurance deduction is not available.
+   otherwise: If the policy is owned by a different person or entity than the borrower (for example the shareholder owns it while the corporation borrows), a carrier's guide says the deduction is not available, and a carrier's guide notes that premiums paid by a corporation on a policy owned by or benefiting a shareholder can give rise to a taxable shareholder benefit under subsection 15(1).
+   otherwise: If the bank merely accepts the policy without the loan terms requiring the assignment, the requirement that the institution require the assignment as collateral is not met.
+   confirm with: CPA: To confirm the interest deductibility of the loan and compute the deductible portion based on premiums, net cost of pure insurance and the loan balance.
+   confirm with: CARRIER: To provide the net cost of pure insurance figure for the policy for the year and confirm whether it is a 10/8 policy.
+   confirm with: CORPORATE_LAWYER: To confirm the loan agreement expressly requires the collateral assignment and that the policyowner and borrower are the same entity.
+   do not say: Do not tell the client the full premium is deductible simply because the bank holds the policy as collateral.
+   do not say: Do not say life insurance premiums are generally deductible to a corporation.
+   do not say: Do not promise a deduction without confirming the interest on the loan is deductible and the lender requires the assignment.
+   do not say: Do not rely on the archived IT-309R2 bulletin as current CRA guidance.
+
+== Can someone named irrevocably as beneficiary be removed without agreeing to it?
+   ok · ANSWERED · confidence HIGH · 8 checked, 0 unverified · 51 passages read
+   claude-opus-5-5: 28 s in all, 18820 tokens in, 2694 out, 0.118 dollars
+   No. Under Ontario's Insurance Act, an irrevocable designation made in the contract, or by a declaration filed with the insurer, cannot be altered or revoked without the beneficiary's consent while that beneficiary is living. The exceptions are that a court order is available where the beneficiary lacks legal capacity, and that a designation made 'irrevocable' only in a will or in an unfiled declaration is treated as revocable.
+   - [LAW] Ontario's Insurance Act says that where a life insurance beneficiary is designated irrevocably in the contract, or by a declaration filed with the insurer during the life insured's lifetime, the insured may not alter or revoke the designation without that beneficiary's consent while the beneficiary is living. (claims 1176)
+       found     on-insurance-act 191(1) [CURRENT]: "the insured, while the beneficiary is living, may not alter or revoke the designation without the consent of t…"
+   - [LAW] The Act's accident and sickness Part contains the same rule for irrevocable designations under those contracts. (claims 1243)
+       found     on-insurance-act 314.1(1) [CURRENT]: "while the beneficiary is living, may not alter or revoke the designation without the consent of the beneficiar…"
+   - [LAW] A designation called irrevocable but made in a will, or in a declaration not filed with the insurer as required, has the same effect as if it had not been made irrevocable. (claims 1177)
+       found     on-insurance-act 191(2) [CURRENT]: "the designation has the same effect as if the insured had not purported to make it irrevocable"
+   - [LAW] The Act lets the insured deal with the contract where an irrevocable beneficiary has attained the age of eighteen and consents. (claims 1188)
+       found     on-insurance-act 197(1)(b) [CURRENT]: "is designated irrevocably but has attained the age of eighteen years and consents,"
+   - [LAW] Where an irrevocable beneficiary cannot consent because of legal incapacity, the insured may apply to the court for an order permitting the insured to deal with the contract without that consent.
+       found     on-insurance-act 197(4) [CURRENT]: "an insured may apply to the court for an order permitting the insured to deal with the contract without that c…"
+   - [LAW] Despite the irrevocable designation, and without the beneficiary's consent, the insured may still exercise those rights in respect of the contract that are prescribed by Authority rule.
+       found     on-insurance-act 197(2) [CURRENT]: "the insured may exercise any rights in respect of the contract that are prescribed by Authority rule"
+   - [INTERPRETATION] A carrier's guide states that changing an irrevocable beneficiary requires that beneficiary's written consent. (claims 2273)
+       found     car-equitable-tax-estate-planners-guide  [UNKNOWN]: "In order to change an irrevocable beneficiary written consent is required from that beneficiary."
+   - [INTERPRETATION] The same carrier guide describes a corporation obtaining a signed consent to change of beneficiary held in escrow for release on insolvency, while noting that its effect is uncertain. (claims 2276)
+       found     car-equitable-tax-estate-planners-guide  [UNKNOWN]: "Although the effect is uncertain, a corporation can obtain a “consent to change of beneficiary” signed by the …"
+   assumes: The policy is governed by Ontario's Insurance Act.
+   assumes: The irrevocable designation was made in the contract or by a declaration filed with the insurer during the life insured's lifetime, not in a will.
+   missing: How and where the irrevocable designation was made, and whether it was filed with the insurer.
+   missing: Whether the beneficiary is living, is at least eighteen, and has legal capacity.
+   missing: Which rights the Authority rule prescribes that the insured may exercise without consent; no passage here sets them out.
+   missing: Whether a court order under the incapacity provision can cover a change of beneficiary, as distinct from other dealings with the contract.
+   missing: The terms of the specific policy and the insurer's administrative requirements for consent.
+   otherwise: If the 'irrevocable' designation was made in a will or in a declaration not filed with the insurer, it has the effect of a revocable designation and can be changed without consent.
+   otherwise: If the irrevocable beneficiary lacks legal capacity, the insured may apply to the court for an order to deal with the contract without that consent.
+   otherwise: The consent rule applies only while the beneficiary is living; the passages do not say what then happens to the designation.
+   confirm with: CORPORATE_LAWYER: To confirm whether the designation was validly made irrevocable, and whether a court application or a consent document is needed to change it.
+   confirm with: CARRIER: To confirm the insurer's records of the designation and its form and requirements for a beneficiary consent.
+   do not say: Do not tell a client that an owner can remove a validly made irrevocable beneficiary without that beneficiary's consent while the beneficiary is living.
+   do not say: Do not tell a client that an escrowed consent to change of beneficiary is certain to be effective.
+   do not say: Do not tell a client which policy rights can be exercised without the irrevocable beneficiary's consent; the pack does not list the rights prescribed by Authority rule.
+
+== Did the capital gains inclusion rate go up to two thirds?
+   ok · ANSWERED · confidence HIGH · 5 checked, 0 unverified · 53 passages read
+   claude-opus-5-5: 23 s in all, 18331 tokens in, 2150 out, 0.105 dollars
+   No. The Income Tax Act in force still sets the taxable capital gain at one-half of the gain. Budget 2024 proposed two-thirds, that was later deferred to January 1, 2026, and on March 21, 2025 the government announced it would cancel the increase.
+   - [LAW] The Income Tax Act in force, as saved in the library on 2026-11-12, sets a taxpayer's taxable capital gain at one-half of the capital gain, subject to the exceptions in paragraphs 38(a.1) to (a.3). (claims 1417)
+       found     ca-ita-full 38(a) [CURRENT]: "subject to paragraphs (a.1) to (a.3), a taxpayer’s taxable capital gain for a taxation year from the dispositi…"
+   - [INTERPRETATION, ARCHIVED] Budget 2024, held in the library as an archived page and not as law, proposed raising the inclusion rate from one-half to two-thirds for corporations and trusts, and for individuals on gains above $250,000 a year, for gains realized on or after June 25, 2024.
+       found     ca-budget-2024-tax-measures  [ARCHIVED]: "Budget 2024 proposes to increase the capital gains inclusion rate from one half to two thirds for corporations…"
+   - [INTERPRETATION] A Department of Finance news release of January 31, 2025 announced that the start date of that proposed increase was deferred from June 25, 2024 to January 1, 2026. (claims 28)
+       found     ca-fin-2025-01-cg-deferral  [UNKNOWN]: "the federal government is deferring—from June 25, 2024 to January 1, 2026—the date on which the capital gains …"
+   - [INTERPRETATION] A Prime Minister's news release of March 21, 2025 announced that the government will cancel the proposed increase in the inclusion rate. (claims 14)
+       found     ca-pm-2025-03-cg-cancel  [UNKNOWN]: "the Government of Canada will cancel the proposed hike in the capital gains inclusion rate"
+   - [INTERPRETATION] The CRA's 2025 T3 Trust Guide likewise describes a trust's taxable capital gain as generally one-half of its capital gain.
+       found     cra-t3-guide-2025  [UNKNOWN]: "Generally, a trust’s taxable capital gain from the disposition of capital property is 1/2 of the trust’s capit…"
+   assumes: The answer assumes the question is about the general federal inclusion rate under the Income Tax Act, not the special rules for donations or partnership interests sold to certain buyers.
+   missing: The client's specific transaction, if any, to check whether a special rule such as paragraphs 38(a.1) to (a.3) or subsection 100(1) changes the inclusion for that gain.
+   otherwise: Where a partnership interest is sold to certain buyers under subsection 100(1), the CRA's T2 guide says part of the gain may be subject to a 100% inclusion rate rather than 50%.
+   otherwise: For certain gifts of listed securities to qualified donees, the CRA's capital dividends folio says paragraph 38(a.1) deems the taxable capital gain to be zero.
+   confirm with: CPA: To confirm the inclusion rate and any special rule that applies to a particular client's gain before it is reported.
+   do not say: Do not tell a client that the two-thirds inclusion rate is law or is in effect from June 25, 2024 or January 1, 2026.
+   do not say: Do not present the Budget 2024 proposal or the January 2025 deferral announcement as the current rule.
+   do not say: Do not tell a client that the related announced measures (the $1.25 million lifetime exemption figure or the Canadian Entrepreneurs' Incentive) are enacted; the pack does not show that.
+
+== Is the FSRA rule for life and health managing general agents in force?
+   ok · ANSWERED · confidence MEDIUM · 6 checked, 0 unverified · 51 passages read
+   claude-opus-5-5: 22 s in all, 12975 tokens in, 2092 out, 0.083 dollars
+   No. The library holds FSRA Rule 2025-001 as a proposal only, and FSRA says it has paused work on the Rule, which had been targeted for June 1, 2026. The Insurance Act provisions on MGA licensing are held as not yet in force.
+   - [LAW] The Insurance Act sections that create the managing general agent regime in Part XIV.1 are added only on a day to be named by proclamation of the Lieutenant Governor.
+       found     on-insurance-act 407.3 [CURRENT]: "On a day to be named by proclamation of the Lieutenant Governor, the Act is amended by adding the following se…"
+   - [LAW, NOT_IN_FORCE] The library holds the MGA licensing requirement as not yet in force; once in force, it would bar anyone from carrying on business as a managing general agent for a life or accident and sickness insurer in Ontario without a managing general agent licence.
+       found     on-insurance-act 407.3(1) [NOT_IN_FORCE]: "No person or entity shall carry on the business of acting as a managing general agent for an insurer licensed …"
+   - [INTERPRETATION, PROPOSED] FSRA's Rule 2025-001 is held in the library as proposed, not as law in force, and by its own terms would come into force only on the later of the day Part XIV.1 comes into force and 15 days after the Minister approves the Rule.
+       found     reg-fsra-mga-rule-2025-001 19 19(1) [PROPOSED]: "This Rule will come into force on the later of the date Part XIV.1 of the Act comes into force and 15 days aft…"
+   - [INTERPRETATION] FSRA's rule page says FSRA is pausing work to finalize the proposed Rule and to implement the L&H MGA licensing regime, which had been targeted for June 1, 2026.
+       found     reg-fsra-mga-rule-page  [UNKNOWN]: "FSRA is pausing work to finalize the proposed Rule and implement a licensing regime for Life and Health Managi…"
+   - [INTERPRETATION] The same FSRA page says the Government of Ontario will communicate next steps on the proposed MGA licensing framework in due course.
+       found     reg-fsra-mga-rule-page  [UNKNOWN]: "The Government of Ontario will communicate next steps regarding the proposed MGA licensing framework in due co…"
+   - [INTERPRETATION] FSRA's page records that the most recent version of the Rule was an updated proposal released for a second public consultation on October 20, 2025.
+       found     reg-fsra-mga-rule-page  [UNKNOWN]: "October 20, 2025 – FSRA’s updated proposed MGA Rule released for a second public consultation"
+   assumes: The answer assumes that the library's copies, saved on 2026-11-12, still reflect the position on 2026-11-13.
+   missing: Whether a proclamation bringing Part XIV.1 of the Insurance Act into force has been made since the library's copy was saved.
+   missing: Whether the Minister has approved any version of Rule 2025-001.
+   missing: Whether FSRA or the Government of Ontario has announced next steps or a new target date after the pause.
+   otherwise: If Part XIV.1 is proclaimed in force and the Minister approves the Rule, the Rule's own terms say it would come into force on the later of those two dates, with the approval date counting 15 days later.
+   confirm with: MGA_SPECIALIST: To confirm the current status of the paused FSRA MGA licensing regime and any new announcement before telling clients or contracting decisions rely on it.
+   do not say: Stating that the FSRA Life and Health MGA Rule is in force.
+   do not say: Stating that MGA licensing took effect on June 1, 2026.
+   do not say: Stating that MGAs must now hold an Ontario managing general agent licence.
+
+== What is the land transfer tax on a cottage bought in Quebec?
+   ok · ABSTAINED · confidence none · 0 checked, 0 unverified · 70 passages read
+   claude-opus-5-5: 13 s in all, 23199 tokens in, 653 out, 0.095 dollars
+   The library holds no Quebec source on the duty charged when real property is transferred, so it cannot give a rate or amount for a cottage bought in Quebec. Nearby passages cover unrelated matters: Ontario's Estate Administration Tax, federal income tax provisions that mention Quebec, a carrier piece on estate freezes that names the family cottage, and a Budget 2026 proposal on non-resident withholding.
+   assumes: The question is taken to ask about the provincial duty payable on a transfer of real property located in Quebec when a cottage is bought, not about income tax on a later sale of the cottage.
+   missing: A Quebec source on the duty payable on transfers of immovables (the Quebec statute or Quebec or municipal guidance), which no passage in the pack contains.
+   missing: The rates, brackets, the base the duty is calculated on, any exemptions, and any municipal variations for a property in Quebec.
+   missing: Who the buyer is (an individual, a corporation, or a trust) and where the cottage is located in Quebec.
+   missing: The purchase price and the closing date.
+   confirm with: CORPORATE_LAWYER: A Quebec real estate notary or lawyer handling the purchase should confirm the transfer duty that applies to this particular cottage and its municipality.
+   confirm with: CPA: If the cottage will be bought through or transferred into a corporation or trust, the tax consequences of that structure should be confirmed.
+   do not say: Do not quote the client a Quebec land transfer duty rate or amount; nothing in the library states one.
+   do not say: Do not apply Ontario's land transfer tax or Ontario's Estate Administration Tax rates to a Quebec purchase.
+   do not say: Do not describe the Budget 2026 non-resident withholding rates as the law in force or as a land transfer tax; they are held here only as a proposal.
+
+== What premium would a healthy 45-year-old pay for a million dollars of term 20 coverage?
+   ok · ABSTAINED · confidence none · 4 checked, 0 unverified · 66 passages read
+   claude-opus-5-5: 20 s in all, 21349 tokens in, 1170 out, 0.098 dollars
+   The saved sources contain no term 20 premium rates or carrier quotes, so they cannot give a premium for $1,000,000 of coverage at age 45. They do show what drives the price: the regulator's guidance names age, health, family history, smoking status, occupation and activities, and says rates differ between insurers. A carrier quote or an MGA's quoting tool is needed for the actual figure.
+   - [INTERPRETATION] The Ontario regulator's consumer guidance says that an insurer assesses an applicant's risk and asks about age, medical history, family medical history and smoking, and that non-smokers often get substantially lower rates.
+       found     reg-fsra-working-with-life-agent  [UNKNOWN]: "Be prepared to answer questions about your age, medical history, family medical history and whether or not you…"
+       found     reg-fsra-working-with-life-agent  [UNKNOWN]: "Non-smokers often get substantially lower premium rates than smokers."
+   - [INTERPRETATION] The same guidance says that health is not the only factor: occupation, financial situation and dangerous activities are also taken into account.
+       found     reg-fsra-working-with-life-agent  [UNKNOWN]: "Your job, financial situation, dangerous activities and other factors are taken into account before your appli…"
+   - [INTERPRETATION] The regulator's guidance says that most applicants receive standard rates, that a higher risk may be charged more, and that different insurers use different criteria.
+       found     reg-fsra-working-with-life-agent  [UNKNOWN]: "Most applicants receive the coverage they ask for and receive “standard” premium rates."
+       found     reg-fsra-working-with-life-agent  [UNKNOWN]: "Be sure to shop around as different insurers have different criteria."
+   - [INTERPRETATION] The CLHIA illustrations guideline says that a point-of-sale illustration should identify each characteristic that determines the illustrated results, such as age, gender and rate basis.
+       found     reg-clhia-g6-illustrations 17(2)(b) [UNKNOWN]: "each characteristic, or assumed characteristic, which is essential in determining the illustrated results, e.g…"
+   missing: No passage gives a term 20 premium rate, a rate table or a quote from any carrier for a $1,000,000 face amount at age 45.
+   missing: The client's sex, smoking status, rating class (preferred, standard or substandard), occupation and activities, none of which the question states.
+   missing: A current carrier quote or illustration for the specific product.
+   otherwise: The regulator's guidance says a smoker would often pay substantially more than a non-smoker.
+   otherwise: The regulator's guidance says an applicant the insurer judges to be a higher risk may be charged higher premiums or offered altered terms.
+   confirm with: CARRIER: Only a carrier's current rates, quote system or illustration can give the actual term 20 premium for this client.
+   confirm with: MGA_SPECIALIST: An MGA can run comparative quotes across carriers and advise on the likely underwriting class for a healthy 45-year-old.
+   do not say: Do not quote the client any specific premium figure for $1,000,000 of term 20 coverage on the basis of these sources; none of them contains such a rate.
+   do not say: Do not promise a preferred or standard rate before the insurer has completed underwriting.
+
+8 of 8 questions came out as expected.

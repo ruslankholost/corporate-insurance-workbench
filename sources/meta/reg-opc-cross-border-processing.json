@@ -1,0 +1,27 @@
+{
+  "id": "reg-opc-cross-border-processing",
+  "url": "https://www.priv.gc.ca/en/privacy-topics/airports-and-borders/gl_dab_090127/",
+  "title": "OPC: Guidelines for processing personal data across borders",
+  "publisher": "Office of the Privacy Commissioner of Canada (OPC)",
+  "publisher_group": "OPC",
+  "authority_level": "B2_REGULATOR",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "currency_note": "Date modified: 2009-01-27",
+  "covers": "How PIPEDA applies when client personal information goes to a third-party processor, including outside Canada: accountability, contracts, and telling clients about foreign access. Matters for an agent using US-hosted CRM, quoting or AI tools.",
+  "must_contain": [
+    "Guidelines for processing personal data across borders"
+  ],
+  "final_url": "https://www.priv.gc.ca/en/privacy-topics/airports-and-borders/gl_dab_090127/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 32973,
+  "sha256": "a05314d9a6fe18f38df4e9233f8ec906ae27da699f8c91be9138b16bd5ff5058",
+  "retrieved_at": "2026-11-12T19:40:38.167Z",
+  "file": "sources/raw/reg-opc-cross-border-processing.html"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "on-fsra-act-2016",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/16f37",
+  "title": "Financial Services Regulatory Authority of Ontario Act, 2016, S.O. 2016, c. 37, Sched. 8",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "currency_note": "Consolidation Period: From April 1, 2024 to the e-Laws currency date.",
+  "covers": "FSRA Act, 2016: regulator's mandate, rule-making power, market conduct.",
+  "key_passages": [],
+  "must_contain": [
+    "Financial Services Regulatory Authority of Ontario Act",
+    "Funds not part of Authority"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/16f37",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 143720,
+  "sha256": "0161e7b714a2bd37271259486c39eec9439dc0fdaa2c78819e9ca128e87d058d",
+  "retrieved_at": "2026-11-12T19:36:03.003Z",
+  "file": "sources/raw/on-fsra-act-2016.json"
+}

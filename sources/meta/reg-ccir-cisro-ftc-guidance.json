@@ -1,0 +1,24 @@
+{
+  "id": "reg-ccir-cisro-ftc-guidance",
+  "url": "https://www.ccir-ccrra.org/Documents/View/3450",
+  "title": "CCIR/CISRO Guidance: Conduct of Insurance Business and Fair Treatment of Customers (September 2018)",
+  "publisher": "Canadian Council of Insurance Regulators (CCIR) and Canadian Insurance Services Regulatory Organizations (CISRO)",
+  "publisher_group": "CCIR and CISRO",
+  "authority_level": "B2_REGULATOR",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "currency_note": "September 2018",
+  "covers": "National expectations on fair treatment of customers by insurers and intermediaries across the product life cycle: governance, conflicts of interest, needs-based sales, disclosure, outsourcing. Baseline conduct standard FSRA applies to Ontario life agents. CCIR lists this September 2018 PDF as the released guidance; an earlier May 2018 consultation version (View/3377) exists and is not this file.",
+  "final_url": "https://www.ccir-ccrra.org/Documents/View/3450",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 747524,
+  "sha256": "c159de11ed745b075d549149c109df4c0402ca854a4eb30ec621019b4778c2ea",
+  "retrieved_at": "2026-11-12T19:38:12.882Z",
+  "file": "sources/raw/reg-ccir-cisro-ftc-guidance.pdf"
+}

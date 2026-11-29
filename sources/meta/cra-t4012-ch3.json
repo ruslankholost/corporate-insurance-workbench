@@ -1,0 +1,29 @@
+{
+  "id": "cra-t4012-ch3",
+  "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+  "title": "T2 Corporation - Income Tax Guide (T4012, 2025), Chapter 3 - Page 3 of the T2 return",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "buy-sell"
+  ],
+  "currency_note": "Page details 2026-05-28 (on the guide's index page; guide titled T2 Corporation - Income Tax Guide - 2025)",
+  "covers": "Net income, losses and taxable income, including references to Schedule 3 dividends received and Part IV tax.",
+  "key_passages": [],
+  "must_contain": [
+    "Taxable income"
+  ],
+  "final_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 17:54:03 GMT",
+  "bytes": 349290,
+  "sha256": "205b646fe237ccb8cee1a27669f75d6e247eadb2092acb4262028fdcdc39bf97",
+  "retrieved_at": "2026-11-12T19:35:45.905Z",
+  "file": "sources/raw/cra-t4012-ch3.html"
+}

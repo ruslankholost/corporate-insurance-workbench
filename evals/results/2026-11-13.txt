@@ -1,0 +1,58 @@
+Check of the search by meaning on the live library, 2026-11-13 00:41 EST, commit 9f6a0c4.
+Embeddings: gemini-embedding-2 (768). The page is read by claude-sonnet-5-5 at low effort.
+
+found  getting insurance money out of a company tax-free
+       ca-ita-full 89-1-capital-dividend-account-d: no. 2; ca-ita-full 83-2: no. 1; cra-folio-s3-f2-c1 1.59: no. 4
+       first: Income Tax Act (R.S.C., 1985, c. 1 (5th Supp.)), full consolidated text 83(2)(b); meaning used, ordered by the model, 2495 ms
+found  does the lower Ontario rate disappear when passive income passes the federal threshold
+       cra-ontario-sbd ontario-small-business-deduction-p-5: no. 4; on-taxation-act-2007 31-1: no. 1; ca-ita-full 125-5.1: not on the first page
+       first: Taxation Act, 2007, S.O. 2007, c. 11, Sched. A 31(1)(b); meaning used, ordered by the model, 2575 ms
+found  how much investment income can a small company earn before it starts losing the small business limit
+       ca-ita-full 125-5.1: no. 1
+       first: Income Tax Act (R.S.C., 1985, c. 1 (5th Supp.)), full consolidated text 125(5.1)(b) E; meaning used, ordered by the model, 2558 ms
+found  can creditors take the death benefit
+       on-insurance-act 196-1: no. 1; on-insurance-act 196-2: no. 3
+       first: Insurance Act, R.S.O. 1990, c. I.8 196(1); meaning used, ordered by the model, 2645 ms
+found  can someone named irrevocably as beneficiary be removed without agreeing to it
+       on-insurance-act 191-1: no. 1
+       first: Insurance Act, R.S.O. 1990, c. I.8 191(1); meaning used, ordered by the model, 2757 ms
+found  who gets the share of a beneficiary who died before the insured
+       on-insurance-act 194-1: no. 1
+       first: Insurance Act, R.S.O. 1990, c. I.8 194(1); meaning used, ordered by the model, 2411 ms
+found  what happens for tax when a shareholder dies owning shares of a private company
+       ca-ita-full 70-5: no. 1
+       first: Income Tax Act (R.S.C., 1985, c. 1 (5th Supp.)), full consolidated text 70(5)(a); meaning used, ordered by the model, 2560 ms
+found  can a company deduct life insurance premiums when the bank requires the policy as collateral for a loan
+       ca-ita-full 20-1-e.2: no. 1
+       first: Income Tax Act (R.S.C., 1985, c. 1 (5th Supp.)), full consolidated text 20(1)(e.2); meaning used, ordered by the model, 2460 ms
+found  tax when a life insurance policy is cashed in
+       ca-ita-full 148-1: no. 4
+       first: Income Tax Act (R.S.C., 1985, c. 1 (5th Supp.)), full consolidated text 148(4) C(a) D; meaning used, not ordered by the model, 1124 ms
+found  moving a personally owned policy into my corporation
+       ca-ita-full 148-7: no. 1
+       first: Income Tax Act (R.S.C., 1985, c. 1 (5th Supp.)), full consolidated text 148(7)(a)(iii)(B); meaning used, ordered by the model, 2751 ms
+found  when does a life insurance policy grow without yearly tax on the gain
+       ca-itr-full 306-1: no. 1; ca-ita-full 12.2-1: no. 2
+       first: Income Tax Regulations (C.R.C., c. 945), whole document 306(1)(a); meaning used, ordered by the model, 2574 ms
+found  what must an advisor tell a client about conflicts of interest
+       on-reg-347-04-agents 16: no. 1; reg-clhia-mga-compliance page-12-p-3: no. 12; reg-clhia-advisor-disclosure page-2-p-6: not on the first page; reg-clhia-g8-advisor-suitability page-8-p-13: not on the first page
+       first: O. Reg. 347/04 AGENTS 16; meaning used, ordered by the model, 2506 ms
+found  can the insurer refuse to pay because of a mistake on the application after the policy has been in force for years
+       on-insurance-act 184-2: no. 1
+       first: Insurance Act, R.S.O. 1990, c. I.8 184(2); meaning used, ordered by the model, 2242 ms
+found  does a life policy pay if the insured takes his own life
+       on-insurance-act 188-1: no. 1; on-insurance-act 188-2: no. 2
+       first: Insurance Act, R.S.O. 1990, c. I.8 188(1); meaning used, ordered by the model, 2197 ms
+found  a shareholder borrows money from his own company
+       ca-ita-full 15-2: no. 1
+       first: Income Tax Act (R.S.C., 1985, c. 1 (5th Supp.)), full consolidated text 15(2); meaning used, ordered by the model, 2707 ms
+found  do associated companies have to share the small business limit
+       ca-ita-full 125-3: no. 2
+       first: Income Tax Act (R.S.C., 1985, c. 1 (5th Supp.)), full consolidated text 125(2); meaning used, ordered by the model, 2622 ms
+found  is borrowing against a life insurance policy from the insurer taxed
+       ca-ita-full 148-9-disposition: not on the first page; ca-ita-full 148-9-proceeds-of-the-disposition: no. 4; ca-ita-full 148-9-policy-loan: no. 2
+       first: Income Tax Folio S3-F6-C1, Interest Deductibility 1.59 c; meaning used, not ordered by the model, 1094 ms
+found  what counts as an unfair or deceptive practice
+       reg-fsra-udap-rule-2024 2: not on the first page; reg-fsra-udap-rule-2024 page-4: no. 10
+       first: Insurance Act, R.S.O. 1990, c. I.8 438 “unfair or deceptive acts or practices”; meaning used, not ordered by the model, 945 ms
+18 of 18 questions brought an expected passage into the first 10.

@@ -1,0 +1,25 @@
+{
+  "id": "car-canadalife-transfer-to-corporation",
+  "url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/articles/transferring-li/transfer-li-to-corporation-cl-en.pdf",
+  "title": "Transferring a life insurance policy from a shareholder to a corporation",
+  "publisher": "Canada Life (Tax and Estate Planning Group)",
+  "publisher_group": "Canada Life",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus",
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "Canada Life article on tax consequences of moving a personal policy into a corporation under subsection 148(7).",
+  "final_url": "https://www.acp.canadalife.com/content/dam/advisors/documents/strategies/tepg/en_ca/articles/transferring-li/transfer-li-to-corporation-cl-en.pdf",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 143946,
+  "sha256": "3b7c52be108823758420c941b3fd805bb8c98e64e0cf08b8c69f1c0924465cad",
+  "retrieved_at": "2026-11-12T19:36:20.867Z",
+  "file": "sources/raw/car-canadalife-transfer-to-corporation.pdf"
+}

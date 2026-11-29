@@ -1,0 +1,36 @@
+{
+  "id": "ca-budget-2024-tax-measures",
+  "url": "https://budget.canada.ca/2024/report-rapport/tm-mf-en.html",
+  "title": "Tax Measures: Supplementary Information, Budget 2024 (archived page)",
+  "publisher": "Department of Finance Canada (budget.canada.ca)",
+  "publisher_group": "Finance Canada",
+  "authority_level": "B2_REGULATOR",
+  "status": "ARCHIVED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "corporate-surplus",
+    "estate-liquidity"
+  ],
+  "currency_note": "Page title: Archived - Tax Measures: Supplementary Information",
+  "covers": "Original Budget 2024 proposals: capital gains inclusion rate increase, LCGE increase to $1.25 million, Canadian Entrepreneurs' Incentive, AMT changes. Shows what was first proposed; later cancelled or kept per Budget 2025.",
+  "key_passages": [
+    "Capital Gains Inclusion Rate",
+    "Lifetime Capital Gains Exemption",
+    "Canadian Entrepreneurs' Incentive",
+    "Alternative Minimum Tax"
+  ],
+  "must_contain": [
+    "Tax Measures: Supplementary Information",
+    "Canadian Entrepreneurs"
+  ],
+  "final_url": "https://budget.canada.ca/2024/report-rapport/tm-mf-en.html",
+  "content_type": "text/html",
+  "last_modified": "Fri, 12 Dec 2025 19:23:02 GMT",
+  "bytes": 164532,
+  "sha256": "20b368ceb38ed4b714830dd405d8dcd22119dabb2c28fc9270e3b801e5f00870",
+  "retrieved_at": "2026-11-12T19:37:31.234Z",
+  "file": "sources/raw/ca-budget-2024-tax-measures.html"
+}

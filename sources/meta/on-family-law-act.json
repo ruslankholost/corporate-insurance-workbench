@@ -1,0 +1,31 @@
+{
+  "id": "on-family-law-act",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/90f03",
+  "title": "Family Law Act, R.S.O. 1990, c. F.3",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "estate-liquidity"
+  ],
+  "currency_note": "Consolidation Period:  From May 1, 2026 to\nthe e-Laws currency date.",
+  "covers": "Family Law Act: equalization of net family property and spouse's election on death of a spouse.",
+  "key_passages": [
+    "Part I family property; s. 5 on death"
+  ],
+  "must_contain": [
+    "Family Law Act",
+    "matrimonial home"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/90f03",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 290105,
+  "sha256": "20f49cc953afbfe8076132654202c851a148ffe267259f86d31d324159241981",
+  "retrieved_at": "2026-11-12T19:36:02.108Z",
+  "file": "sources/raw/on-family-law-act.json"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "car-manulife-private-company-shares-at-death",
+  "url": "https://advisor.manulife.ca/advisors/insurance/tax-retirement-and-estate-planning/technical-planning-support/dealing-with-private-company-shares-at-death.html",
+  "title": "Dealing with private company shares on death: post-mortem and insurance planning",
+  "publisher": "Manulife (Tax, Retirement and Estate Planning Services)",
+  "publisher_group": "Manulife",
+  "authority_level": "C2_CARRIER",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "estate-liquidity"
+  ],
+  "currency_note": "Last updated: August 2026",
+  "covers": "Manulife Tax Topic on post-mortem planning for private company shares: 164(6), pipeline, stop-loss, with insurance.",
+  "must_contain": [
+    "post-mortem tax planning for an individual who owns private company shares"
+  ],
+  "final_url": "https://advisor.manulife.ca/advisors/insurance/tax-retirement-and-estate-planning/technical-planning-support/dealing-with-private-company-shares-at-death.html",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 456621,
+  "sha256": "bdf1587989596b351adb367c7184caa6ee493a83b30d7d06c9e26e5353a884f7",
+  "retrieved_at": "2026-11-12T19:39:15.107Z",
+  "file": "sources/raw/car-manulife-private-company-shares-at-death.html"
+}

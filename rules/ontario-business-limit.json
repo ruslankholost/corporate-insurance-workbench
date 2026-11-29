@@ -1,0 +1,38 @@
+{
+  "id": "ontario-business-limit",
+  "versions": [
+    {
+      "id": "from-2010-05",
+      "status": "ENACTED",
+      "effective_from": "2010-05-18",
+      "effective_to": null,
+      "figures": { "limit": "500000" },
+      "federal": [
+        {
+          "provision": "Subsection 125(3)",
+          "taken": true,
+          "how": "The percentage assigned to the corporation in the agreement that associated corporations file under the federal Act. Ontario multiplies its own $500,000 by that percentage.",
+          "by": { "source": "on-taxation-act-2007", "place": "31-5.1" },
+          "at": { "source": "ca-ita-full", "place": "125-3" }
+        }
+      ],
+      "claim": {
+        "statement": "For the Ontario small business deduction, a corporation’s Ontario business limit for a taxation year is $500,000 unless it is associated in the year with one or more other Canadian-controlled private corporations. Associated corporations that file an agreement under subsection 125(3) of the federal Income Tax Act each have $500,000 multiplied by the percentage assigned to them in that agreement (Taxation Act, 2007, s. 31(5) and (5.1), in force May 18, 2010). For a taxation year that begins on or after April 7, 2022 the limit so determined is reduced by a formula on the taxable capital employed in Canada of the corporation, and of the corporations associated with it, above $10 million (s. 31(5.5.1)).",
+        "type": "TAX",
+        "topics": ["general-tax", "corporate-surplus"],
+        "as_of": "2026-11-14",
+        "passages": [
+          { "source": "on-taxation-act-2007", "place": "31-5", "words": "a corporation’s Ontario business limit for a taxation year is $500,000 unless the corporation is associated in the taxation year with one or more other Canadian-controlled private corporations, in which case, except as otherwise provided in this section, its Ontario business limit is nil" },
+          { "source": "on-taxation-act-2007", "place": "31-5.1", "words": "if all the Canadian-controlled private corporations that are associated with each other in a taxation year file with the Federal Minister an agreement under subsection 125 (3) of the Federal Act, the Ontario business limit for the year of each of the corporations is" },
+          { "source": "on-taxation-act-2007", "place": "31-5.1-a", "words": "if the total of the percentages assigned in the agreement does not exceed 100 per cent, $500,000 multiplied by the percentage assigned to that corporation in the agreement" },
+          { "source": "on-taxation-act-2007", "place": "31-history-4", "words": "2010, c. 1, Sched. 29, s. 4 - 18/05/2010" },
+          { "source": "on-taxation-act-2007", "place": "31-5.5.1", "words": "a Canadian-controlled private corporation’s Ontario business limit for a particular taxation year beginning on or after April 7, 2022 and ending in a calendar year is the amount, if any, by which its Ontario business limit otherwise determined under subsections (5) to (5.4) for the particular taxation year exceeds the amount determined by the formula" },
+          { "source": "on-taxation-act-2007", "place": "31-5.5.1-formula-b-formula", "words": "0.225% × (D − $10 million)" },
+          { "source": "cra-ontario-sbd", "place": "ontario-small-business-deduction-p-4", "words": "The Ontario small business deduction is phased out for CCPCs (including associated corporations) with taxable capital employed in Canada of more than $10 million in the previous tax year." },
+          { "source": "ca-ita-full", "place": "125-3", "words": "file with the Minister in prescribed form an agreement that assigns for the purpose of this section a percentage to one or more of them for the year" },
+          { "source": "on-page-corporate-income-tax-rates", "place": "small-business-deduction-p", "words": "The Ontario small business deduction (SBD) reduces the corporate income tax rate on the first $500,000 of active business income of Canadian-controlled private corporations (CCPCs)." }
+        ]
+      }
+    }
+  ]
+}

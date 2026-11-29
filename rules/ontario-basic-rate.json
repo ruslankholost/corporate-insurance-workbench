@@ -1,0 +1,25 @@
+{
+  "id": "ontario-basic-rate",
+  "versions": [
+    {
+      "id": "from-2011-07",
+      "status": "ENACTED",
+      "effective_from": "2011-07-01",
+      "effective_to": null,
+      "figures": { "rate": "11.5" },
+      "claim": {
+        "statement": "A corporation’s Ontario basic income tax is its Ontario taxable income multiplied by its basic rate of tax, and the basic rate is 11.5 per cent for the days of a taxation year that are after June 30, 2011 (Taxation Act, 2007, s. 29(1) and (2)(c)).",
+        "type": "TAX",
+        "topics": ["general-tax", "corporate-surplus"],
+        "as_of": "2026-11-14",
+        "passages": [
+          { "source": "on-taxation-act-2007", "place": "29-1", "words": "add the amount of its basic income tax for the year, calculated by multiplying its Ontario taxable income for the year by its basic rate of tax" },
+          { "source": "on-taxation-act-2007", "place": "29-2", "words": "A corporation’s basic rate of tax for a taxation year is the sum of" },
+          { "source": "on-taxation-act-2007", "place": "29-2-c", "words": "11.5 per cent multiplied by the ratio of the number of days in the taxation year that are after June 30, 2011 to the total number of days in the taxation year" },
+          { "source": "cra-ontario-corp-tax", "place": "basic-rate-p", "words": "The Ontario basic income tax rate is 11.5%." },
+          { "source": "on-page-corporate-income-tax-rates", "place": "general-rate-table", "words": "July 1, 2011 onwards 11.5%" }
+        ]
+      }
+    }
+  ]
+}

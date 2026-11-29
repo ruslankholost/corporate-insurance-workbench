@@ -1,0 +1,24 @@
+{
+  "id": "car-empire-accounting-corporate-life-insurance",
+  "url": "https://www.empire.ca/sites/default/files/2021-02/INV-2947-StepUp-AccountingForCorporateLifeInsurance-EN-web.pdf",
+  "title": "Accounting for Corporate Life Insurance",
+  "publisher": "Empire Life",
+  "publisher_group": "Empire Life",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "corporate-surplus"
+  ],
+  "currency_note": "",
+  "covers": "Empire Life STEPUP newsletter on how a corporation records a life insurance policy.",
+  "final_url": "https://www.empire.ca/sites/default/files/2021-02/INV-2947-StepUp-AccountingForCorporateLifeInsurance-EN-web.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Tue, 01 Oct 2024 18:13:52 GMT",
+  "bytes": 555189,
+  "sha256": "801ff29407397de1c39d2761e5c2932e3851627779b80020dc62a04561c7f394",
+  "retrieved_at": "2026-11-12T19:36:34.906Z",
+  "file": "sources/raw/car-empire-accounting-corporate-life-insurance.pdf"
+}

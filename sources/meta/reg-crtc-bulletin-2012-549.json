@@ -1,0 +1,28 @@
+{
+  "publisher": "Canadian Radio-television and Telecommunications Commission (CRTC)",
+  "publisher_group": "CRTC",
+  "authority_level": "B2_REGULATOR",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "status": "UNKNOWN",
+  "id": "reg-crtc-bulletin-2012-549",
+  "url": "https://crtc.gc.ca/eng/archive/2012/2012-549.htm",
+  "title": "Compliance and Enforcement Information Bulletin CRTC 2012-549",
+  "covers": "CRTC bulletin on the use of toggling (pre-checked boxes) as a way to obtain express consent under CASL.",
+  "must_contain": [
+    "Information Bulletin CRTC 2012-549"
+  ],
+  "currency_note": "Ottawa, 10 October 2012",
+  "final_url": "https://crtc.gc.ca/eng/archive/2012/2012-549.htm",
+  "content_type": "",
+  "last_modified": null,
+  "retrieved_via": "browser download",
+  "bytes": 18040,
+  "sha256": "b019ea28237a86328d240deb9ab50e7ba34d75fd4223d78397215645a64432af",
+  "retrieved_at": "2026-11-12T20:46:20.178Z",
+  "file": "sources/raw/reg-crtc-bulletin-2012-549.html"
+}

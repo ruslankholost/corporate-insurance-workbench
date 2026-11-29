@@ -1,0 +1,31 @@
+{
+  "id": "on-reg-278-15-life-insurance-part-v",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/150278",
+  "title": "O. Reg. 278/15 LIFE INSURANCE - APPLICATION OF PART V OF THE ACT",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "insurance-law",
+    "estate-liquidity"
+  ],
+  "currency_note": "Consolidation Period: From July 1, 2016 to the e-Laws currency date.",
+  "covers": "O. Reg. 278/15 Life Insurance - Application of Part V: transition rules for which version of Part V (including s. 176 statutory conditions) applies to contracts.",
+  "key_passages": [
+    "s. 176 version applicable"
+  ],
+  "must_contain": [
+    "Section 176 of the Act"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/150278",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 4744,
+  "sha256": "497bbbc893e37fc32292b063beee45f55b17802eb19ddc007c29153ffbcb8452",
+  "retrieved_at": "2026-11-12T19:35:51.189Z",
+  "file": "sources/raw/on-reg-278-15-life-insurance-part-v.json"
+}

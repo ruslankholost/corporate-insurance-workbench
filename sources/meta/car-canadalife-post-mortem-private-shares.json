@@ -1,0 +1,24 @@
+{
+  "id": "car-canadalife-post-mortem-private-shares",
+  "url": "https://origin.acp.canadalife.com/content/dam/advisors/documents/marketing/wealth/en_ca/post-mortem-planning-for-private-company-shares.pdf",
+  "title": "Post-mortem planning for private company shares: is greater flexibility on the way?",
+  "publisher": "Canada Life (Tax and Estate Planning Group)",
+  "publisher_group": "Canada Life",
+  "authority_level": "C2_CARRIER",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "estate-liquidity"
+  ],
+  "currency_note": "",
+  "covers": "Canada Life article on 164(6) loss carryback, pipeline and bump, and the August 2024 draft legislation to widen the carryback period.",
+  "final_url": "https://origin.acp.canadalife.com/content/dam/advisors/documents/marketing/wealth/en_ca/post-mortem-planning-for-private-company-shares.pdf",
+  "content_type": "application/pdf",
+  "last_modified": null,
+  "bytes": 200863,
+  "sha256": "125e258e9dc493ab3af436380b660e9b45aeadfc2d98a078bc397e83b002844e",
+  "retrieved_at": "2026-11-12T19:36:23.821Z",
+  "file": "sources/raw/car-canadalife-post-mortem-private-shares.pdf"
+}

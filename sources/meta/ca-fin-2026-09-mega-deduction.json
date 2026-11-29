@@ -1,0 +1,33 @@
+{
+  "id": "ca-fin-2026-09-mega-deduction",
+  "url": "https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html",
+  "title": "Government of Canada introduces new Productivity Mega Deduction (September 15, 2026)",
+  "publisher": "Department of Finance Canada",
+  "publisher_group": "Finance Canada",
+  "authority_level": "B2_REGULATOR",
+  "status": "PROPOSED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "corporate-surplus"
+  ],
+  "currency_note": "Page dated 2026-09-15",
+  "covers": "Most recent Finance statement listing the cancelled capital gains inclusion rate increase and the LCGE limit of $1.275 million among competitiveness actions. Also immediate expensing, which affects corporate cash and surplus. The release itself does not state the legislative status of the capital gains items.",
+  "key_passages": [
+    "cancelling the proposed increase in the capital gains inclusion rate",
+    "increasing the Lifetime Capital Gains Exemption limit to $1.275 million"
+  ],
+  "must_contain": [
+    "Productivity Mega Deduction",
+    "Lifetime Capital Gains Exemption"
+  ],
+  "final_url": "https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html",
+  "content_type": "text/html",
+  "last_modified": "Thu, 12 Nov 2026 17:54:47 GMT",
+  "bytes": 42023,
+  "sha256": "f6ab36aa06e0adcb7d1c62222159b5b8d470dc22d5e91cdbd79c5b1459387172",
+  "retrieved_at": "2026-11-12T19:37:30.866Z",
+  "file": "sources/raw/ca-fin-2026-09-mega-deduction.html"
+}

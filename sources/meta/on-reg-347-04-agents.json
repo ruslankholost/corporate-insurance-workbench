@@ -1,0 +1,30 @@
+{
+  "id": "on-reg-347-04-agents",
+  "url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/040347",
+  "title": "O. Reg. 347/04 AGENTS",
+  "publisher": "Government of Ontario, e-Laws (official API behind ontario.ca/laws)",
+  "publisher_group": "Ontario e-Laws",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct",
+    "insurance-law"
+  ],
+  "currency_note": "Consolidation period: June 2, 2023. Last amendment: 113/23.",
+  "covers": "O. Reg. 347/04 Agents: licensing categories, life insurance agent requirements and conduct rules under the Insurance Act.",
+  "key_passages": [],
+  "must_contain": [
+    "life insurance licence",
+    "In this Regulation"
+  ],
+  "final_url": "https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/040347",
+  "content_type": "application/json",
+  "last_modified": null,
+  "bytes": 33209,
+  "sha256": "e9a52634943ef0623a146cea4a73b68fb8e2c36585c376aaded63c90a510bfdf",
+  "retrieved_at": "2026-11-12T19:35:49.695Z",
+  "file": "sources/raw/on-reg-347-04-agents.json"
+}

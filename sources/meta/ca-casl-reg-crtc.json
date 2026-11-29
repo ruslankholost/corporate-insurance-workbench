@@ -1,0 +1,27 @@
+{
+  "id": "ca-casl-reg-crtc",
+  "url": "https://laws-lois.justice.gc.ca/eng/XML/SOR-2012-36.xml",
+  "title": "Electronic Commerce Protection Regulations (CRTC), SOR/2012-36",
+  "publisher": "Department of Justice Canada, Justice Laws Website",
+  "publisher_group": "Justice Laws (Canada)",
+  "authority_level": "A1_STATUTE",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "currency_note": "lims:current-date=\"2019-06-21\" lims:lastAmendedDate=\"2015-01-15\"",
+  "covers": "CRTC regulation under the anti-spam Act: content and unsubscribe mechanism requirements for commercial electronic messages.",
+  "must_contain": [
+    "Electronic Commerce Protection Regulations (CRTC)"
+  ],
+  "final_url": "https://laws-lois.justice.gc.ca/eng/XML/SOR-2012-36.xml",
+  "content_type": "text/xml",
+  "last_modified": "Tue, 24 Sep 2019 15:36:12 GMT",
+  "bytes": 12273,
+  "sha256": "1b09a45f59c8f5e13f0763a9db015b7e6d2f89dc2c108d3f19146193483f7a50",
+  "retrieved_at": "2026-11-12T19:33:01.420Z",
+  "file": "sources/raw/ca-casl-reg-crtc.xml"
+}

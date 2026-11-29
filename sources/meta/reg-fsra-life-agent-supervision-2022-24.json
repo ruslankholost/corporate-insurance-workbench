@@ -1,0 +1,24 @@
+{
+  "id": "reg-fsra-life-agent-supervision-2022-24",
+  "url": "https://www.fsrao.ca/sites/default/files/2024-12/Life%20Agent%20Supervision%20Report%202022-23%20and%202023-24-Dec17_EN.pdf",
+  "title": "FSRA Market Conduct: Life and Health Insurance Agent Supervision Report 2022-23 and 2023-24",
+  "publisher": "Financial Services Regulatory Authority of Ontario (FSRA)",
+  "publisher_group": "FSRA",
+  "authority_level": "B2_REGULATOR",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "ON"
+  ],
+  "topics": [
+    "licensing-conduct"
+  ],
+  "currency_note": "December 2024",
+  "covers": "FSRA's findings from supervising life agents in 2022-23 and 2023-24: misconduct patterns, enforcement and expectations on needs analysis and records. Shows what FSRA actually looks for when it examines an Ontario life agent.",
+  "final_url": "https://www.fsrao.ca/sites/default/files/2024-12/Life%20Agent%20Supervision%20Report%202022-23%20and%202023-24-Dec17_EN.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Thu, 19 Dec 2024 15:00:01 GMT",
+  "bytes": 292403,
+  "sha256": "ada8d2c6e0c7a50bb11d8a640fe2b42236390b8783ac97d9031f3d91e8d9cc20",
+  "retrieved_at": "2026-11-12T19:36:19.647Z",
+  "file": "sources/raw/reg-fsra-life-agent-supervision-2022-24.pdf"
+}

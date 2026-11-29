@@ -1,0 +1,27 @@
+{
+  "id": "reg-opc-pipeda-fair-info-principles",
+  "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/",
+  "title": "OPC: PIPEDA fair information principles",
+  "publisher": "Office of the Privacy Commissioner of Canada (OPC)",
+  "publisher_group": "OPC",
+  "authority_level": "B2_REGULATOR",
+  "status": "CURRENT",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "privacy-marketing"
+  ],
+  "currency_note": "Date modified: 2025-05-29",
+  "covers": "Overview of the 10 PIPEDA principles (accountability, consent, limiting collection, safeguards and others) that govern how an agent's business handles client personal information. Ontario life agents are commercial organizations covered by PIPEDA.",
+  "must_contain": [
+    "PIPEDA fair information principles"
+  ],
+  "final_url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 25103,
+  "sha256": "37bc29e2d61411f45fba616da9c4f0525ce5b25af85782d98af537cf6a9bb051",
+  "retrieved_at": "2026-11-12T19:40:39.086Z",
+  "file": "sources/raw/reg-opc-pipeda-fair-info-principles.html"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "car-hub-aces-reviewing-shareholder-agreement",
+  "url": "https://www.hubfinancial.com/insights/aces-blog-reviewing-the-shareholder-agreement/",
+  "title": "ACES blog: Reviewing the shareholder agreement",
+  "publisher": "HUB Financial",
+  "publisher_group": "HUB Financial",
+  "authority_level": "D1_MGA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "buy-sell"
+  ],
+  "currency_note": "",
+  "covers": "HUB Financial ACES blog post on the buy-sell section of a shareholder agreement with a 50/50 partnership example.",
+  "must_contain": [
+    "A topic of discussion that has come up many times"
+  ],
+  "final_url": "https://www.hubfinancial.com/insights/aces-blog-reviewing-the-shareholder-agreement/",
+  "content_type": "text/html",
+  "last_modified": null,
+  "bytes": 47224,
+  "sha256": "2e5456a61857ad4c0ab4a872279e29deae94440b832170d193d8260fc273adc0",
+  "retrieved_at": "2026-11-12T19:37:44.695Z",
+  "file": "sources/raw/car-hub-aces-reviewing-shareholder-agreement.html"
+}

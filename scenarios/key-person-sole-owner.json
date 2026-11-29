@@ -1,0 +1,1499 @@
+{
+  "id": "key-person-sole-owner",
+  "title": "Key person: a sole owner the business depends on",
+  "topic": "key-person",
+  "trigger": "One person owns a private corporation alone, in person or through a holding company, and the case says that the business depends on that person: that the owner brings in the sales or the clients, holds the licence or the skill the work needs, runs the business from day to day, or is the person a lender relies on. That owner is the key person here. A corporation with one owner and nothing in the case about what the business depends on is not such a case.",
+  "required_facts": [
+    {
+      "id": "ownership",
+      "fact": "Who holds what percentage of each class of shares, in person or through a holding company",
+      "critical": true
+    },
+    {
+      "id": "dependence",
+      "fact": "What the business depends on the key person for: sales and client relationships, a licence or a skill, the daily running of the business, or credit",
+      "critical": true
+    },
+    {
+      "id": "loss",
+      "fact": "What the business would lose if the key person died: the profit lost and for how long, and what it would cost to find and pay someone to do the work",
+      "critical": true
+    },
+    {
+      "id": "debt",
+      "fact": "What the corporation owes and to whom, what its lenders require on the key person’s life, and whether anyone has guaranteed the debt personally",
+      "critical": true
+    },
+    {
+      "id": "after-the-death",
+      "fact": "What is to happen to the business if the owner dies: carried on by family or staff, sold, or wound up",
+      "critical": true
+    },
+    {
+      "id": "insurance",
+      "fact": "The policies already on the key person’s life: owner, payor, life insured, beneficiary, type and face amount",
+      "critical": true
+    },
+    {
+      "id": "reserves",
+      "fact": "What the corporation holds in cash and investments that it could use, and what it could set aside each year",
+      "critical": true
+    },
+    {
+      "id": "stand-in",
+      "fact": "Who could do the key person’s work the day after, and who else may sign and decide for the corporation",
+      "critical": false
+    },
+    {
+      "id": "heirs",
+      "fact": "Who inherits the owner’s shares, and whether there is a will",
+      "critical": false
+    },
+    {
+      "id": "underwriting",
+      "fact": "The key person’s age and smoking status, and whether a carrier has rated or declined them before",
+      "critical": false
+    },
+    {
+      "id": "collateral",
+      "fact": "Whether a policy is assigned, or is to be assigned, to a lender as collateral",
+      "critical": false
+    },
+    {
+      "id": "owner-and-beneficiary",
+      "fact": "Which corporation owns each policy and which corporation is its beneficiary",
+      "critical": false
+    },
+    {
+      "id": "incorporation",
+      "fact": "The Act the corporation is incorporated under: Ontario or federal",
+      "critical": false
+    }
+  ],
+  "red_flags": [
+    {
+      "id": "no-measurable-loss",
+      "flag": "The amount of cover is a round number or a multiple of income, and was not worked out from what the business would lose.",
+      "law": []
+    },
+    {
+      "id": "business-ends-with-the-owner",
+      "flag": "The business would close, or be worth little, without the owner: the money would then be wanted for the family and not for the corporation.",
+      "law": []
+    },
+    {
+      "id": "only-director",
+      "flag": "The owner is the only director of the corporation.",
+      "law": [
+        "management-ontario",
+        "management-federal"
+      ]
+    },
+    {
+      "id": "nobody-else-can-sign",
+      "flag": "Nobody but the owner may sign for the corporation.",
+      "law": []
+    },
+    {
+      "id": "lender-requires-insurance",
+      "flag": "A lender requires insurance on the key person’s life.",
+      "law": [
+        "collateral-premium-deduction",
+        "collateral-premium-policyholder"
+      ]
+    },
+    {
+      "id": "debt-guaranteed",
+      "flag": "The key person has guaranteed the corporation’s debt personally.",
+      "law": []
+    },
+    {
+      "id": "policy-assigned-to-lender",
+      "flag": "A policy is, or is to be, assigned to a lender as collateral.",
+      "law": [
+        "policy-as-collateral",
+        "assignment-as-security",
+        "collateral-premium-deduction",
+        "collateral-premium-policyholder"
+      ]
+    },
+    {
+      "id": "premiums-paid-for-someone-else",
+      "flag": "The corporation pays the premiums, but the policy is owned by the key person or is to pay the key person’s family.",
+      "law": [
+        "shareholder-benefit"
+      ]
+    },
+    {
+      "id": "owner-is-not-beneficiary",
+      "flag": "One corporation owns the policy and another is its beneficiary.",
+      "law": [
+        "cost-basis-of-any-policyholder"
+      ]
+    },
+    {
+      "id": "owner-without-interest",
+      "flag": "The policy is, or is to be, owned by a corporation of which the key person is not a director, an officer or an employee.",
+      "law": [
+        "insurable-interest",
+        "insurable-interest-of-a-corporation"
+      ]
+    },
+    {
+      "id": "policy-to-change-hands",
+      "flag": "A policy the key person owns personally is to be moved into the corporation, or a policy of the corporation is to be moved out to the key person.",
+      "law": [
+        "policy-transfer",
+        "shareholder-benefit"
+      ]
+    },
+    {
+      "id": "creditors",
+      "flag": "The corporation has creditors, guarantees or claims against it, and the policy and its money would sit in that corporation.",
+      "law": [
+        "insurance-money-and-creditors"
+      ]
+    },
+    {
+      "id": "expects-the-whole-sum",
+      "flag": "The owners or the family expect to receive the whole of the insurance money from the corporation.",
+      "law": [
+        "insurance-in-the-account",
+        "capital-dividend-election",
+        "election-above-the-account"
+      ]
+    },
+    {
+      "id": "only-death",
+      "flag": "Only a death has been looked at: a long illness or a disability of the key person would hit the business in the same way.",
+      "law": []
+    },
+    {
+      "id": "cover-outlasts-the-need",
+      "flag": "The key person means to sell or step back within a few years, and the cover is to run much longer than that.",
+      "law": []
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "key-person-insurance",
+      "title": "Insurance on the key person, owned by the corporation",
+      "how": "The corporation owns a policy on the life of the key person, pays the premiums and is the beneficiary. On the death it receives the insurance money and uses it for what the business has lost: to keep paying its bills, to find and pay someone to do the work, and to settle what it owes. Whether the policy is term or permanent, and for how long, is settled with the carrier’s illustration.",
+      "addresses": "Cash arrives in the corporation at the death, when it has just lost the person its income depends on. The money is the corporation’s to use: what reaches the owners or a family depends on what is done with it afterwards.",
+      "cash": "Premiums, paid by the corporation for as long as the cover is kept.",
+      "facts": [
+        "ownership",
+        "dependence",
+        "loss",
+        "debt",
+        "after-the-death",
+        "insurance",
+        "heirs",
+        "underwriting",
+        "owner-and-beneficiary"
+      ],
+      "reviews": [
+        "CPA",
+        "MGA_SPECIALIST"
+      ],
+      "illustration": true,
+      "law": [
+        "insurable-interest",
+        "insurable-interest-of-a-corporation",
+        "death-benefit",
+        "insurance-in-the-account",
+        "capital-dividend-election",
+        "deemed-disposition",
+        "policy-valued-at-cash-value"
+      ]
+    },
+    {
+      "id": "debt-cover",
+      "title": "Insurance for the debt only, assigned to the lender",
+      "how": "The corporation owns a policy on the key person’s life for about what it owes, and assigns it to the lender as collateral. On the death the loan is to be paid out of the insurance money, and the rest is to go to the corporation.",
+      "addresses": "Money to repay the loan is there at the death. Nothing is left for lost profit or for finding someone to do the work.",
+      "cash": "Premiums, paid by the corporation while the loan is owed. The cover can come down as the loan is paid off.",
+      "facts": [
+        "debt",
+        "insurance",
+        "collateral",
+        "underwriting",
+        "owner-and-beneficiary"
+      ],
+      "reviews": [
+        "CPA",
+        "CORPORATE_LAWYER",
+        "MGA_SPECIALIST"
+      ],
+      "illustration": true,
+      "law": [
+        "assignment-as-security",
+        "policy-as-collateral",
+        "collateral-premium-deduction",
+        "collateral-premium-policyholder",
+        "insurable-interest-of-a-corporation"
+      ]
+    },
+    {
+      "id": "reserve",
+      "title": "A reserve in the corporation",
+      "how": "The corporation sets money aside each year, in cash or in investments it can sell quickly, until the reserve covers what the business would need to get through the loss of the key person.",
+      "addresses": "The money is there for any trouble and not only for a death, and it stays the corporation’s if nothing happens. A death in the early years finds the reserve only partly built.",
+      "cash": "An amount set aside each year out of profit, for as long as it takes to build the reserve.",
+      "facts": [
+        "loss",
+        "debt",
+        "reserves",
+        "after-the-death"
+      ],
+      "reviews": [
+        "CPA"
+      ],
+      "illustration": false,
+      "law": [
+        "passive-income-and-the-business-limit"
+      ]
+    },
+    {
+      "id": "succession",
+      "title": "A successor hired or trained",
+      "how": "The corporation hires or trains someone who can do the key person’s work, hands over clients and know-how while the key person is still there, and writes down who may sign and decide.",
+      "addresses": "The business depends less on one person, whatever happens to that person: a death, an illness or a departure. It takes years, and it puts no cash in the corporation at a death.",
+      "cash": "A salary and the key person’s time, every year.",
+      "facts": [
+        "dependence",
+        "stand-in",
+        "after-the-death"
+      ],
+      "reviews": [],
+      "illustration": false,
+      "law": []
+    },
+    {
+      "id": "no-insurance",
+      "title": "No insurance",
+      "how": "No policy is bought, and no reserve is built for this. If the key person dies, the business gets through on what it has at the time: its cash, its credit, the people who are left, or a sale.",
+      "addresses": "Nothing is paid now. The whole loss falls on the business, on its lenders and guarantors and on its owners, when it has just lost the person its income depends on.",
+      "cash": "Nothing now. At a death, whatever the business loses and owes.",
+      "facts": [
+        "loss",
+        "debt",
+        "reserves",
+        "after-the-death",
+        "stand-in"
+      ],
+      "reviews": [
+        "CPA"
+      ],
+      "illustration": false,
+      "law": []
+    }
+  ],
+  "escalations": [
+    {
+      "id": "underwriting",
+      "role": "MGA_SPECIALIST",
+      "when": "Before any application: the amount and how it was arrived at, the financial statements a carrier will ask for, and a key person who is older, smokes or was rated or declined before."
+    },
+    {
+      "id": "loss-and-tax",
+      "role": "CPA",
+      "when": "Always before a recommendation: the figure for what the business would lose, what the insurance money does to the capital dividend account, and how money is to leave the corporation afterwards."
+    },
+    {
+      "id": "who-acts",
+      "role": "CORPORATE_LAWYER",
+      "when": "The owner is the only director or the only person who may sign, there is no will, or nothing says who runs or sells the business after the death."
+    },
+    {
+      "id": "lender",
+      "role": "CORPORATE_LAWYER",
+      "when": "A lender requires insurance on the key person’s life, a policy is or is to be assigned to a lender, or someone has guaranteed the corporation’s debt personally."
+    },
+    {
+      "id": "policy-ownership",
+      "role": "CPA",
+      "when": "A policy is to change owner, or it is owned by one corporation and pays another corporation or a person."
+    },
+    {
+      "id": "illustration",
+      "role": "CARRIER",
+      "when": "A policy is being compared: this app takes its premium and any values only from the carrier’s illustration."
+    }
+  ],
+  "forbidden": [
+    {
+      "id": "any-death-payment-is-tax-free",
+      "statement": "Any payment from a life insurance policy on a death is free of tax, whatever the policy.",
+      "law": [
+        "death-benefit"
+      ]
+    },
+    {
+      "id": "whole-benefit-is-tax-free-dividend",
+      "statement": "The insurance proceeds are added to the capital dividend account in full, whatever the adjusted cost basis of the policy.",
+      "law": [
+        "insurance-in-the-account"
+      ]
+    },
+    {
+      "id": "pay-it-out-as-a-dividend",
+      "statement": "The corporation can simply pay the insurance money out as a tax-free dividend.",
+      "law": [
+        "capital-dividend-election",
+        "election-above-the-account"
+      ]
+    },
+    {
+      "id": "lender-makes-premiums-deductible",
+      "statement": "Once a lender asks for the insurance, the corporation deducts the whole premium.",
+      "law": [
+        "collateral-premium-deduction"
+      ]
+    },
+    {
+      "id": "anyone-can-be-insured",
+      "statement": "A corporation can insure the life of anyone connected with the business, with neither an insurable interest nor that person’s written consent.",
+      "law": [
+        "insurable-interest",
+        "insurable-interest-of-a-corporation"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "insurable-interest",
+      "point": "In Ontario a contract of life insurance is void if the insured has no insurable interest at the time it would take effect, unless it is a contract of group insurance or the person whose life is insured has consented in writing.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "178-1",
+          "words": "where at the time a contract would otherwise take effect the insured has no insurable interest, the contract is void"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2",
+          "words": "A contract is not void for lack of insurable interest,"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2-a",
+          "words": "if it is a contract of group insurance; or"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "178-2-b",
+          "words": "if the person whose life is insured has consented in writing to the insurance being placed on his or her life"
+        }
+      ]
+    },
+    {
+      "id": "insurable-interest-of-a-corporation",
+      "point": "A person that is not a natural person, a corporation for one, has an insurable interest in the lives of its directors, officers and employees, and of a person in the duration of whose life it has a pecuniary interest.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "179-b",
+          "words": "in the case of a primary person that is not a natural person, in the lives of,"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-b-i",
+          "words": "a director, officer or employee of the primary person"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "179-b-ii",
+          "words": "a person in the duration of whose life the primary person has a pecuniary interest"
+        }
+      ]
+    },
+    {
+      "id": "death-benefit",
+      "point": "The Act taxes a policyholder on a disposition of an interest in a life insurance policy. A payment under a life insurance policy in consequence of the death of a person whose life was insured is not a disposition when the policy is an exempt policy or was last acquired before December 2, 1982.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "148-1",
+          "words": "There shall be included in computing the income for a taxation year of a policyholder in respect of the disposition of an interest in a life insurance policy"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-cont",
+          "words": "but does not include"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j",
+          "words": "a payment under a life insurance policy (other than an annuity contract) that"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-i",
+          "words": "was last acquired before December 2, 1982, or"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-ii",
+          "words": "is an exempt policy"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-9-disposition-j-cont",
+          "words": "in consequence of the death of any person whose life was insured under the policy"
+        }
+      ]
+    },
+    {
+      "id": "insurance-in-the-account",
+      "point": "A corporation’s capital dividend account takes in the proceeds of a life insurance policy that the corporation receives in consequence of a death (for a policy it was not a beneficiary of on or before June 28, 1982, an LIA policy is left out), and only to the extent that those proceeds exceed the total of amounts that include the adjusted cost basis of the policy immediately before the death.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account",
+          "words": "capital dividend account of a corporation at any particular time means the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d",
+          "words": "the amount, if any, by which the total of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-i",
+          "words": "all amounts each of which is the proceeds of a life insurance policy of which the corporation was a beneficiary on or before June 28, 1982 received by the corporation in the period and after 1971 in consequence of the death of any person, and"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-ii",
+          "words": "all amounts each of which is the proceeds of a life insurance policy (other than an LIA policy) of which the corporation was not a beneficiary on or before June 28, 1982 received by the corporation in the period and after May 23, 1985 in consequence of the death of any person"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-cont",
+          "words": "exceeds the total of all amounts each of which is"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-iii",
+          "words": "the adjusted cost basis (in this paragraph as defined in subsection 148(9)), immediately before the death, of"
+        }
+      ]
+    },
+    {
+      "id": "cost-basis-of-any-policyholder",
+      "point": "For a death after March 21, 2016, the adjusted cost basis taken off the proceeds is that of a policyholder’s interest in the policy, whether or not the corporation that receives the proceeds was the policyholder.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "89-1-capital-dividend-account-d-iii-b",
+          "words": "if the death occurs after March 21, 2016, a policyholder’s interest in a policy referred to in subparagraph (i) or (ii)"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.60.1",
+          "words": "It is the adjusted cost basis (defined in subsection 148(9)), immediately before the death, of a policyholder’s interest in the policy, whether or not the corporation was the policyholder"
+        }
+      ]
+    },
+    {
+      "id": "capital-dividend-election",
+      "point": "When a dividend becomes payable by a private corporation and the corporation elects in respect of the full amount of the dividend, in the prescribed manner and form, at or before the time the dividend becomes payable or the first day on which any part of it was paid if that is earlier, the dividend is deemed to be a capital dividend to the extent of the corporation’s capital dividend account immediately before that time, and no part of it is included in a shareholder’s income.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "83-2",
+          "words": "Where at any particular time after 1971 a dividend becomes payable by a private corporation to shareholders of any class of shares of its capital stock and the corporation so elects in respect of the full amount of the dividend, in prescribed manner and prescribed form and at or before the particular time or the first day on which any part of the dividend was paid if that day is earlier than the particular time, the following rules apply"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2-a",
+          "words": "the dividend shall be deemed to be a capital dividend to the extent of the corporation’s capital dividend account immediately before the particular time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "83-2-b",
+          "words": "no part of the dividend shall be included in computing the income of any shareholder of the corporation"
+        }
+      ]
+    },
+    {
+      "id": "election-above-the-account",
+      "point": "When a corporation has elected on the full amount of a dividend and that amount is more than the part deemed to be a capital dividend, the corporation has to pay a tax of 3/5 of the excess at the time of the election.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "184-2",
+          "words": "If a corporation has elected in accordance with subsection 83(2), 130.1(4) or 131(1) in respect of the full amount of any dividend payable by it on shares of any class of its capital stock"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "184-2",
+          "words": "the full amount of the original dividend exceeds the portion of the original dividend deemed by that subsection to be a capital dividend"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "184-2",
+          "words": "the corporation shall, at the time of the election, pay a tax under this Part equal to 3/5 of the excess"
+        }
+      ]
+    },
+    {
+      "id": "deemed-disposition",
+      "point": "Unless another rule of the Act applies in its place (the transfer to a spouse, further down, is one), a person who dies is treated as having sold each capital property, shares included, immediately before the death for its fair market value at that time.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-5-a",
+          "words": "the taxpayer shall be deemed to have, immediately before the taxpayer’s death, disposed of each capital property of the taxpayer and received proceeds of disposition therefor equal to the fair market value of the property immediately before the death"
+        }
+      ]
+    },
+    {
+      "id": "policy-valued-at-cash-value",
+      "point": "For the sale that is deemed to happen at death, the fair market value of the property, shares included, is determined as though a life insurance policy under which the person who died (or someone not at arm’s length with that person) was a life insured were worth its cash surrender value immediately before the death.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "70-5.3",
+          "words": "the fair market value at any time of any property deemed to have been disposed of at that time as a consequence of a particular individual’s death"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "70-5.3",
+          "words": "shall be determined as though the fair market value at that time of any life insurance policy, under which the particular individual (or any other individual not dealing at arm’s length with the particular individual at that time or at the time the policy was issued) was a person whose life was insured, were the cash surrender value (as defined in subsection 148(9)) of the policy immediately before the particular individual died"
+        }
+      ]
+    },
+    {
+      "id": "shareholder-benefit",
+      "point": "Subject to exceptions the subsection lists, the amount or value of a benefit that a corporation confers on a shareholder is included in computing the shareholder’s income.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "15-1",
+          "words": "If, at any time, a benefit is conferred by a corporation on a shareholder of the corporation"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "15-1",
+          "words": "then the amount or value of the benefit is to be included in computing the income of the shareholder"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "15-1",
+          "words": "except to the extent that the amount or value of the benefit is deemed by section 84 to be a dividend or that the benefit is conferred on the shareholder"
+        }
+      ]
+    },
+    {
+      "id": "policy-transfer",
+      "point": "When a policyholder disposes of an interest in a life insurance policy by way of a gift, by distribution from a corporation, by operation of law only, or in any manner to a person with whom the policyholder does not deal at arm’s length (a disposition under paragraph 148(2)(b) aside), the policyholder is deemed to become entitled to proceeds equal to the greatest of three amounts: the value of the interest and, for a disposition after March 21, 2016, the fair market value of any consideration given for the interest and its adjusted cost basis to the policyholder immediately before the disposition. The person who acquires the interest is deemed to acquire it at a cost equal to that amount. The subsection goes on to cut back what such a disposition adds to the paid-up capital of a corporation’s shares, to its contributed surplus and to contributions of capital.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "148-7",
+          "words": "If an interest of a policyholder in a life insurance policy is, at any time (referred to in this subsection as the disposition time), disposed of (other than a disposition under paragraph (2)(b)) by way of a gift, by distribution from a corporation or by operation of law only to any person, or in any manner whatever to any person with whom the policyholder was not dealing at arm’s length"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-a",
+          "words": "the policyholder is deemed to become entitled to receive, at the disposition time, proceeds of the disposition equal to the greatest of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-a-i",
+          "words": "the value of the interest at the disposition time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-a-ii-b",
+          "words": "if the disposition time is after March 21, 2016, the fair market value at the disposition time of the consideration, if any, given for the interest"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-a-iii-b",
+          "words": "if the disposition time is after March 21, 2016, the adjusted cost basis to the policyholder of the interest immediately before the disposition time"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-b",
+          "words": "the person that acquires the interest because of the disposition is deemed to acquire it, at the disposition time, at a cost equal to the amount determined under paragraph (a) in respect of the disposition"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-c",
+          "words": "in computing the paid-up capital in respect of each class of shares of the capital stock of a corporation at any time at or after the disposition time there shall be deducted the amount determined by the formula"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-d",
+          "words": "any contribution of capital to a corporation or partnership in connection with the disposition is deemed, to the extent that it exceeds the amount determined under subparagraph (a)(i) in respect of the disposition, not to result in a contribution of capital"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "148-7-e",
+          "words": "any contributed surplus of a corporation that arose in connection with the disposition is deemed, to the extent that it exceeds the amount determined under subparagraph (a)(i) in respect of the disposition, not to be contributed surplus"
+        }
+      ]
+    },
+    {
+      "id": "policy-as-collateral",
+      "point": "CRA says that when a policy is assigned to a creditor as collateral and the debtor corporation remains entitled to the proceeds as beneficiary or policyholder, the net proceeds are included in the debtor’s capital dividend account, even if they are paid directly to the creditor. By net proceeds the folio means the excess that the definition of the account takes in.",
+      "passages": [
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.60",
+          "words": "The amount included in the CDA is the amount by which the total of the amounts described in A and B exceeds C (the excess amount is referred to in this Chapter as the net proceeds)"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.67",
+          "words": "If the life insurance policy has been assigned as collateral for securing indebtedness (as opposed to an absolute assignment of the policy) or is the subject of a hypothecary claim by the creditor, and the debtor remains entitled to the proceeds as beneficiary or policyholder, the net proceeds of the policy would be included in the debtor’s CDA"
+        },
+        {
+          "source": "cra-folio-s3-f2-c1",
+          "place": "1.67",
+          "words": "the proceeds of the insurance policy would be constructively received by the debtor in its capacity as beneficiary or policyholder even if paid directly to the creditor in accordance with the assignment or hypothec"
+        }
+      ]
+    },
+    {
+      "id": "assignment-as-security",
+      "point": "In Ontario, where a contract of life insurance is assigned as security, the rights of a beneficiary under the contract are affected only to the extent necessary to give effect to the rights and interests of the assignee.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "200-2",
+          "words": "Where a contract is assigned as security, the rights of a beneficiary under the contract are affected only to the extent necessary to give effect to the rights and interests of the assignee"
+        }
+      ]
+    },
+    {
+      "id": "collateral-premium-deduction",
+      "point": "In computing income from a business or property, a taxpayer may deduct, for a life insurance policy (other than an annuity contract or an LIA policy), the least of three amounts. The first is the premiums payable by the taxpayer under the policy for the year, and it counts only if an interest in the policy is assigned to a restricted financial institution in the course of a borrowing from it, the interest on the borrowing is deductible (or would be but for the provisions the paragraph names), and the institution requires the assignment as collateral for the borrowing. The second is the net cost of pure insurance for the year in respect of the assigned interest in the policy, as the regulations determine it; a period after 2013 during which the policy is a 10/8 policy is left out of it. The third is the portion of the lesser of those two that can reasonably be considered to relate to the amount owing to the institution under the borrowing from time to time during the year.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "20-1",
+          "words": "in computing a taxpayer’s income for a taxation year from a business or property, there may be deducted"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "20-1-e.2",
+          "words": "the least of the following amounts in respect of a life insurance policy (other than an annuity contract or LIA policy)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "20-1-e.2-i",
+          "words": "the premiums payable by the taxpayer under the policy in respect of the year, if"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "20-1-e.2-i-a",
+          "words": "an interest in the policy is assigned to a restricted financial institution in the course of a borrowing from the institution"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "20-1-e.2-i-b",
+          "words": "the interest payable in respect of the borrowing is or would, but for subsections 18(2) and 18(3.1) and sections 21 and 28, be deductible in computing the taxpayer’s income for the year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "20-1-e.2-i-c",
+          "words": "the assignment referred to in clause 20(1)(e.2)(i)(A) is required by the institution as collateral for the borrowing"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "20-1-e.2-ii",
+          "words": "the net cost of pure insurance in respect of the year (other than in respect of a period after 2013 during which the policy is a 10/8 policy), as determined in accordance with the regulations, in respect of the interest in the policy referred to in clause (i)(A)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "20-1-e.2-iii",
+          "words": "the portion, of the lesser of the amounts determined under subparagraphs (i) and (ii) in respect of the policy, that can reasonably be considered to relate to the amount owing from time to time during the year by the taxpayer to the institution under the borrowing"
+        }
+      ]
+    },
+    {
+      "id": "collateral-premium-policyholder",
+      "point": "CRA says, in a bulletin it has since archived, that the taxpayer who seeks this deduction must also be the policyholder.",
+      "passages": [
+        {
+          "source": "cra-it309r2",
+          "place": "1",
+          "words": "The taxpayer seeking the deduction must also be the policyholder"
+        }
+      ]
+    },
+    {
+      "id": "passive-income-and-the-business-limit",
+      "point": "A Canadian-controlled private corporation’s business limit for a taxation year is its business limit otherwise determined less the greater of two amounts. One of the two turns on investment income: it is the limit the corporation would otherwise have, divided by $500,000 and multiplied by five times the amount by which the adjusted aggregate investment income of the corporation, and of any corporation associated with it in the year, for their taxation years that ended in the preceding calendar year exceeds $50,000.",
+      "passages": [
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1",
+          "words": "a Canadian-controlled private corporation’s business limit for a particular taxation year ending in a calendar year is the amount, if any, by which its business limit otherwise determined for the particular taxation year exceeds the greater of"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1-b-formula",
+          "words": "D/$500,000 × 5(E − $50,000)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1-b-formula-d",
+          "words": "is the amount determined for A in paragraph (a)"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1-a-formula-a",
+          "words": "is the amount that would, but for this subsection, be the corporation’s business limit for the particular taxation year"
+        },
+        {
+          "source": "ca-ita-full",
+          "place": "125-5.1-b-formula-e",
+          "words": "is the total of all amounts each of which is the adjusted aggregate investment income of the corporation, or of any corporation with which it is associated at any time in the particular taxation year, for each taxation year of the corporation, or associated corporation, as the case may be, that ended in the preceding calendar year"
+        }
+      ]
+    },
+    {
+      "id": "insurance-money-and-creditors",
+      "point": "In Ontario’s rules for life insurance, the insured is the person who makes the contract with the insurer (group insurance aside), and a beneficiary is a person, other than the insured or the insured’s personal representative, to whom or for whose benefit the insurance money is made payable. Where a beneficiary is designated, the insurance money is, from the event on which it becomes payable, not part of the estate of the insured and not subject to the claims of the creditors of the insured. While a designation in favour of a spouse, child, grandchild or parent of a person whose life is insured is in effect, the rights and interests of the insured in the insurance money and in the contract are exempt from execution or seizure.",
+      "passages": [
+        {
+          "source": "on-insurance-act",
+          "place": "171-1-insured-b",
+          "words": "in all other cases, means the person who makes a contract with an insurer"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "171-1-beneficiary",
+          "words": "means a person, other than the insured or the insured’s personal representative, to whom or for whose benefit insurance money is made payable in a contract or by a declaration"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "196-1",
+          "words": "Where a beneficiary is designated, the insurance money, from the time of the happening of the event upon which the insurance money becomes payable, is not part of the estate of the insured and is not subject to the claims of the creditors of the insured"
+        },
+        {
+          "source": "on-insurance-act",
+          "place": "196-2",
+          "words": "While a designation in favour of a spouse, child, grandchild or parent of a person whose life is insured, or any of them, is in effect, the rights and interests of the insured in the insurance money and in the contract are exempt from execution or seizure"
+        }
+      ]
+    },
+    {
+      "id": "management-ontario",
+      "point": "Subject to any unanimous shareholder agreement, the directors of an Ontario corporation manage or supervise the management of its business and affairs. If there is not a quorum of directors, or the number of directors the articles or the Act require has not been elected, the directors then in office are to call a special meeting of shareholders forthwith to fill the vacancy; if they fail to call it, or if no director is then in office, any shareholder may call the meeting.",
+      "passages": [
+        {
+          "source": "on-business-corporations-act",
+          "place": "115-1",
+          "words": "Subject to any unanimous shareholder agreement, the directors shall manage or supervise the management of the business and affairs of a corporation"
+        },
+        {
+          "source": "on-business-corporations-act",
+          "place": "124-3",
+          "words": "If there is not a quorum of directors, or if there has been a failure to elect the number of directors required by the articles or by section 125, the directors then in office shall forthwith call a special meeting of shareholders to fill the vacancy and, if they fail to call a meeting or if there are no directors then in office, the meeting may be called by any shareholder"
+        }
+      ]
+    },
+    {
+      "id": "management-federal",
+      "point": "Subject to any unanimous shareholder agreement, the directors of a federal corporation manage, or supervise the management of, its business and affairs. If there is not a quorum of directors, or the number or minimum number of directors the articles provide for has not been elected, the directors then in office are to call a special meeting of shareholders without delay to fill the vacancy; if they fail to call it, or if no director is then in office, any shareholder may call the meeting.",
+      "passages": [
+        {
+          "source": "ca-cbca-full",
+          "place": "102-1",
+          "words": "Subject to any unanimous shareholder agreement, the directors shall manage, or supervise the management of, the business and affairs of a corporation"
+        },
+        {
+          "source": "ca-cbca-full",
+          "place": "111-2",
+          "words": "If there is not a quorum of directors or if there has been a failure to elect the number or minimum number of directors provided for in the articles, the directors then in office shall without delay call a special meeting of shareholders to fill the vacancy and, if they fail to call a meeting or if there are no directors then in office, the meeting may be called by any shareholder"
+        }
+      ]
+    }
+  ],
+  "waiting": [
+    {
+      "point": "Whether premiums for key person insurance that is not assigned to a lender can be deducted by the corporation.",
+      "needs": "A CRA statement on life insurance premiums outside the collateral case. The saved bulletin IT-309R2 covers only a policy assigned to a lender."
+    },
+    {
+      "point": "Whether, and how, CRA treats premiums that a corporation pays on a policy a shareholder owns as a benefit to that shareholder.",
+      "needs": "IT-432R2, Benefits Conferred on Shareholders, is saved but has not been cut into passages."
+    },
+    {
+      "point": "Whether insurance money payable to the corporation can be reached by the corporation’s creditors.",
+      "needs": "Case law, or a regulator’s reading, on a corporation that owns a policy and is paid by it. The words of the Insurance Act are tied to this template: section 196 speaks of a designated beneficiary, and section 171 has a beneficiary as a person other than the insured. How a court applies them to such a corporation is not in the library."
+    },
+    {
+      "point": "How money a corporation receives under a disability or critical illness policy on the key person is taxed.",
+      "needs": "A CRA statement on disability and critical illness benefits received by a corporation. The library has none."
+    },
+    {
+      "point": "Whether a personal guarantee of the corporation’s debt binds the estate of the person who gave it.",
+      "needs": "It turns on the wording of the guarantee and on the law of estates. No saved source covers guarantees."
+    }
+  ],
+  "calculators": [
+    {
+      "id": "cda-life-insurance-proceeds",
+      "alternatives": [
+        "key-person-insurance",
+        "debt-cover"
+      ]
+    }
+  ],
+  "plain": {
+    "problems": [
+      {
+        "id": "owner-not-on-record",
+        "order": 12,
+        "shows": {
+          "red_flags": [],
+          "facts": [
+            "ownership"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "ownership"
+        ],
+        "who": [
+          "loss-and-tax"
+        ],
+        "en": {
+          "title": "How the owner holds the company is not on record",
+          "text": "The review needs to know whether the owner holds the company personally or through another company. It decides who would own a policy and who would receive the money."
+        },
+        "ru": {
+          "title": "Не записано, как владелец держит компанию",
+          "text": "Разбору нужно знать, владеет ли владелец компанией лично или через другую компанию. От этого зависит, кому принадлежал бы полис и кто получил бы выплату."
+        }
+      },
+      {
+        "id": "dependence-not-said",
+        "order": 14,
+        "shows": {
+          "red_flags": [],
+          "facts": [
+            "dependence"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "dependence"
+        ],
+        "who": [
+          "loss-and-tax"
+        ],
+        "en": {
+          "title": "What the business depends on the key person for is not known",
+          "text": "The review needs to know what would stop without the key person: the sales, a licence or a skill, the daily running, or the trust of a lender. Everything else in the review follows from that."
+        },
+        "ru": {
+          "title": "Неизвестно, в чём бизнес зависит от ключевого человека",
+          "text": "Разбору нужно знать, что остановится без ключевого человека: продажи, лицензия или навык, ежедневное управление или доверие кредитора. От этого зависит весь остальной разбор."
+        }
+      },
+      {
+        "id": "loss-has-no-figure",
+        "order": 22,
+        "shows": {
+          "red_flags": [
+            "no-measurable-loss"
+          ],
+          "facts": [
+            "loss"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "loss",
+          "stand-in"
+        ],
+        "who": [
+          "loss-and-tax"
+        ],
+        "en": {
+          "title": "Nobody has put a figure on what the business would lose",
+          "text": "How much insurance or savings is enough depends on what the business would lose without the key person: the profit, for how long, and what it costs to find and pay someone for the work. The review has no such figure yet."
+        },
+        "ru": {
+          "title": "Никто не посчитал, сколько потеряет бизнес",
+          "text": "Сколько нужно страховки или резерва, зависит от того, что бизнес потеряет без ключевого человека: какую прибыль, на какой срок и во что обойдётся найти и оплатить замену. Такой цифры в разборе пока нет."
+        }
+      },
+      {
+        "id": "debt-not-on-record",
+        "order": 40,
+        "shows": {
+          "red_flags": [],
+          "facts": [
+            "debt"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "debt",
+          "collateral"
+        ],
+        "who": [
+          "lender"
+        ],
+        "en": {
+          "title": "What the company owes is not on record",
+          "text": "The review needs what the company owes and to whom, what the lender requires on the key person’s life, and whether anyone has guaranteed the debt personally."
+        },
+        "ru": {
+          "title": "Не записано, что должна компания",
+          "text": "Разбору нужно знать, сколько и кому должна компания, требует ли кредитор страхования жизни ключевого человека и давал ли кто-то личную гарантию по долгу."
+        }
+      },
+      {
+        "id": "debt-rests-on-the-person",
+        "order": 42,
+        "shows": {
+          "red_flags": [
+            "lender-requires-insurance",
+            "debt-guaranteed"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [],
+        "who": [
+          "lender"
+        ],
+        "en": {
+          "title": "The company’s debt is tied to the key person",
+          "text": "The lender requires insurance on the key person’s life, or the key person has guaranteed the debt personally. The loan papers say what happens if the key person dies. Your lawyer should read them before a plan is chosen."
+        },
+        "ru": {
+          "title": "Долг компании связан с ключевым человеком",
+          "text": "Кредитор требует страхования жизни ключевого человека, или ключевой человек лично поручился по долгу. Что происходит, если ключевого человека не станет, написано в кредитных документах. Ваш юрист должен прочитать их до выбора плана."
+        }
+      },
+      {
+        "id": "after-not-decided",
+        "order": 45,
+        "shows": {
+          "red_flags": [],
+          "facts": [
+            "after-the-death"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "after-the-death",
+          "heirs"
+        ],
+        "who": [
+          "who-acts"
+        ],
+        "en": {
+          "title": "Nothing says what happens to the business when the owner is gone",
+          "text": "The business may be carried on by family or staff, sold, or closed. Which one is meant decides whether the money is needed by the business or by the family. The review does not have it."
+        },
+        "ru": {
+          "title": "Не сказано, что будет с бизнесом, когда владельца не станет",
+          "text": "Бизнес могут продолжить семья или сотрудники, его могут продать или закрыть. От того, что задумано, зависит, кому нужны деньги: бизнесу или семье. В разборе этого нет."
+        }
+      },
+      {
+        "id": "business-ends-with-the-owner",
+        "order": 46,
+        "shows": {
+          "red_flags": [
+            "business-ends-with-the-owner"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [
+          "heirs"
+        ],
+        "who": [
+          "loss-and-tax",
+          "underwriting"
+        ],
+        "en": {
+          "title": "The business would end with the owner",
+          "text": "Without the owner the business would close, or be worth little. The money would then be needed by the family and not by the company. Your accountant and an insurance specialist should look at who is to own the policy and who is to be paid."
+        },
+        "ru": {
+          "title": "Бизнес закончится вместе с владельцем",
+          "text": "Без владельца бизнес закроется или будет стоить мало. Тогда деньги нужны семье, а не компании. Ваш бухгалтер и специалист по страхованию должны посмотреть, кому должен принадлежать полис и кто должен получить выплату."
+        }
+      },
+      {
+        "id": "nobody-else-can-act",
+        "order": 48,
+        "shows": {
+          "red_flags": [
+            "only-director",
+            "nobody-else-can-sign"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [
+          "stand-in",
+          "incorporation"
+        ],
+        "who": [
+          "who-acts"
+        ],
+        "en": {
+          "title": "Nobody else can sign or decide for the company",
+          "text": "The owner is the only director, or the only person who may sign for the company. Nothing on record says who could run it, pay its bills or sell it afterwards."
+        },
+        "ru": {
+          "title": "Никто, кроме владельца, не может подписывать и решать за компанию",
+          "text": "Владелец единственный директор или единственный, кто вправе подписывать за компанию. Нигде не записано, кто смог бы после него управлять ею, оплачивать счета или продать её."
+        }
+      },
+      {
+        "id": "policy-details-missing",
+        "order": 50,
+        "shows": {
+          "red_flags": [
+            "owner-is-not-beneficiary"
+          ],
+          "facts": [
+            "insurance"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "insurance",
+          "owner-and-beneficiary"
+        ],
+        "who": [
+          "underwriting"
+        ],
+        "en": {
+          "title": "The policies are not fully on record",
+          "text": "For each policy the review needs to know who owns it, who pays for it and who receives the money. Some of that is missing, or the papers do not say the same thing."
+        },
+        "ru": {
+          "title": "О полисах известно не всё",
+          "text": "По каждому полису разбору нужно знать, кому он принадлежит, кто за него платит и кто получает выплату. Часть этого неизвестна, или документы говорят разное."
+        }
+      },
+      {
+        "id": "reserves-not-known",
+        "order": 52,
+        "shows": {
+          "red_flags": [],
+          "facts": [
+            "reserves"
+          ]
+        },
+        "picture": "questions",
+        "asks": [
+          "reserves"
+        ],
+        "who": [
+          "loss-and-tax"
+        ],
+        "en": {
+          "title": "What the company has set aside is not known",
+          "text": "Part of the loss can be carried by the cash and investments the company already holds. The review does not have those figures, so it cannot say how much is left to cover."
+        },
+        "ru": {
+          "title": "Неизвестно, сколько компания уже отложила",
+          "text": "Часть потери можно покрыть деньгами и инвестициями, которые у компании уже есть. Этих цифр в разборе нет, поэтому нельзя сказать, сколько остаётся закрыть."
+        }
+      },
+      {
+        "id": "money-in-the-company",
+        "order": 56,
+        "shows": {
+          "red_flags": [
+            "expects-the-whole-sum",
+            "policy-assigned-to-lender",
+            "creditors"
+          ],
+          "facts": []
+        },
+        "picture": "split",
+        "asks": [],
+        "who": [
+          "loss-and-tax",
+          "lender"
+        ],
+        "calculator": "cda-life-insurance-proceeds",
+        "en": {
+          "title": "What is left of the insurance money, and for whom, is not worked out",
+          "text": "The insurer would pay your company. A lender that holds the policy as security, the business itself and the family may all be counting on the same money. Your accountant has to work out, with figures, what is left and how it could leave the company."
+        },
+        "ru": {
+          "title": "Не посчитано, сколько останется от страховой выплаты и кому",
+          "text": "Страховая заплатит вашей компании. На одни и те же деньги могут рассчитывать кредитор, у которого полис в залоге, сам бизнес и семья. Ваш бухгалтер должен посчитать в цифрах, сколько останется и как эти деньги смогут выйти из компании."
+        }
+      },
+      {
+        "id": "company-pays-not-its-policy",
+        "order": 75,
+        "shows": {
+          "red_flags": [
+            "premiums-paid-for-someone-else"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [],
+        "who": [
+          "policy-ownership"
+        ],
+        "en": {
+          "title": "The company pays for insurance that is not its own",
+          "text": "The company pays, or is to pay, the premiums. The policy belongs to someone else, or the money goes to someone else. Your accountant should look at this before it is set up or goes on."
+        },
+        "ru": {
+          "title": "Компания платит за страховку, которая не её",
+          "text": "Взносы платит или будет платить компания. При этом полис принадлежит другому, или выплату получает другой. На это должен посмотреть ваш бухгалтер, прежде чем так оформлять или продолжать."
+        }
+      },
+      {
+        "id": "policy-owner-questions",
+        "order": 76,
+        "shows": {
+          "red_flags": [
+            "owner-without-interest",
+            "policy-to-change-hands"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [],
+        "who": [
+          "policy-ownership",
+          "underwriting"
+        ],
+        "en": {
+          "title": "Who owns the policy has to be looked at before anything is signed",
+          "text": "The policy is owned, or is to be owned, by a company the key person does not work for, or it is to move between the key person and the company. Your accountant and an insurance specialist should look at that first."
+        },
+        "ru": {
+          "title": "Сначала нужно разобраться, кому принадлежит полис",
+          "text": "Полис принадлежит или будет принадлежать компании, в которой ключевой человек не работает, или его собираются передать между ключевым человеком и компанией. Сначала на это должны посмотреть ваш бухгалтер и специалист по страхованию."
+        }
+      },
+      {
+        "id": "only-a-death-looked-at",
+        "order": 100,
+        "shows": {
+          "red_flags": [
+            "only-death"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [],
+        "who": [
+          "underwriting"
+        ],
+        "en": {
+          "title": "Only a death has been looked at",
+          "text": "A long illness or a disability would take the key person out of the business in the same way. Nothing in the plan covers that."
+        },
+        "ru": {
+          "title": "Рассмотрена только смерть",
+          "text": "Долгая болезнь или нетрудоспособность точно так же выведут ключевого человека из бизнеса. В плане на этот случай ничего нет."
+        }
+      },
+      {
+        "id": "cover-outlasts-the-need",
+        "order": 105,
+        "shows": {
+          "red_flags": [
+            "cover-outlasts-the-need"
+          ],
+          "facts": []
+        },
+        "picture": "none",
+        "asks": [
+          "underwriting"
+        ],
+        "who": [
+          "underwriting"
+        ],
+        "en": {
+          "title": "The cover is to run longer than the business needs the key person",
+          "text": "The key person means to sell or step back within a few years, and the cover is to run much longer. An insurance specialist should look at how long it has to last."
+        },
+        "ru": {
+          "title": "Страховка рассчитана на срок дольше, чем бизнесу нужен ключевой человек",
+          "text": "Ключевой человек собирается продать бизнес или отойти от дел через несколько лет, а страховка рассчитана на гораздо больший срок. Специалист по страхованию должен посмотреть, на какой срок она нужна."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "id": "ownership",
+        "en": "What part of the company does each owner hold, and is it held in person or through a holding company?",
+        "ru": "Какая доля компании у каждого владельца и как он её держит: лично или через холдинговую компанию?"
+      },
+      {
+        "id": "dependence",
+        "en": "What does the business depend on the key person for: the sales and the clients, a licence or a skill, the daily running, or credit?",
+        "ru": "В чём бизнес зависит от ключевого человека: продажи и клиенты, лицензия или навык, ежедневное управление или кредит?"
+      },
+      {
+        "id": "loss",
+        "en": "What would the business lose if the key person died: how much profit, for how long, and what would it cost to find and pay someone for the work?",
+        "ru": "Что потеряет бизнес, если ключевого человека не станет: сколько прибыли, на какой срок и во что обойдётся найти и оплатить замену?"
+      },
+      {
+        "id": "debt",
+        "en": "What does the company owe and to whom, what do its lenders require on the key person’s life, and has anyone guaranteed the debt personally?",
+        "ru": "Сколько и кому должна компания, требуют ли кредиторы страхования жизни ключевого человека и давал ли кто-то личную гарантию по долгу?"
+      },
+      {
+        "id": "after-the-death",
+        "en": "What is to happen to the business if the owner dies: carried on by family or staff, sold, or closed?",
+        "ru": "Что должно быть с бизнесом, если владельца не станет: его продолжат семья или сотрудники, продадут или закроют?"
+      },
+      {
+        "id": "insurance",
+        "en": "Which policies are there already on the key person’s life: who owns each, who pays for it, who receives the money, what kind it is and for how much?",
+        "ru": "Какие полисы на жизнь ключевого человека уже есть: кому принадлежит каждый, кто за него платит, кто получает выплату, какого он вида и на какую сумму?"
+      },
+      {
+        "id": "reserves",
+        "en": "How much does the company hold in cash and investments that it could use, and how much could it set aside each year?",
+        "ru": "Сколько у компании денег и инвестиций, которыми она могла бы воспользоваться, и сколько она могла бы откладывать каждый год?"
+      },
+      {
+        "id": "stand-in",
+        "en": "Who could do the key person’s work the day after, and who else may sign and decide for the company?",
+        "ru": "Кто смог бы на следующий день делать работу ключевого человека и кто ещё вправе подписывать и решать за компанию?"
+      },
+      {
+        "id": "heirs",
+        "en": "Who inherits the owner’s shares, and is there a will?",
+        "ru": "Кому переходит доля владельца и есть ли завещание?"
+      },
+      {
+        "id": "underwriting",
+        "en": "How old is the key person, do they smoke, and has an insurer ever charged them extra or turned them down?",
+        "ru": "Сколько лет ключевому человеку, курит ли он и случалось ли, что страховая компания повышала ему тариф или отказывала?"
+      },
+      {
+        "id": "collateral",
+        "en": "Is any policy assigned to a lender as security for a loan, or is that planned?",
+        "ru": "Передан ли какой-то полис кредитору в залог по кредиту, или это планируется?"
+      },
+      {
+        "id": "owner-and-beneficiary",
+        "en": "Which company owns each policy, and which company receives the money?",
+        "ru": "Какой компании принадлежит каждый полис и какая компания получает выплату?"
+      },
+      {
+        "id": "incorporation",
+        "en": "Which Act is the company incorporated under: Ontario or federal?",
+        "ru": "По какому закону зарегистрирована компания: Онтарио или федеральному?"
+      }
+    ],
+    "escalations": [
+      {
+        "id": "underwriting",
+        "en": {
+          "who": "An insurance specialist",
+          "ask": "Say what cover the key person can get and for how much, and what papers the insurer will ask for."
+        },
+        "ru": {
+          "who": "Специалист по страхованию",
+          "ask": "Сказать, какое покрытие возможно для ключевого человека и на какую сумму, и какие документы запросит страховая компания."
+        }
+      },
+      {
+        "id": "loss-and-tax",
+        "en": {
+          "who": "Your accountant",
+          "ask": "Put a figure on what the business would lose, and work out what the insurance money does in the company’s accounts and how money could leave the company afterwards."
+        },
+        "ru": {
+          "who": "Ваш бухгалтер",
+          "ask": "Посчитать, сколько потеряет бизнес, что страховая выплата меняет в счетах компании и как деньги потом смогут из неё выйти."
+        }
+      },
+      {
+        "id": "who-acts",
+        "en": {
+          "who": "Your lawyer",
+          "ask": "Set out who can run the company, sign for it and sell it if the owner dies, and check whether there is a will."
+        },
+        "ru": {
+          "who": "Ваш юрист",
+          "ask": "Записать, кто сможет управлять компанией, подписывать за неё и продать её, если владельца не станет, и проверить, есть ли завещание."
+        }
+      },
+      {
+        "id": "lender",
+        "en": {
+          "who": "Your lawyer",
+          "ask": "Read the loan papers: what the lender requires on the key person’s life, and what a personal guarantee means."
+        },
+        "ru": {
+          "who": "Ваш юрист",
+          "ask": "Прочитать кредитные документы: требует ли кредитор страхования жизни ключевого человека и что значит личная гарантия."
+        }
+      },
+      {
+        "id": "policy-ownership",
+        "en": {
+          "who": "Your accountant",
+          "ask": "Look at who owns the policy and whom it pays, before a policy changes hands."
+        },
+        "ru": {
+          "who": "Ваш бухгалтер",
+          "ask": "Посмотреть, кому принадлежит полис и кому он платит, до того как полис сменит владельца."
+        }
+      },
+      {
+        "id": "illustration",
+        "en": {
+          "who": "The insurer",
+          "ask": "Give an illustration for each policy that is compared: its premium and its values."
+        },
+        "ru": {
+          "who": "Страховая компания",
+          "ask": "Дать иллюстрацию по каждому полису, который сравнивается: взнос и значения полиса."
+        }
+      }
+    ],
+    "alternatives": [
+      {
+        "id": "key-person-insurance",
+        "today": "company",
+        "path": [
+          {
+            "from": "insurer",
+            "to": "company",
+            "moves": "insurance"
+          }
+        ],
+        "en": {
+          "name": "The company insures the key person",
+          "text": "The company owns a policy on the key person’s life and pays for it. If the key person dies, the insurer pays the company, and the money carries the business through the loss.",
+          "funds": "The insurer pays the company",
+          "pays": "The company pays the premiums",
+          "waits": "As soon as the insurer pays"
+        },
+        "ru": {
+          "name": "Компания страхует ключевого человека",
+          "text": "Полис на жизнь ключевого человека принадлежит компании, и платит за него компания. Если ключевого человека не станет, страховая платит компании, и на эти деньги бизнес переживает потерю.",
+          "funds": "Страховая платит компании",
+          "pays": "Взносы платит компания",
+          "waits": "Как только заплатит страховая"
+        }
+      },
+      {
+        "id": "debt-cover",
+        "today": "never",
+        "path": [
+          {
+            "from": "insurer",
+            "to": "bank",
+            "moves": "debt"
+          }
+        ],
+        "en": {
+          "name": "Insurance for the debt only",
+          "text": "The company owns a policy for about what it owes and assigns it to the lender as security. If the key person dies, the loan is paid from the insurance money. Nothing is left for lost profit or for finding a replacement.",
+          "funds": "The insurer pays off the loan",
+          "pays": "The company pays the premiums while the loan is owed",
+          "waits": "The loan is paid at once. The business gets nothing more"
+        },
+        "ru": {
+          "name": "Страховка только под долг",
+          "text": "Полис примерно на сумму долга принадлежит компании и передан кредитору в залог. Если ключевого человека не станет, кредит гасится из страховой выплаты. На потерянную прибыль и на поиск замены ничего не остаётся.",
+          "funds": "Страховая гасит кредит",
+          "pays": "Взносы платит компания, пока есть кредит",
+          "waits": "Кредит гасится сразу. Больше бизнес ничего не получает"
+        }
+      },
+      {
+        "id": "reserve",
+        "today": "never",
+        "path": [
+          {
+            "from": "reserve",
+            "to": "company",
+            "moves": "loss"
+          }
+        ],
+        "en": {
+          "name": "A reserve in the company",
+          "text": "The company sets money aside every year, until there is enough to get through the loss of the key person. A death in the early years finds the reserve only partly built.",
+          "funds": "What the company has set aside",
+          "pays": "The company sets money aside every year",
+          "waits": "At once, as far as the reserve goes"
+        },
+        "ru": {
+          "name": "Резерв в компании",
+          "text": "Компания каждый год откладывает деньги, пока их не хватит, чтобы пережить потерю ключевого человека. Если это случится в первые годы, резерв будет собран только частично.",
+          "funds": "То, что компания успела отложить",
+          "pays": "Компания откладывает каждый год",
+          "waits": "Сразу, насколько хватит резерва"
+        }
+      },
+      {
+        "id": "succession",
+        "today": "never",
+        "path": [
+          {
+            "from": "lender",
+            "to": "company",
+            "moves": "loss"
+          }
+        ],
+        "en": {
+          "name": "A successor is trained",
+          "text": "The company hires or trains someone who can do the key person’s work, and hands over clients and know-how while the key person is still there. It takes years, and it puts no money in the company on the day.",
+          "funds": "No money arrives. The business depends less on one person",
+          "pays": "The company pays a salary, and the key person gives time",
+          "waits": "Nothing arrives. The successor carries on the work"
+        },
+        "ru": {
+          "name": "Готовят преемника",
+          "text": "Компания нанимает или обучает человека, который сможет делать работу ключевого человека, и передаёт ему клиентов и знания, пока ключевой человек ещё в деле. На это уходят годы, и денег в день потери это компании не даёт.",
+          "funds": "Деньги не приходят. Бизнес меньше зависит от одного человека",
+          "pays": "Компания платит зарплату, а ключевой человек тратит время",
+          "waits": "Ничего не приходит. Работу продолжает преемник"
+        }
+      },
+      {
+        "id": "no-insurance",
+        "today": "nobody",
+        "path": [
+          {
+            "from": "lender",
+            "to": "company",
+            "moves": "loss"
+          }
+        ],
+        "en": {
+          "name": "No insurance",
+          "text": "No policy is bought and nothing is set aside for this. If the key person dies, the business gets through on what it has on the day: its cash, its credit, the people who are left, or a sale.",
+          "funds": "Savings, a loan or a sale",
+          "pays": "Nobody. Nothing is paid now",
+          "waits": "The business waits. It depends on what it can find"
+        },
+        "ru": {
+          "name": "Без страховки",
+          "text": "Полис не покупают и ничего под это не откладывают. Если ключевого человека не станет, бизнес обходится тем, что у него будет в этот день: деньги на счёте, кредит, оставшиеся люди или продажа.",
+          "funds": "Сбережения, заём или продажа",
+          "pays": "Никто. Сейчас ничего не платится",
+          "waits": "Бизнес ждёт. Срок зависит от того, что удастся найти"
+        }
+      }
+    ]
+  }
+}

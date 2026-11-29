@@ -1,0 +1,30 @@
+{
+  "id": "ca-sc-2009-c2",
+  "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2009_2/FullText.html",
+  "title": "Budget Implementation Act, 2009 (S.C. 2009, c. 2), as enacted",
+  "publisher": "Justice Laws Website, Department of Justice Canada",
+  "publisher_group": "Justice Laws (Canada)",
+  "covers": "The amending Act as assented to on 2009-03-12. Section 39 raises the business limit of Income Tax Act s. 125(2) to $500,000 and says which taxation years that applies to. The consolidated Income Tax Act leaves application provisions out.",
+  "authority_level": "A1_STATUTE",
+  "status": "ARCHIVED",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "general-tax",
+    "corporate-surplus"
+  ],
+  "currency_note": "The page says: \"This Web page has been archived on the Web.\" Assented to 2009-03-12. Annual statute as enacted: later amendments to the Acts it amends are not in it. Page details: date modified 2026-11-02.",
+  "must_contain": [
+    "Budget Implementation Act, 2009",
+    "applies to the 2009 and subsequent taxation years"
+  ],
+  "final_url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2009_2/FullText.html",
+  "content_type": "text/html",
+  "last_modified": null,
+  "retrieved_via": "script",
+  "bytes": 2080508,
+  "sha256": "84de5ebd67a964182af6056317ee31828d8fb79ec28b34a04b9dd1164dff0fbb",
+  "retrieved_at": "2026-11-14T20:19:19.162Z",
+  "file": "sources/raw/ca-sc-2009-c2.html"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "cra-t2054-form",
+  "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2054/t2054-24e.pdf",
+  "title": "T2054 Election for a Capital Dividend Under Subsection 83(2) (2024 edition PDF)",
+  "publisher": "Canada Revenue Agency",
+  "publisher_group": "CRA",
+  "authority_level": "B1_CRA",
+  "status": "UNKNOWN",
+  "jurisdiction": [
+    "CA"
+  ],
+  "topics": [
+    "buy-sell",
+    "corporate-surplus"
+  ],
+  "currency_note": "Form landing page shows Page details 2025-03-24; PDF file name t2054-24e",
+  "covers": "Form and instructions for the capital dividend election, with the required CDA calculation and filing rules.",
+  "key_passages": [],
+  "final_url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2054/t2054-24e.pdf",
+  "content_type": "application/pdf",
+  "last_modified": "Mon, 24 Mar 2025 13:42:18 GMT",
+  "bytes": 48636,
+  "sha256": "6150719cda980d178f559d11b2ad859a4c39592a0ef601c5f6bc40496cda8864",
+  "retrieved_at": "2026-11-12T19:37:34.042Z",
+  "file": "sources/raw/cra-t2054-form.pdf"
+}
